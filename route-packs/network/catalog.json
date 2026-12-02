@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "coordinateSystem": {
     "axes": "-X,Y,Z",
     "origin": {
@@ -9865,18 +9865,25 @@
           "gzipBytes": 11672
         },
         {
-          "url": "textures/f0ad33ae1f38c744ca036f7d19348fbd.png",
-          "bytes": 65463,
-          "sha256": "ef163d97b6b234d5a384f6978d4d7e5549393d4c9f875d0dc5b1e06f234de625",
-          "gzipBytes": 65463
-        },
-        {
-          "url": "textures/081bf61881e241019add5b773e1e33a1.png",
-          "bytes": 276578,
-          "sha256": "eb1ec1f67355b25a3d6de3faa2c506e818f5bb51a62d4957e54a3082857a7c30",
-          "gzipBytes": 276578
+          "url": "city-bus-textures.bin",
+          "bytes": 342045,
+          "sha256": "6fe4d683f594617d71aa9d3b20c16c3aee30509ea2099bcfb594a44fd1e3b72a",
+          "gzipBytes": 342045
         }
-      ]
+      ],
+      "textures": {
+        "file": "city-bus-textures.bin",
+        "ranges": {
+          "f0ad33ae1f38c744ca036f7d19348fbd.png": {
+            "offset": 4,
+            "bytes": 65463
+          },
+          "081bf61881e241019add5b773e1e33a1.png": {
+            "offset": 65467,
+            "bytes": 276578
+          }
+        }
+      }
     },
     "passengers": {
       "index": "passengers.json",
@@ -9897,24 +9904,29 @@
           "gzipBytes": 6291
         },
         {
-          "url": "textures/336fd36ad492ddc4490618a5aa38d5be.png",
-          "bytes": 275804,
-          "sha256": "288c6f6281fae43b16ad636f18a72325624f858ab378c68c4336600e3657a9d6",
-          "gzipBytes": 275804
-        },
-        {
-          "url": "textures/9236bbbb97c31884086bad41c072d3de.png",
-          "bytes": 276395,
-          "sha256": "4edf3ffb5075cb51a438d700562bff879a863e1d25964f5846d128027be4f1b7",
-          "gzipBytes": 276395
-        },
-        {
-          "url": "textures/f7f6264723ac609408342f406094f71c.png",
-          "bytes": 266962,
-          "sha256": "d4d0c1a7b21ee0402fdea0073f83800b24c46664b6e89e081672a50c6251a94a",
-          "gzipBytes": 266962
+          "url": "passengers-textures.bin",
+          "bytes": 819165,
+          "sha256": "dd26b26b00c5a8658e517d85a8159c8aa24932a26e2cdabf813605db499bbd69",
+          "gzipBytes": 819165
         }
-      ]
+      ],
+      "textures": {
+        "file": "passengers-textures.bin",
+        "ranges": {
+          "336fd36ad492ddc4490618a5aa38d5be.png": {
+            "offset": 4,
+            "bytes": 275804
+          },
+          "9236bbbb97c31884086bad41c072d3de.png": {
+            "offset": 275808,
+            "bytes": 276395
+          },
+          "f7f6264723ac609408342f406094f71c.png": {
+            "offset": 552203,
+            "bytes": 266962
+          }
+        }
+      }
     },
     "traffic": {
       "index": "traffic.json",
@@ -9936,28 +9948,10 @@
           "gzipBytes": 14406
         },
         {
-          "url": "textures/485c3b217a8cd0048b157353b61167af.png",
-          "bytes": 144827,
-          "sha256": "936ddf25ec80ab3ba2ac6347fbc7d40e24ed942f0c2ee24ba5feed49adb58616",
-          "gzipBytes": 144827
-        },
-        {
-          "url": "textures/7da195c5b48a0324591579aec25330f9.png",
-          "bytes": 266300,
-          "sha256": "f14d11b25f5f78225e1df1539e4ade08cc001d0c8bd8f35a2fa9e4d28a747d94",
-          "gzipBytes": 266300
-        },
-        {
-          "url": "textures/965578ae429437549b98f8093c366ac7.png",
-          "bytes": 266652,
-          "sha256": "212d84a50679f5223daecf80fa9e1a163cf098eb5b00442a270f27e3e09947ab",
-          "gzipBytes": 266652
-        },
-        {
-          "url": "textures/0a8886bb7c73cd449997df629e4c642f.png",
-          "bytes": 276045,
-          "sha256": "92f2b218019c663b9e40179b5cb62d0d2700917f31bc5440a9c1ca46ee5fb7f9",
-          "gzipBytes": 276045
+          "url": "traffic-textures.bin",
+          "bytes": 953828,
+          "sha256": "742b87c2b1809422a6bb3830d7116460b634f722e2e0c0a043c342d5c3af65b6",
+          "gzipBytes": 953828
         },
         {
           "url": "traffic.csv",
@@ -9965,7 +9959,28 @@
           "sha256": "5ba017dfebf82351ac1e96d26015f8d47b895b9b8bcec154379efb1ec5caafa6",
           "gzipBytes": 33130
         }
-      ]
+      ],
+      "textures": {
+        "file": "traffic-textures.bin",
+        "ranges": {
+          "485c3b217a8cd0048b157353b61167af.png": {
+            "offset": 4,
+            "bytes": 144827
+          },
+          "7da195c5b48a0324591579aec25330f9.png": {
+            "offset": 144831,
+            "bytes": 266300
+          },
+          "965578ae429437549b98f8093c366ac7.png": {
+            "offset": 411131,
+            "bytes": 266652
+          },
+          "0a8886bb7c73cd449997df629e4c642f.png": {
+            "offset": 677783,
+            "bytes": 276045
+          }
+        }
+      }
     },
     "road-events": {
       "index": "road-events.json",
@@ -9986,12 +10001,21 @@
           "gzipBytes": 42354
         },
         {
-          "url": "textures/635f3bb45ce0978418dd0d913c574552.png",
-          "bytes": 163482,
-          "sha256": "9612172c99c6849cd0f850f5e0a3a06fc959d0b9435a6a69208c1b631a0c4fc6",
-          "gzipBytes": 163482
+          "url": "road-events-textures.bin",
+          "bytes": 163486,
+          "sha256": "804bc28d3d067c023d3c2732af657ebdb1b0905eee830a0cf4c229850118a55a",
+          "gzipBytes": 163486
         }
-      ]
+      ],
+      "textures": {
+        "file": "road-events-textures.bin",
+        "ranges": {
+          "635f3bb45ce0978418dd0d913c574552.png": {
+            "offset": 4,
+            "bytes": 163482
+          }
+        }
+      }
     },
     "starter-materials": {
       "index": "starter-materials.json",
@@ -10008,96 +10032,77 @@
           "gzipBytes": 1749
         },
         {
-          "url": "textures/72e3093080584b5b8c3e9f5d72a83f12.png",
-          "bytes": 168988,
-          "sha256": "833c085ddd19d00133aea4d3f79235f0bc9be16aedf9bbb10bca710601dd1f35",
-          "gzipBytes": 168988
-        },
-        {
-          "url": "textures/72d549b50edb4f519bf05fa5d4993f53.png",
-          "bytes": 174541,
-          "sha256": "ede022b0c1ddcb47a91370cf1577d4e2cf3ef69e0d5a258e2325369c1c01bbb0",
-          "gzipBytes": 174541
-        },
-        {
-          "url": "textures/21c7d62ce7554744eaba03a1a76d2591.png",
-          "bytes": 232717,
-          "sha256": "13b3acb1c49a4ec9caa1f7d4892326ad628659624f64d66f611ed5f0012e7b48",
-          "gzipBytes": 232717
-        },
-        {
-          "url": "textures/1e87d110b7eb91b44873cfff27328c25.png",
-          "bytes": 140544,
-          "sha256": "d8151e6e61ab298d5b48fd62515d680ef22725a6ec6e25c8299ddca1e5fc467d",
-          "gzipBytes": 140544
-        },
-        {
-          "url": "textures/8b73b436518620949a57f29b3c67bdf5.png",
-          "bytes": 838930,
-          "sha256": "50a2e91acc06d901b665b2b6c69bb0ddfe63208044a8cc41ce947bf99f330edc",
-          "gzipBytes": 838930
-        },
-        {
-          "url": "textures/785170993e1243eab943b6f4e73c578b.png",
-          "bytes": 176963,
-          "sha256": "d69f375f778cc1516788ece20ef7a38d03aa048bcbdf577cc3cc28abc2581f12",
-          "gzipBytes": 176963
-        },
-        {
-          "url": "textures/c5580c36579bb504384d0ed6343bd108.png",
-          "bytes": 277063,
-          "sha256": "e67ac30e25cd5d6f511e18ab6f84ad34f4d662194f6481d83e7957f0f1bdb3f0",
-          "gzipBytes": 277063
-        },
-        {
-          "url": "textures/588806fdf6f0b19489c87ca0eb188da3.png",
-          "bytes": 275481,
-          "sha256": "1d5e4a19da826894b504904b08f2074ac709025208a7873367d1cf91ecade28e",
-          "gzipBytes": 275481
-        },
-        {
-          "url": "textures/73a24bf8aefed804db81b2a1ccea06bb.png",
-          "bytes": 154973,
-          "sha256": "fac7f66bbfcd93a4645a38610491ed557dc26abfdaf59e95a20b099d87579895",
-          "gzipBytes": 154973
-        },
-        {
-          "url": "textures/7d3bb6da4e8020645936deb65ec966de.png",
-          "bytes": 146221,
-          "sha256": "a6959c30a1283a672b09a52d25dfa81cf63eb36afa4c5997081f0968b4ca29ef",
-          "gzipBytes": 146221
-        },
-        {
-          "url": "textures/84ab03a14f686d8469efe1c3264bd798.png",
-          "bytes": 162838,
-          "sha256": "1f23c74960210267081208b7c6460927fa47da6b3ac0d81703a8ec76796cec26",
-          "gzipBytes": 162838
-        },
-        {
-          "url": "textures/ca1c8711a87fe584f82671b12f677b5c.png",
-          "bytes": 26364,
-          "sha256": "f02788814736e9479cdfb88aa7c69648e451d1cb6abd1fbc5218bcd7c1a54822",
-          "gzipBytes": 26364
-        },
-        {
-          "url": "textures/b8380aff0ab741c4890b80c113d9def4.png",
-          "bytes": 165308,
-          "sha256": "b8d9acec1bdab5fbe7b32961ef8febb5fb92fc8f0246f748cecf6479eef68fd6",
-          "gzipBytes": 165308
-        },
-        {
-          "url": "textures/e203a481ec5a15e4d9a0a44075e878f5.png",
-          "bytes": 265461,
-          "sha256": "74fde3b969f2f763eced5a91c7928d72d5ced8d351edcb1e053bf0a5c13817d7",
-          "gzipBytes": 265461
-        },
-        {
-          "url": "textures/57fea2f1c4b854a4381c580cd09c6ca4.png",
-          "bytes": 276182,
-          "sha256": "9b3bc370861e6474e99d1742aeb5b3ff8277c597f6094bd1fc5743cd9d8ed16f",
-          "gzipBytes": 276182
+          "url": "starter-materials-textures.bin",
+          "bytes": 3482578,
+          "sha256": "8befe26026d540717bf06b0454ae9510a56b796e3d20699fdcba2a758b8e69b6",
+          "gzipBytes": 3482578
         }
-      ]
+      ],
+      "textures": {
+        "file": "starter-materials-textures.bin",
+        "ranges": {
+          "72e3093080584b5b8c3e9f5d72a83f12.png": {
+            "offset": 4,
+            "bytes": 168988
+          },
+          "72d549b50edb4f519bf05fa5d4993f53.png": {
+            "offset": 168992,
+            "bytes": 174541
+          },
+          "21c7d62ce7554744eaba03a1a76d2591.png": {
+            "offset": 343533,
+            "bytes": 232717
+          },
+          "1e87d110b7eb91b44873cfff27328c25.png": {
+            "offset": 576250,
+            "bytes": 140544
+          },
+          "8b73b436518620949a57f29b3c67bdf5.png": {
+            "offset": 716794,
+            "bytes": 838930
+          },
+          "785170993e1243eab943b6f4e73c578b.png": {
+            "offset": 1555724,
+            "bytes": 176963
+          },
+          "c5580c36579bb504384d0ed6343bd108.png": {
+            "offset": 1732687,
+            "bytes": 277063
+          },
+          "588806fdf6f0b19489c87ca0eb188da3.png": {
+            "offset": 2009750,
+            "bytes": 275481
+          },
+          "73a24bf8aefed804db81b2a1ccea06bb.png": {
+            "offset": 2285231,
+            "bytes": 154973
+          },
+          "7d3bb6da4e8020645936deb65ec966de.png": {
+            "offset": 2440204,
+            "bytes": 146221
+          },
+          "84ab03a14f686d8469efe1c3264bd798.png": {
+            "offset": 2586425,
+            "bytes": 162838
+          },
+          "ca1c8711a87fe584f82671b12f677b5c.png": {
+            "offset": 2749263,
+            "bytes": 26364
+          },
+          "b8380aff0ab741c4890b80c113d9def4.png": {
+            "offset": 2775627,
+            "bytes": 165308
+          },
+          "e203a481ec5a15e4d9a0a44075e878f5.png": {
+            "offset": 2940935,
+            "bytes": 265461
+          },
+          "57fea2f1c4b854a4381c580cd09c6ca4.png": {
+            "offset": 3206396,
+            "bytes": 276182
+          }
+        }
+      }
     },
     "starter-geometry-1": {
       "index": "starter-geometry-1.json",
@@ -10114,8 +10119,122 @@
           "bytes": 27749,
           "sha256": "25b123a6f26c437823677d5975de1074ea668e774f9c338c431a8e1b27270658",
           "gzipBytes": 4725
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-1-building-indices.bin",
+          "bytes": 194148,
+          "sha256": "0c78411f6ec7e424e32d3dfa66148f4b1888499019fb2150aa8f911b54158430",
+          "gzipBytes": 74856
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-1-building-indices.bin",
+        "variants": {
+          "1536": [
+            {
+              "offset": 0,
+              "count": 6333
+            }
+          ],
+          "1612": [
+            {
+              "offset": 25332,
+              "count": 2445
+            }
+          ],
+          "1837": [
+            {
+              "offset": 35112,
+              "count": 2685
+            }
+          ],
+          "1842": [
+            {
+              "offset": 45852,
+              "count": 2778
+            },
+            null
+          ],
+          "1845": [
+            {
+              "offset": 56964,
+              "count": 2634
+            }
+          ],
+          "1848": [
+            {
+              "offset": 67500,
+              "count": 2700
+            },
+            null
+          ],
+          "1851": [
+            {
+              "offset": 78300,
+              "count": 2535
+            }
+          ],
+          "1854": [
+            {
+              "offset": 88440,
+              "count": 2244
+            },
+            null
+          ],
+          "1857": [
+            {
+              "offset": 97416,
+              "count": 2946
+            }
+          ],
+          "1860": [
+            {
+              "offset": 109200,
+              "count": 2454
+            },
+            null
+          ],
+          "1862": [
+            {
+              "offset": 119016,
+              "count": 3561
+            }
+          ],
+          "1866": [
+            {
+              "offset": 133260,
+              "count": 4278
+            }
+          ],
+          "1869": [
+            {
+              "offset": 150372,
+              "count": 1086
+            },
+            null
+          ],
+          "1874": [
+            {
+              "offset": 154716,
+              "count": 1086
+            },
+            null
+          ],
+          "1878": [
+            {
+              "offset": 159060,
+              "count": 2016
+            }
+          ],
+          "1930": [
+            {
+              "offset": 167124,
+              "count": 6756
+            },
+            null
+          ]
+        }
+      }
     },
     "starter-geometry-2": {
       "index": "starter-geometry-2.json",
@@ -10132,8 +10251,151 @@
           "bytes": 23065,
           "sha256": "60c9bda9012b0599e1aecb5aa42ebfa42340e2247f18206a49c4993842fc94d8",
           "gzipBytes": 3892
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-2-building-indices.bin",
+          "bytes": 136404,
+          "sha256": "7e6540c1f74b557c0dcca44f1f728cf40fb63abbdf1474da1e9ed6cf7cb7cac7",
+          "gzipBytes": 46844
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-2-building-indices.bin",
+        "variants": {
+          "929": [
+            {
+              "offset": 0,
+              "count": 384
+            }
+          ],
+          "930": [
+            {
+              "offset": 1536,
+              "count": 72
+            }
+          ],
+          "931": [
+            {
+              "offset": 1824,
+              "count": 456
+            }
+          ],
+          "935": [
+            {
+              "offset": 3648,
+              "count": 372
+            }
+          ],
+          "1324": [
+            {
+              "offset": 70740,
+              "count": 12168
+            },
+            null
+          ],
+          "1460": [
+            {
+              "offset": 5136,
+              "count": 4392
+            }
+          ],
+          "1475": [
+            {
+              "offset": 22704,
+              "count": 2751
+            },
+            null
+          ],
+          "1477": [
+            {
+              "offset": 33708,
+              "count": 468
+            },
+            null
+          ],
+          "1478": [
+            {
+              "offset": 35580,
+              "count": 468
+            },
+            null
+          ],
+          "1479": [
+            {
+              "offset": 37452,
+              "count": 468
+            },
+            null
+          ],
+          "1480": [
+            {
+              "offset": 39324,
+              "count": 468
+            },
+            null
+          ],
+          "1483": [
+            {
+              "offset": 41196,
+              "count": 468
+            },
+            null
+          ],
+          "1485": [
+            {
+              "offset": 43068,
+              "count": 486
+            }
+          ],
+          "1767": [
+            {
+              "offset": 119412,
+              "count": 4248
+            }
+          ],
+          "1800": [
+            {
+              "offset": 54372,
+              "count": 4092
+            }
+          ],
+          "1805": [
+            {
+              "offset": 45012,
+              "count": 468
+            },
+            null
+          ],
+          "1806": [
+            {
+              "offset": 46884,
+              "count": 468
+            },
+            null
+          ],
+          "1807": [
+            {
+              "offset": 48756,
+              "count": 468
+            },
+            null
+          ],
+          "1808": [
+            {
+              "offset": 50628,
+              "count": 468
+            },
+            null
+          ],
+          "1809": [
+            {
+              "offset": 52500,
+              "count": 468
+            },
+            null
+          ]
+        }
+      }
     },
     "starter-geometry-3": {
       "index": "starter-geometry-3.json",
@@ -10168,8 +10430,93 @@
           "bytes": 6345,
           "sha256": "843b2bb14ffea8f16a966e6e2531f9a28d4a56854d4194a95ddded38fac9f7e1",
           "gzipBytes": 1176
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-4-building-indices.bin",
+          "bytes": 44364,
+          "sha256": "2f03b6557b57df41a59d91ac53dd18ad703ceddffb691adc7e95ed299567726d",
+          "gzipBytes": 17056
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-4-building-indices.bin",
+        "variants": {
+          "1661": [
+            {
+              "offset": 0,
+              "count": 3900
+            },
+            null
+          ],
+          "1676": [
+            {
+              "offset": 15600,
+              "count": 2874
+            }
+          ],
+          "1710": [
+            {
+              "offset": 27096,
+              "count": 1890
+            }
+          ],
+          "1712": [
+            {
+              "offset": 34656,
+              "count": 270
+            },
+            null
+          ],
+          "1713": [
+            {
+              "offset": 35736,
+              "count": 270
+            },
+            null
+          ],
+          "1714": [
+            {
+              "offset": 36816,
+              "count": 270
+            },
+            null
+          ],
+          "1715": [
+            {
+              "offset": 37896,
+              "count": 162
+            },
+            null
+          ],
+          "1716": [
+            {
+              "offset": 38544,
+              "count": 162
+            },
+            null
+          ],
+          "1717": [
+            {
+              "offset": 39192,
+              "count": 162
+            },
+            null
+          ],
+          "1719": [
+            {
+              "offset": 39840,
+              "count": 1011
+            }
+          ],
+          "1722": [
+            {
+              "offset": 43884,
+              "count": 120
+            },
+            null
+          ]
+        }
+      }
     },
     "starter-geometry-5": {
       "index": "starter-geometry-5.json",
@@ -10186,8 +10533,52 @@
           "bytes": 13268,
           "sha256": "9896dc8b4bc462707582172fad7852253ba1d825c8e363a1aab17e162d0c1b5a",
           "gzipBytes": 2375
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-5-building-indices.bin",
+          "bytes": 62856,
+          "sha256": "a59d783dfff75e244a814e6085f262acb8a534dfb544940187e3d1e9a2cecf87",
+          "gzipBytes": 25978
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-5-building-indices.bin",
+        "variants": {
+          "1525": [
+            {
+              "offset": 0,
+              "count": 10026
+            },
+            null
+          ],
+          "1526": [
+            {
+              "offset": 40104,
+              "count": 267
+            },
+            null
+          ],
+          "1527": [
+            {
+              "offset": 41172,
+              "count": 261
+            },
+            null
+          ],
+          "1541": [
+            {
+              "offset": 42216,
+              "count": 1440
+            }
+          ],
+          "1582": [
+            {
+              "offset": 47976,
+              "count": 3720
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-6": {
       "index": "starter-geometry-6.json",
@@ -10204,8 +10595,25 @@
           "bytes": 2212,
           "sha256": "8e554098037342d24f0912c43d9aa946a02cc2eef05fcfbc75dee9d6b63402d4",
           "gzipBytes": 554
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-6-building-indices.bin",
+          "bytes": 15408,
+          "sha256": "3d902e216948d333f88ea579a0f7aa5fae446360b498551e1c2a9a5c0298ab96",
+          "gzipBytes": 6672
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-6-building-indices.bin",
+        "variants": {
+          "1454": [
+            {
+              "offset": 0,
+              "count": 3852
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-7": {
       "index": "starter-geometry-7.json",
@@ -10224,8 +10632,25 @@
           "bytes": 2981,
           "sha256": "f3e7614d99bb3695723f51408f97561072a73eae6f16a2c45e0d1923756ed0cf",
           "gzipBytes": 642
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-7-building-indices.bin",
+          "bytes": 9936,
+          "sha256": "8eff01b7d4f522640303fca19e429e61571187d71b0059eef1f4c825fa27663b",
+          "gzipBytes": 4003
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-7-building-indices.bin",
+        "variants": {
+          "1589": [
+            {
+              "offset": 0,
+              "count": 2484
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-8": {
       "index": "starter-geometry-8.json",
@@ -10242,8 +10667,31 @@
           "bytes": 12382,
           "sha256": "da5692662096d52ac7643b7d1bdf6318ab334b8970c5325c70d20817955373d4",
           "gzipBytes": 2291
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-8-building-indices.bin",
+          "bytes": 28140,
+          "sha256": "4ce863ad4305f767dcd22720191330fe9c6ef753a088bc28ca7941714942dfbb",
+          "gzipBytes": 12275
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-8-building-indices.bin",
+        "variants": {
+          "1670": [
+            {
+              "offset": 0,
+              "count": 3210
+            }
+          ],
+          "1681": [
+            {
+              "offset": 12840,
+              "count": 3825
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-9": {
       "index": "starter-geometry-9.json",
@@ -10260,8 +10708,62 @@
           "bytes": 8282,
           "sha256": "a1fdb8b5651407f24c6cdbeec2d587b3c6909747fdce2f0a5b06381f840ac905",
           "gzipBytes": 1597
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-9-building-indices.bin",
+          "bytes": 107748,
+          "sha256": "9db3d8304639dc05f3e5b86724badd248a1e0a3f9a009b666e4dbba8d4666dd0",
+          "gzipBytes": 46310
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-9-building-indices.bin",
+        "variants": {
+          "1668": [
+            {
+              "offset": 0,
+              "count": 1452
+            }
+          ],
+          "1669": [
+            {
+              "offset": 5808,
+              "count": 1086
+            },
+            null
+          ],
+          "1685": [
+            {
+              "offset": 10152,
+              "count": 4878
+            }
+          ],
+          "1698": [
+            {
+              "offset": 29664,
+              "count": 180
+            }
+          ],
+          "1707": [
+            {
+              "offset": 71292,
+              "count": 5982
+            }
+          ],
+          "1799": [
+            {
+              "offset": 95220,
+              "count": 3132
+            }
+          ],
+          "1872": [
+            {
+              "offset": 30384,
+              "count": 10227
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-c": {
       "index": "starter-geometry-c.json",
@@ -10278,8 +10780,25 @@
           "bytes": 5097,
           "sha256": "555d463c14aa9b4c6bbff3c11bf83ee396020c9eb910efc3bb1b2b1e001518fc",
           "gzipBytes": 1024
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-c-building-indices.bin",
+          "bytes": 13188,
+          "sha256": "ee96b6db54f35f00bda561a35df6bd9f059a328fb88eddd7281ee16d38413907",
+          "gzipBytes": 5271
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-c-building-indices.bin",
+        "variants": {
+          "1690": [
+            {
+              "offset": 0,
+              "count": 3297
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-d": {
       "index": "starter-geometry-d.json",
@@ -10296,8 +10815,37 @@
           "bytes": 12258,
           "sha256": "ca825bf234b811e6b942173c0b31dc503b70f84ea7315da571ac2e2be3afb671",
           "gzipBytes": 2195
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-d-building-indices.bin",
+          "bytes": 74160,
+          "sha256": "080bc379ae6b5f5cc816d237e63b4f63a0f254e0574abe7a1808b3c39702a108",
+          "gzipBytes": 30467
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-d-building-indices.bin",
+        "variants": {
+          "1694": [
+            {
+              "offset": 0,
+              "count": 8538
+            }
+          ],
+          "1701": [
+            {
+              "offset": 34152,
+              "count": 9822
+            }
+          ],
+          "1703": [
+            {
+              "offset": 73440,
+              "count": 180
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-e": {
       "index": "starter-geometry-e.json",
@@ -10350,8 +10898,73 @@
           "bytes": 19680,
           "sha256": "44cb70f27eb7df61e09ee873b50a76b44b22668dc5a82e23b032ea47541718d7",
           "gzipBytes": 3346
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-10-building-indices.bin",
+          "bytes": 51240,
+          "sha256": "9b40b4e102b0beebeb22c1c124dcfc695bec60e6d731c3ed494e0163feda5448",
+          "gzipBytes": 15915
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-10-building-indices.bin",
+        "variants": {
+          "842": [
+            {
+              "offset": 0,
+              "count": 3459
+            }
+          ],
+          "1757": [
+            {
+              "offset": 30996,
+              "count": 2721
+            },
+            null
+          ],
+          "1759": [
+            {
+              "offset": 41880,
+              "count": 468
+            },
+            null
+          ],
+          "1760": [
+            {
+              "offset": 43752,
+              "count": 468
+            },
+            null
+          ],
+          "1761": [
+            {
+              "offset": 45624,
+              "count": 468
+            },
+            null
+          ],
+          "1762": [
+            {
+              "offset": 47496,
+              "count": 468
+            },
+            null
+          ],
+          "1765": [
+            {
+              "offset": 49368,
+              "count": 468
+            },
+            null
+          ],
+          "2097": [
+            {
+              "offset": 13836,
+              "count": 4290
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-16": {
       "index": "starter-geometry-16.json",
@@ -10368,8 +10981,31 @@
           "bytes": 2469,
           "sha256": "1bda0afdaff8c78ab0e7dc974db82ac9abc4761a320b3b262431ca31599a3064",
           "gzipBytes": 585
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-16-building-indices.bin",
+          "bytes": 13764,
+          "sha256": "b62b5edcc1d90ac5c1334272337bcb258e5490e577707dd70a7c33b4e4e22814",
+          "gzipBytes": 5638
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-16-building-indices.bin",
+        "variants": {
+          "1662": [
+            {
+              "offset": 0,
+              "count": 2796
+            }
+          ],
+          "1664": [
+            {
+              "offset": 11184,
+              "count": 645
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-18": {
       "index": "starter-geometry-18.json",
@@ -10442,8 +11078,25 @@
           "bytes": 1446,
           "sha256": "a941f71f41dfc12671dcc6a9faa0ef479f470e182366856ddac62f5381a748c9",
           "gzipBytes": 412
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-1e-building-indices.bin",
+          "bytes": 13536,
+          "sha256": "ee7964dca1afc95d036fd6b5fdc856b4373772a16e4eb075427e464cdb526bec",
+          "gzipBytes": 5868
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-1e-building-indices.bin",
+        "variants": {
+          "1671": [
+            {
+              "offset": 0,
+              "count": 3384
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-20": {
       "index": "starter-geometry-20.json",
@@ -10460,8 +11113,31 @@
           "bytes": 22985,
           "sha256": "28bc4723e103f718deb002ff4cf5db8249b11161ab1f04ad50a436c49a5f4f07",
           "gzipBytes": 3543
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-20-building-indices.bin",
+          "bytes": 42876,
+          "sha256": "49d09a1eaee668023382f67fc92fa7c4ac46d5df3866424f4756497b5f50d3d0",
+          "gzipBytes": 16474
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-20-building-indices.bin",
+        "variants": {
+          "951": [
+            {
+              "offset": 0,
+              "count": 9891
+            }
+          ],
+          "1321": [
+            {
+              "offset": 39564,
+              "count": 828
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-22": {
       "index": "starter-geometry-22.json",
@@ -10478,8 +11154,26 @@
           "bytes": 11086,
           "sha256": "e802849d05a951b8786cbb0025e33456353efde8064e6d70dd326ad731546380",
           "gzipBytes": 1799
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-22-building-indices.bin",
+          "bytes": 1776,
+          "sha256": "8167c9778364274ad1966306bc499d41a4458517b78fe092fe439bf7eee53a63",
+          "gzipBytes": 655
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-22-building-indices.bin",
+        "variants": {
+          "885": [
+            null,
+            {
+              "offset": 0,
+              "count": 444
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-25": {
       "index": "starter-geometry-25.json",
@@ -10496,8 +11190,25 @@
           "bytes": 5424,
           "sha256": "aa646c0e24ce2612dc75b4285aebbc89691cba1fe77714c1b12e56aceb346e7a",
           "gzipBytes": 1053
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-25-building-indices.bin",
+          "bytes": 8808,
+          "sha256": "070e606956a3a23d0c6ea73804c73bc2b412e33d97c79309bf9482036522c5cf",
+          "gzipBytes": 3776
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-25-building-indices.bin",
+        "variants": {
+          "1552": [
+            {
+              "offset": 0,
+              "count": 2202
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-26": {
       "index": "starter-geometry-26.json",
@@ -10514,8 +11225,49 @@
           "bytes": 5708,
           "sha256": "0be0b34ef82ef409f3a3706e0a0544568c1778fa8ddf2379ba2ae0780ad24125",
           "gzipBytes": 1131
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-26-building-indices.bin",
+          "bytes": 94728,
+          "sha256": "79f7756d0ed320d76d8dd9cc80baf6ae7879d4402c0567ff389a00fb8bc0cbfe",
+          "gzipBytes": 37877
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-26-building-indices.bin",
+        "variants": {
+          "1442": [
+            {
+              "offset": 14004,
+              "count": 3750
+            }
+          ],
+          "1448": [
+            {
+              "offset": 29004,
+              "count": 5478
+            }
+          ],
+          "1451": [
+            {
+              "offset": 50916,
+              "count": 5856
+            }
+          ],
+          "1457": [
+            {
+              "offset": 0,
+              "count": 3501
+            }
+          ],
+          "1463": [
+            {
+              "offset": 74340,
+              "count": 5097
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-27": {
       "index": "starter-geometry-27.json",
@@ -10532,8 +11284,49 @@
           "bytes": 7181,
           "sha256": "9fe2809447f92698514570acb3b53858b65af9127c9b8ef2b86f7a16307e4263",
           "gzipBytes": 1383
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-27-building-indices.bin",
+          "bytes": 102228,
+          "sha256": "8917a725f6b158667cb804c51b65b9a8fdbfc7c20c60aab1c223e24b668c5766",
+          "gzipBytes": 41235
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-27-building-indices.bin",
+        "variants": {
+          "1439": [
+            {
+              "offset": 0,
+              "count": 4083
+            }
+          ],
+          "1445": [
+            {
+              "offset": 60696,
+              "count": 4560
+            }
+          ],
+          "1466": [
+            {
+              "offset": 16332,
+              "count": 5538
+            }
+          ],
+          "1469": [
+            {
+              "offset": 38484,
+              "count": 5553
+            }
+          ],
+          "1658": [
+            {
+              "offset": 78936,
+              "count": 5823
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-2f": {
       "index": "starter-geometry-2f.json",
@@ -10590,8 +11383,37 @@
           "bytes": 9615,
           "sha256": "5660d92ab866562ee8c53f144d50dd52c37eb2bf448d62b16a8a5076b522f5a4",
           "gzipBytes": 1661
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-40-building-indices.bin",
+          "bytes": 1872,
+          "sha256": "e465606cf65297eef8dfb36a8dc34fd5d209ac1107f248762912bdc6edb1cb31",
+          "gzipBytes": 402
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-40-building-indices.bin",
+        "variants": {
+          "1896": [
+            {
+              "offset": 0,
+              "count": 156
+            }
+          ],
+          "1897": [
+            {
+              "offset": 624,
+              "count": 156
+            }
+          ],
+          "1898": [
+            {
+              "offset": 1248,
+              "count": 156
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-41": {
       "index": "starter-geometry-41.json",
@@ -10608,8 +11430,63 @@
           "bytes": 5089,
           "sha256": "abfde761a8e3c297bf0c3cf8eb73ee6472e02caaf29858f61dabb48dd0ddd7af",
           "gzipBytes": 983
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-41-building-indices.bin",
+          "bytes": 83520,
+          "sha256": "9c643ffc82335a1e996416f206cb719ba1ddaf46b9af3dd3ee2a0743379f62b0",
+          "gzipBytes": 35075
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-41-building-indices.bin",
+        "variants": {
+          "1255": [
+            {
+              "offset": 47040,
+              "count": 8544
+            },
+            null
+          ],
+          "1260": [
+            {
+              "offset": 81216,
+              "count": 192
+            }
+          ],
+          "1261": [
+            {
+              "offset": 81984,
+              "count": 192
+            }
+          ],
+          "1262": [
+            {
+              "offset": 82752,
+              "count": 192
+            }
+          ],
+          "1263": [
+            {
+              "offset": 0,
+              "count": 192
+            }
+          ],
+          "1264": [
+            {
+              "offset": 768,
+              "count": 192
+            }
+          ],
+          "1893": [
+            {
+              "offset": 1536,
+              "count": 11376
+            },
+            null
+          ]
+        }
+      }
     },
     "starter-geometry-49": {
       "index": "starter-geometry-49.json",
@@ -10644,8 +11521,25 @@
           "bytes": 4000,
           "sha256": "d4c09f58b7f0dc6a8cf8661f0576c29e7314333007fe860829a8080a7d289cab",
           "gzipBytes": 842
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-50-building-indices.bin",
+          "bytes": 12384,
+          "sha256": "39941c3f1a49439958cfd832896d5ae1b8441b35fcb1afbc763fb7525f397b3d",
+          "gzipBytes": 4840
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-50-building-indices.bin",
+        "variants": {
+          "941": [
+            {
+              "offset": 0,
+              "count": 3096
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-60": {
       "index": "starter-geometry-60.json",
@@ -10662,8 +11556,50 @@
           "bytes": 42614,
           "sha256": "ba83dfb2c7dcffa7bc99777413b6d7ca6fbb20fa97b6c4899dd19fd5d359e077",
           "gzipBytes": 5824
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-60-building-indices.bin",
+          "bytes": 112740,
+          "sha256": "268ed241017ba62cd3b8cedad8f30890f8be49a173b8495f5d6c5af255166687",
+          "gzipBytes": 47217
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-60-building-indices.bin",
+        "variants": {
+          "1142": [
+            {
+              "offset": 0,
+              "count": 13944
+            },
+            null
+          ],
+          "1143": [
+            {
+              "offset": 55776,
+              "count": 9777
+            }
+          ],
+          "1207": [
+            {
+              "offset": 94884,
+              "count": 4176
+            }
+          ],
+          "1212": [
+            {
+              "offset": 111588,
+              "count": 132
+            }
+          ],
+          "1213": [
+            {
+              "offset": 112116,
+              "count": 156
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-61": {
       "index": "starter-geometry-61.json",
@@ -10680,8 +11616,33 @@
           "bytes": 23345,
           "sha256": "065e46620a922766f4e8e3d080778713de275bdef0f67d7ab56eb28ec120b979",
           "gzipBytes": 3637
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-61-building-indices.bin",
+          "bytes": 45168,
+          "sha256": "0080752d76422146f04ba75d192dd8c5bb1a30675a4673388a3f00fbb1101cc9",
+          "gzipBytes": 19167
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-61-building-indices.bin",
+        "variants": {
+          "1267": [
+            {
+              "offset": 0,
+              "count": 3342
+            }
+          ],
+          "1528": [
+            {
+              "offset": 13368,
+              "count": 7950
+            },
+            null,
+            null
+          ]
+        }
+      }
     },
     "starter-geometry-62": {
       "index": "starter-geometry-62.json",
@@ -10716,8 +11677,119 @@
           "bytes": 27042,
           "sha256": "8c29d64f1435c922e1dbb10c6c008740373bf8ecdab64e046b0b1436f7972488",
           "gzipBytes": 4545
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-65-building-indices.bin",
+          "bytes": 243504,
+          "sha256": "798d15182730c27a31ca2be2f353907c7f64db9150dc86a0cc55c433cf8a3741",
+          "gzipBytes": 97715
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-65-building-indices.bin",
+        "variants": {
+          "988": [
+            {
+              "offset": 220536,
+              "count": 4050
+            }
+          ],
+          "996": [
+            {
+              "offset": 3660,
+              "count": 8721
+            },
+            null
+          ],
+          "999": [
+            {
+              "offset": 178260,
+              "count": 6894
+            }
+          ],
+          "1272": [
+            {
+              "offset": 62424,
+              "count": 9573
+            },
+            null
+          ],
+          "1472": [
+            {
+              "offset": 208380,
+              "count": 3039
+            },
+            null
+          ],
+          "1488": [
+            {
+              "offset": 38544,
+              "count": 5970
+            }
+          ],
+          "1547": [
+            {
+              "offset": 205836,
+              "count": 84
+            }
+          ],
+          "1548": [
+            {
+              "offset": 127896,
+              "count": 5700
+            }
+          ],
+          "1556": [
+            {
+              "offset": 100716,
+              "count": 2664
+            }
+          ],
+          "1560": [
+            {
+              "offset": 111372,
+              "count": 1686
+            }
+          ],
+          "1564": [
+            {
+              "offset": 118116,
+              "count": 2445
+            }
+          ],
+          "1570": [
+            {
+              "offset": 150696,
+              "count": 864
+            }
+          ],
+          "1575": [
+            {
+              "offset": 154152,
+              "count": 6027
+            },
+            null
+          ],
+          "1578": [
+            {
+              "offset": 206172,
+              "count": 552
+            }
+          ],
+          "1599": [
+            {
+              "offset": 0,
+              "count": 915
+            }
+          ],
+          "1604": [
+            {
+              "offset": 236736,
+              "count": 1692
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-67": {
       "index": "starter-geometry-67.json",
@@ -10792,8 +11864,25 @@
           "bytes": 3118,
           "sha256": "703bdda81daf83a5ad395abeaf347ba522b0eafbabe3a94385ba1b3f3845032b",
           "gzipBytes": 693
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-70-building-indices.bin",
+          "bytes": 17340,
+          "sha256": "b756934a30e082175636647d30a7dec620bac97847bc2d9d2e249f52678e28fc",
+          "gzipBytes": 7008
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-70-building-indices.bin",
+        "variants": {
+          "936": [
+            {
+              "offset": 0,
+              "count": 4335
+            }
+          ]
+        }
+      }
     },
     "starter-geometry-71": {
       "index": "starter-geometry-71.json",
@@ -10810,8 +11899,53 @@
           "bytes": 7547,
           "sha256": "4bd2af876df78249b22676fd7d6e40e90fd39e4edb813aa447483694787e525e",
           "gzipBytes": 1379
+        },
+        {
+          "url": "../f16568894510623156b6/starter-geometry-71-building-indices.bin",
+          "bytes": 24408,
+          "sha256": "2b26f35812b9b03b9e91fc9b10ba8ed6d20f4350f6c70c3c3b9e7ae39c8a0182",
+          "gzipBytes": 10068
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/starter-geometry-71-building-indices.bin",
+        "variants": {
+          "982": [
+            {
+              "offset": 0,
+              "count": 5502
+            }
+          ],
+          "983": [
+            {
+              "offset": 22008,
+              "count": 150
+            },
+            null
+          ],
+          "984": [
+            {
+              "offset": 22608,
+              "count": 150
+            },
+            null
+          ],
+          "985": [
+            {
+              "offset": 23208,
+              "count": 150
+            },
+            null
+          ],
+          "986": [
+            {
+              "offset": 23808,
+              "count": 150
+            },
+            null
+          ]
+        }
+      }
     },
     "starter-geometry-77": {
       "index": "starter-geometry-77.json",
@@ -10873,7 +12007,7 @@
       ]
     },
     "map-surfaces": {
-      "index": "map-surfaces.json",
+      "index": "map-surfaces-c4c6b3bee57d742206c2.json",
       "dependencies": [
         "city-bus",
         "starter-geometry-7f",
@@ -10881,10 +12015,16 @@
       ],
       "files": [
         {
-          "url": "map-surfaces.json",
-          "bytes": 7317038,
-          "sha256": "2dd94f8092012240efa1a0b33c1284b5d8b8c259b5208dcbe16058c7142239b1",
-          "gzipBytes": 506617
+          "url": "map-surfaces-c4c6b3bee57d742206c2.json",
+          "bytes": 7320793,
+          "sha256": "1b0ee21560bf30e61e10af2a841a442efa4b083a7064cb578c68dde35e382ae9",
+          "gzipBytes": 507623
+        },
+        {
+          "url": "ground-indices.bin",
+          "bytes": 277416,
+          "sha256": "582a4aff803ccb6fbe9e4f0ee703964f7ad0cd884e1fd8fa6c1c5fcc380b5e19",
+          "gzipBytes": 106065
         }
       ]
     },
@@ -11555,8 +12695,26 @@
           "bytes": 104160,
           "sha256": "51d04e1f5ac599bc0207f0e6159cfaa35456a2b2f30c264efb6040d8b0331f31",
           "gzipBytes": 15335
+        },
+        {
+          "url": "../f16568894510623156b6/approach-1-building-indices.bin",
+          "bytes": 4944,
+          "sha256": "0895fbef51cf0b5f04aaf7aab46ef0f4d42bdcde00a2863e6ae4a40c3b16386f",
+          "gzipBytes": 1904
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/approach-1-building-indices.bin",
+        "variants": {
+          "1940": [
+            {
+              "offset": 0,
+              "count": 1236
+            },
+            null
+          ]
+        }
+      }
     },
     "approach-10": {
       "index": "approach-10.json",
@@ -11595,8 +12753,26 @@
           "bytes": 189285,
           "sha256": "113fc67ceb6dbf009f4a7a4cd3c161b2a2586b6be99cb0be2fdb55b7947ee879",
           "gzipBytes": 23490
+        },
+        {
+          "url": "../f16568894510623156b6/approach-10-building-indices.bin",
+          "bytes": 17604,
+          "sha256": "76bd63b478cc26b30978bc9d8b0bb0e943f5025bcd4413e4f41f6a381f87627a",
+          "gzipBytes": 7511
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/approach-10-building-indices.bin",
+        "variants": {
+          "2112": [
+            {
+              "offset": 0,
+              "count": 4401
+            },
+            null
+          ]
+        }
+      }
     },
     "approach-2": {
       "index": "approach-2.json",
@@ -11648,8 +12824,83 @@
           "bytes": 456096,
           "sha256": "94051cf476179278349b439f7280fb0524020414be3986e9189105ddc86458cc",
           "gzipBytes": 59214
+        },
+        {
+          "url": "../f16568894510623156b6/approach-2-building-indices.bin",
+          "bytes": 187260,
+          "sha256": "43f2f8469039f43489d066f2c09d931718c5c49d54f0553eb97f0161aaf9c559",
+          "gzipBytes": 79040
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/approach-2-building-indices.bin",
+        "variants": {
+          "843": [
+            {
+              "offset": 0,
+              "count": 22692
+            },
+            null
+          ],
+          "844": [
+            {
+              "offset": 90768,
+              "count": 402
+            },
+            null
+          ],
+          "845": [
+            {
+              "offset": 92376,
+              "count": 402
+            },
+            null
+          ],
+          "1032": [
+            {
+              "offset": 93984,
+              "count": 5598
+            }
+          ],
+          "1045": [
+            {
+              "offset": 116376,
+              "count": 3594
+            }
+          ],
+          "1265": [
+            {
+              "offset": 130752,
+              "count": 2652
+            },
+            null
+          ],
+          "1314": [
+            {
+              "offset": 141360,
+              "count": 3894
+            }
+          ],
+          "1754": [
+            {
+              "offset": 169488,
+              "count": 576
+            }
+          ],
+          "1755": [
+            {
+              "offset": 171792,
+              "count": 3867
+            }
+          ],
+          "1756": [
+            {
+              "offset": 156936,
+              "count": 3138
+            }
+          ]
+        }
+      }
     },
     "approach-20": {
       "index": "approach-20.json",
@@ -11676,8 +12927,26 @@
           "bytes": 10073,
           "sha256": "214b7a9168c4991eaa09e77904f1b4e7e10c809b1347f6deb245f054ac6916cb",
           "gzipBytes": 2173
+        },
+        {
+          "url": "../f16568894510623156b6/approach-20-building-indices.bin",
+          "bytes": 6348,
+          "sha256": "31b03bc43cedb892bea2f911327dab3d9313f92c317b3e47e6a8831f9a5cca21",
+          "gzipBytes": 2527
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/approach-20-building-indices.bin",
+        "variants": {
+          "1936": [
+            {
+              "offset": 0,
+              "count": 1587
+            },
+            null
+          ]
+        }
+      }
     },
     "approach-21": {
       "index": "approach-21.json",
@@ -11769,8 +13038,26 @@
           "bytes": 43942,
           "sha256": "1e72bc17b4b1115a7fba3455b32c2eaa5a45cc765cf7e52297bf8bdc8c07990c",
           "gzipBytes": 7702
+        },
+        {
+          "url": "../f16568894510623156b6/approach-25-building-indices.bin",
+          "bytes": 6600,
+          "sha256": "f07805eb22c7e8ce2069ee4102b00e7809559c9c9603a38f74a08b40aed6a4c8",
+          "gzipBytes": 2532
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/approach-25-building-indices.bin",
+        "variants": {
+          "1938": [
+            {
+              "offset": 0,
+              "count": 1650
+            },
+            null
+          ]
+        }
+      }
     },
     "approach-40": {
       "index": "approach-40.json",
@@ -11877,8 +13164,32 @@
           "bytes": 118616,
           "sha256": "1c5954f294599450cf18c32a45cda93112a5e3a9ab80d354e39f6c484bbdd8be",
           "gzipBytes": 17700
+        },
+        {
+          "url": "../f16568894510623156b6/approach-60-building-indices.bin",
+          "bytes": 17856,
+          "sha256": "11f633114a660c2e4ffbfcf3026808301286ba14420c6c769fcab1a5eafd5d04",
+          "gzipBytes": 8072
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/approach-60-building-indices.bin",
+        "variants": {
+          "1899": [
+            {
+              "offset": 0,
+              "count": 4272
+            },
+            null
+          ],
+          "1902": [
+            {
+              "offset": 17088,
+              "count": 192
+            }
+          ]
+        }
+      }
     },
     "approach-61": {
       "index": "approach-61.json",
@@ -11903,8 +13214,31 @@
           "bytes": 25153,
           "sha256": "76e2e5ac6ae744bde5e157ae0238797584f56db0028386aff89f413b3148f13d",
           "gzipBytes": 5057
+        },
+        {
+          "url": "../f16568894510623156b6/approach-61-building-indices.bin",
+          "bytes": 1536,
+          "sha256": "19d5ac566ba2a5120067b8fd1d95c92c0f3be7ab9c6ed681e2675a7e30e8d27b",
+          "gzipBytes": 301
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/approach-61-building-indices.bin",
+        "variants": {
+          "1934": [
+            {
+              "offset": 0,
+              "count": 192
+            }
+          ],
+          "1935": [
+            {
+              "offset": 768,
+              "count": 192
+            }
+          ]
+        }
+      }
     },
     "approach-65": {
       "index": "approach-65.json",
@@ -12103,12 +13437,74 @@
           "gzipBytes": 151113
         },
         {
-          "url": "textures/b3c7030edb17fe743b926469b5d25a45.png",
-          "bytes": 73543,
-          "sha256": "350b25b9c76a5fa6863ef015a93022c014fe6b9ffa4f380925ce1d1222799389",
-          "gzipBytes": 73543
+          "url": "corridor-18-textures.bin",
+          "bytes": 73547,
+          "sha256": "d4467348b89b95f722fd0ad1228d7977c5d07588b37b2d3a77e6cbb0c24095bf",
+          "gzipBytes": 73547
+        },
+        {
+          "url": "../f16568894510623156b6/corridor-18-building-indices.bin",
+          "bytes": 20028,
+          "sha256": "39b6cf0dd8e7385a2a0da95d793d4fc4bb59d9ec788e7d4b2164d1cf3276ebd0",
+          "gzipBytes": 5194
         }
-      ]
+      ],
+      "textures": {
+        "file": "corridor-18-textures.bin",
+        "ranges": {
+          "b3c7030edb17fe743b926469b5d25a45.png": {
+            "offset": 4,
+            "bytes": 73543
+          }
+        }
+      },
+      "buildingLod": {
+        "file": "../f16568894510623156b6/corridor-18-building-indices.bin",
+        "variants": {
+          "2102": [
+            {
+              "offset": 0,
+              "count": 2667
+            },
+            null
+          ],
+          "2104": [
+            {
+              "offset": 10668,
+              "count": 468
+            },
+            null
+          ],
+          "2105": [
+            {
+              "offset": 12540,
+              "count": 468
+            },
+            null
+          ],
+          "2106": [
+            {
+              "offset": 14412,
+              "count": 468
+            },
+            null
+          ],
+          "2107": [
+            {
+              "offset": 16284,
+              "count": 468
+            },
+            null
+          ],
+          "2110": [
+            {
+              "offset": 18156,
+              "count": 468
+            },
+            null
+          ]
+        }
+      }
     },
     "corridor-1d": {
       "index": "corridor-1d.json",
@@ -12184,8 +13580,25 @@
           "bytes": 450593,
           "sha256": "fafe944234fac089d79cbbdac84de53d8fd68c0f032654dfd2cc0dea7bec021e",
           "gzipBytes": 50310
+        },
+        {
+          "url": "../f16568894510623156b6/corridor-2-building-indices.bin",
+          "bytes": 7452,
+          "sha256": "14724d3b4783bd1fe7df258988b5f12dfd0c43c4a000c85b284359d66676ecca",
+          "gzipBytes": 2964
         }
-      ]
+      ],
+      "buildingLod": {
+        "file": "../f16568894510623156b6/corridor-2-building-indices.bin",
+        "variants": {
+          "967": [
+            {
+              "offset": 0,
+              "count": 1863
+            }
+          ]
+        }
+      }
     },
     "corridor-40": {
       "index": "corridor-40.json",
@@ -12231,18 +13644,152 @@
           "gzipBytes": 337744
         },
         {
-          "url": "textures/f82deba9d42ca904f9929144d4acae28.png",
-          "bytes": 275284,
-          "sha256": "45cb051596a0b6fd4c2db59450a7928b75e2e4bc6fe89f8074fd95ecc8ca008e",
-          "gzipBytes": 275284
+          "url": "corridor-40-textures.bin",
+          "bytes": 479570,
+          "sha256": "c76553de4f9ea6e9a07c42728900a7dc0811da12cd78fcd7b7c9a584ab655f82",
+          "gzipBytes": 479570
         },
         {
-          "url": "textures/199ea4cebeee414692595e64cdb7379e.png",
-          "bytes": 204282,
-          "sha256": "d6897701593f3b84fe8318ecfeb39b57ef70ee107b54113e81a254e19b95ab76",
-          "gzipBytes": 204282
+          "url": "../f16568894510623156b6/corridor-40-building-indices.bin",
+          "bytes": 238164,
+          "sha256": "091dfbe49408d96905d6730d98357777fd7e2a5d5fbb791992926272471dcecb",
+          "gzipBytes": 102129
         }
-      ]
+      ],
+      "textures": {
+        "file": "corridor-40-textures.bin",
+        "ranges": {
+          "f82deba9d42ca904f9929144d4acae28.png": {
+            "offset": 4,
+            "bytes": 275284
+          },
+          "199ea4cebeee414692595e64cdb7379e.png": {
+            "offset": 275288,
+            "bytes": 204282
+          }
+        }
+      },
+      "buildingLod": {
+        "file": "../f16568894510623156b6/corridor-40-building-indices.bin",
+        "variants": {
+          "2234": [
+            {
+              "offset": 130992,
+              "count": 3699
+            }
+          ],
+          "2235": [
+            {
+              "offset": 145788,
+              "count": 180
+            }
+          ],
+          "2236": [
+            {
+              "offset": 146508,
+              "count": 180
+            }
+          ],
+          "2242": [
+            {
+              "offset": 147228,
+              "count": 15468
+            }
+          ],
+          "2244": [
+            {
+              "offset": 13368,
+              "count": 360
+            }
+          ],
+          "2246": [
+            {
+              "offset": 14808,
+              "count": 72
+            }
+          ],
+          "2247": [
+            {
+              "offset": 209100,
+              "count": 618
+            },
+            null
+          ],
+          "2250": [
+            {
+              "offset": 211572,
+              "count": 72
+            }
+          ],
+          "2251": [
+            {
+              "offset": 77904,
+              "count": 12258
+            }
+          ],
+          "2256": [
+            {
+              "offset": 211860,
+              "count": 3756
+            }
+          ],
+          "2261": [
+            {
+              "offset": 126936,
+              "count": 1014
+            }
+          ],
+          "2262": [
+            {
+              "offset": 226884,
+              "count": 1422
+            }
+          ],
+          "2284": [
+            {
+              "offset": 0,
+              "count": 3006
+            }
+          ],
+          "2285": [
+            {
+              "offset": 12024,
+              "count": 168
+            }
+          ],
+          "2286": [
+            {
+              "offset": 12696,
+              "count": 168
+            }
+          ],
+          "2297": [
+            {
+              "offset": 15096,
+              "count": 15702
+            },
+            null
+          ],
+          "2303": [
+            {
+              "offset": 232572,
+              "count": 798
+            }
+          ],
+          "2304": [
+            {
+              "offset": 235764,
+              "count": 108
+            }
+          ],
+          "2305": [
+            {
+              "offset": 236196,
+              "count": 492
+            }
+          ]
+        }
+      }
     },
     "corridor-5": {
       "index": "corridor-5.json",
@@ -12347,12 +13894,162 @@
           "gzipBytes": 426074
         },
         {
-          "url": "textures/edc6d7f313d4e134ab772be31f0d0d92.png",
-          "bytes": 276850,
-          "sha256": "799153f37a9fe14a30b09e6888de585ce4816dee90c2b2997c2796726311bac9",
-          "gzipBytes": 276850
+          "url": "world-view-textures.bin",
+          "bytes": 276854,
+          "sha256": "64fad78eb92a9284eb5e393bb12c6b24d8748c327cfef9b13bec29b6b498f065",
+          "gzipBytes": 276854
+        },
+        {
+          "url": "../f16568894510623156b6/world-view-building-indices.bin",
+          "bytes": 100656,
+          "sha256": "77ee3829c3d8e9c150fe5d4c0ebcc24eaf099805c7d2873281be1c94af43dcd2",
+          "gzipBytes": 40700
         }
-      ]
+      ],
+      "textures": {
+        "file": "world-view-textures.bin",
+        "ranges": {
+          "edc6d7f313d4e134ab772be31f0d0d92.png": {
+            "offset": 4,
+            "bytes": 276850
+          }
+        }
+      },
+      "buildingLod": {
+        "file": "../f16568894510623156b6/world-view-building-indices.bin",
+        "variants": {
+          "2074": [
+            {
+              "offset": 0,
+              "count": 9885
+            },
+            null
+          ],
+          "2076": [
+            {
+              "offset": 39540,
+              "count": 78
+            }
+          ],
+          "2077": [
+            {
+              "offset": 39852,
+              "count": 699
+            }
+          ],
+          "2078": [
+            {
+              "offset": 42648,
+              "count": 660
+            }
+          ],
+          "2079": [
+            {
+              "offset": 45288,
+              "count": 114
+            }
+          ],
+          "2080": [
+            {
+              "offset": 45744,
+              "count": 114
+            }
+          ],
+          "2081": [
+            {
+              "offset": 46200,
+              "count": 3714
+            },
+            null
+          ],
+          "2082": [
+            {
+              "offset": 61056,
+              "count": 528
+            }
+          ],
+          "2083": [
+            {
+              "offset": 63168,
+              "count": 114
+            }
+          ],
+          "2084": [
+            {
+              "offset": 63624,
+              "count": 114
+            }
+          ],
+          "2195": [
+            {
+              "offset": 80952,
+              "count": 3972
+            }
+          ],
+          "2197": [
+            {
+              "offset": 96840,
+              "count": 222
+            },
+            null
+          ],
+          "2198": [
+            {
+              "offset": 97728,
+              "count": 228
+            },
+            null
+          ],
+          "2200": [
+            {
+              "offset": 98640,
+              "count": 504
+            }
+          ],
+          "2289": [
+            {
+              "offset": 64080,
+              "count": 720
+            }
+          ],
+          "2290": [
+            {
+              "offset": 66960,
+              "count": 168
+            }
+          ],
+          "2291": [
+            {
+              "offset": 67632,
+              "count": 168
+            }
+          ],
+          "2293": [
+            {
+              "offset": 68304,
+              "count": 744
+            }
+          ],
+          "2296": [
+            {
+              "offset": 71280,
+              "count": 114
+            }
+          ],
+          "2301": [
+            {
+              "offset": 71736,
+              "count": 1644
+            }
+          ],
+          "2302": [
+            {
+              "offset": 78312,
+              "count": 660
+            }
+          ]
+        }
+      }
     },
     "world-agents": {
       "index": "world-agents.json",
@@ -12379,12 +14076,21 @@
           "gzipBytes": 5077
         },
         {
-          "url": "textures/9ca4be6f2b9683842934ba6877d617a3.png",
-          "bytes": 274639,
-          "sha256": "949460742b0f4719517a3d0ab86fe5af3e22a5e7d5e54b2e2a0de91f276f3e95",
-          "gzipBytes": 274639
+          "url": "world-agents-textures.bin",
+          "bytes": 274643,
+          "sha256": "af120c7510413e471ad89cf251df89ea6b6d500d1dada9059f5a8f65fa0d07dd",
+          "gzipBytes": 274643
         }
-      ]
+      ],
+      "textures": {
+        "file": "world-agents-textures.bin",
+        "ranges": {
+          "9ca4be6f2b9683842934ba6877d617a3.png": {
+            "offset": 4,
+            "bytes": 274639
+          }
+        }
+      }
     },
     "distance-lod": {
       "index": "distance.json",
@@ -12403,182 +14109,135 @@
           "gzipBytes": 4767222
         },
         {
-          "url": "textures/distance/081bf61881e241019add5b773e1e33a1.png",
-          "bytes": 84763,
-          "sha256": "3a23a093a6822659ab7e92ac38a8d5782ea73acb6d9c432e6f8815b8a0be4dcb",
-          "gzipBytes": 84763
-        },
-        {
-          "url": "textures/distance/72e3093080584b5b8c3e9f5d72a83f12.png",
-          "bytes": 55971,
-          "sha256": "701f873e85b679042ce4cbf835fdde1707166c9397032943e0f7ad865f27d0b7",
-          "gzipBytes": 55971
-        },
-        {
-          "url": "textures/distance/72d549b50edb4f519bf05fa5d4993f53.png",
-          "bytes": 59626,
-          "sha256": "ea1dcf6120ce232b473a3b9754693e6bbba64cdc5c9547ca192876fee4eab2b6",
-          "gzipBytes": 59626
-        },
-        {
-          "url": "textures/distance/21c7d62ce7554744eaba03a1a76d2591.png",
-          "bytes": 21352,
-          "sha256": "0595ab5be0f855455e2fd9f1fdd7d6b7ef7ecb5d473cac763c31aab0bb9b34c1",
-          "gzipBytes": 21352
-        },
-        {
-          "url": "textures/distance/1e87d110b7eb91b44873cfff27328c25.png",
-          "bytes": 19813,
-          "sha256": "6b4cbabfb4b13b5f51f0b03284daf8f3fe9fdcc405fc59ad2a41bf22005c7354",
-          "gzipBytes": 19813
-        },
-        {
-          "url": "textures/distance/b3c7030edb17fe743b926469b5d25a45.png",
-          "bytes": 13746,
-          "sha256": "f3182dd031c2d668d32a18db26349b60d1e2816d46cd7c5d4639ce25b01eb424",
-          "gzipBytes": 13746
-        },
-        {
-          "url": "textures/distance/8b73b436518620949a57f29b3c67bdf5.png",
-          "bytes": 90737,
-          "sha256": "dd90a212b290d3a89146a961886d890cefa3e8751c679ee1aec1ef975ce69c34",
-          "gzipBytes": 90737
-        },
-        {
-          "url": "textures/distance/785170993e1243eab943b6f4e73c578b.png",
-          "bytes": 61194,
-          "sha256": "91f918888356da989a06674d50fcee174641d18bf78ceeb096bc50f31fb85f7e",
-          "gzipBytes": 61194
-        },
-        {
-          "url": "textures/distance/c5580c36579bb504384d0ed6343bd108.png",
-          "bytes": 84249,
-          "sha256": "de9380d9a5c1560436288bd5e3f9ac53b1e22b91e89677168af1ddeab7a4a7c0",
-          "gzipBytes": 84249
-        },
-        {
-          "url": "textures/distance/588806fdf6f0b19489c87ca0eb188da3.png",
-          "bytes": 83598,
-          "sha256": "2ee9b76b5911045718752b409d7db53b66d269d4ee276c0a775efc25ef9d7f50",
-          "gzipBytes": 83598
-        },
-        {
-          "url": "textures/distance/485c3b217a8cd0048b157353b61167af.png",
-          "bytes": 53938,
-          "sha256": "b23a566de22e6ea509b078281ec0c3cb6c2c0d9af55309f1e3764f62d3d3e723",
-          "gzipBytes": 53938
-        },
-        {
-          "url": "textures/distance/0a8886bb7c73cd449997df629e4c642f.png",
-          "bytes": 84485,
-          "sha256": "70d72be1a4d185eb6109294bd3e484d06b914032933c1caeac0b3adea6ee00e7",
-          "gzipBytes": 84485
-        },
-        {
-          "url": "textures/distance/f7f6264723ac609408342f406094f71c.png",
-          "bytes": 82472,
-          "sha256": "3c6d1a7e3c695ae5483ea554c6c5b49feceab28e4106017c06b975dce6556f09",
-          "gzipBytes": 82472
-        },
-        {
-          "url": "textures/distance/73a24bf8aefed804db81b2a1ccea06bb.png",
-          "bytes": 55466,
-          "sha256": "cc327072cf2bb2be785992d45af69c57252ac29fb7266ec822eed29b899366c5",
-          "gzipBytes": 55466
-        },
-        {
-          "url": "textures/distance/7d3bb6da4e8020645936deb65ec966de.png",
-          "bytes": 53851,
-          "sha256": "f82cb8b504b577368f9a26f705e0846496f4a03b25aeb76f193fbe29e1f05b6e",
-          "gzipBytes": 53851
-        },
-        {
-          "url": "textures/distance/84ab03a14f686d8469efe1c3264bd798.png",
-          "bytes": 57714,
-          "sha256": "b71df1fb3af58987cfb4a2ba040f4a21f5cace1ed5dde77a7dabcd04d37a79ec",
-          "gzipBytes": 57714
-        },
-        {
-          "url": "textures/distance/ca1c8711a87fe584f82671b12f677b5c.png",
-          "bytes": 7770,
-          "sha256": "251c03b9d02f2342be10fa6f93e9a57710b2ff071f2d8d1d9ef8366081352dea",
-          "gzipBytes": 7770
-        },
-        {
-          "url": "textures/distance/b8380aff0ab741c4890b80c113d9def4.png",
-          "bytes": 56905,
-          "sha256": "69bab5ccd13758f2c816336d9e73ea2f0a94bcf3c19816031f19d90970a1ecfc",
-          "gzipBytes": 56905
-        },
-        {
-          "url": "textures/distance/199ea4cebeee414692595e64cdb7379e.png",
-          "bytes": 41765,
-          "sha256": "25895ad4652747341fd084d3c5d944147cd6aa9c8f07268e54617d4fd9ed07df",
-          "gzipBytes": 41765
-        },
-        {
-          "url": "textures/distance/e203a481ec5a15e4d9a0a44075e878f5.png",
-          "bytes": 81834,
-          "sha256": "1801f32932b5bca5a23b5a38c0b2a7deb0513a0566f4e9b88c0b9c16d0a333b0",
-          "gzipBytes": 81834
-        },
-        {
-          "url": "textures/distance/57fea2f1c4b854a4381c580cd09c6ca4.png",
-          "bytes": 83719,
-          "sha256": "10a2acdaa8e03a4dd3ea5eaff79e213eaa688a0563cb838570a4d565118f1584",
-          "gzipBytes": 83719
-        },
-        {
-          "url": "textures/distance/edc6d7f313d4e134ab772be31f0d0d92.png",
-          "bytes": 84018,
-          "sha256": "cb8a8f5766a36c22b9dcb09c6f25336b33c0c1c01206db849901b0704d641730",
-          "gzipBytes": 84018
-        },
-        {
-          "url": "textures/distance/f82deba9d42ca904f9929144d4acae28.png",
-          "bytes": 83342,
-          "sha256": "d57c1da3e488d2da403db2cb7b079a5a96536ee65fa34e9a6a39c4eb08ab322d",
-          "gzipBytes": 83342
-        },
-        {
-          "url": "textures/distance/635f3bb45ce0978418dd0d913c574552.png",
-          "bytes": 52141,
-          "sha256": "538028bad70a0a67caa1c804cd605bd1609daf4fdba5fb16903624855cc861ee",
-          "gzipBytes": 52141
-        },
-        {
-          "url": "textures/distance/336fd36ad492ddc4490618a5aa38d5be.png",
-          "bytes": 84208,
-          "sha256": "a3812fc51f290ddcf8bb6ababb8e974c2da9d27dc0cabb4bb7a726f4a428575b",
-          "gzipBytes": 84208
-        },
-        {
-          "url": "textures/distance/9236bbbb97c31884086bad41c072d3de.png",
-          "bytes": 84463,
-          "sha256": "3b1585d704c24cebb6a6e1e5519994abb32d65767e7fefacae75e379651dff67",
-          "gzipBytes": 84463
-        },
-        {
-          "url": "textures/distance/7da195c5b48a0324591579aec25330f9.png",
-          "bytes": 82707,
-          "sha256": "7c8f45c0129bbf4ec979eaf782ae8b1c8bf70618d54dcfc4ea8160081b7e6601",
-          "gzipBytes": 82707
-        },
-        {
-          "url": "textures/distance/965578ae429437549b98f8093c366ac7.png",
-          "bytes": 82930,
-          "sha256": "f35f9d994cc9f5d0b900fed4e12c268ed0739d096bdf0b032a40883d4b8c57af",
-          "gzipBytes": 82930
-        },
-        {
-          "url": "textures/distance/9ca4be6f2b9683842934ba6877d617a3.png",
-          "bytes": 83093,
-          "sha256": "8d366fdb13eacf1460cb912638af4460246962ee5472201db0740f03f6d094a4",
-          "gzipBytes": 83093
+          "url": "distance-lod-textures.bin",
+          "bytes": 1871874,
+          "sha256": "47b0aedb5de0cb4084d050a135cd5e8096c055238e296385f2e5c444c6f832a1",
+          "gzipBytes": 1871874
         }
-      ]
+      ],
+      "textures": {
+        "file": "distance-lod-textures.bin",
+        "ranges": {
+          "distance/081bf61881e241019add5b773e1e33a1.png": {
+            "offset": 4,
+            "bytes": 84763
+          },
+          "distance/72e3093080584b5b8c3e9f5d72a83f12.png": {
+            "offset": 84767,
+            "bytes": 55971
+          },
+          "distance/72d549b50edb4f519bf05fa5d4993f53.png": {
+            "offset": 140738,
+            "bytes": 59626
+          },
+          "distance/21c7d62ce7554744eaba03a1a76d2591.png": {
+            "offset": 200364,
+            "bytes": 21352
+          },
+          "distance/1e87d110b7eb91b44873cfff27328c25.png": {
+            "offset": 221716,
+            "bytes": 19813
+          },
+          "distance/b3c7030edb17fe743b926469b5d25a45.png": {
+            "offset": 241529,
+            "bytes": 13746
+          },
+          "distance/8b73b436518620949a57f29b3c67bdf5.png": {
+            "offset": 255275,
+            "bytes": 90737
+          },
+          "distance/785170993e1243eab943b6f4e73c578b.png": {
+            "offset": 346012,
+            "bytes": 61194
+          },
+          "distance/c5580c36579bb504384d0ed6343bd108.png": {
+            "offset": 407206,
+            "bytes": 84249
+          },
+          "distance/588806fdf6f0b19489c87ca0eb188da3.png": {
+            "offset": 491455,
+            "bytes": 83598
+          },
+          "distance/485c3b217a8cd0048b157353b61167af.png": {
+            "offset": 575053,
+            "bytes": 53938
+          },
+          "distance/0a8886bb7c73cd449997df629e4c642f.png": {
+            "offset": 628991,
+            "bytes": 84485
+          },
+          "distance/f7f6264723ac609408342f406094f71c.png": {
+            "offset": 713476,
+            "bytes": 82472
+          },
+          "distance/73a24bf8aefed804db81b2a1ccea06bb.png": {
+            "offset": 795948,
+            "bytes": 55466
+          },
+          "distance/7d3bb6da4e8020645936deb65ec966de.png": {
+            "offset": 851414,
+            "bytes": 53851
+          },
+          "distance/84ab03a14f686d8469efe1c3264bd798.png": {
+            "offset": 905265,
+            "bytes": 57714
+          },
+          "distance/ca1c8711a87fe584f82671b12f677b5c.png": {
+            "offset": 962979,
+            "bytes": 7770
+          },
+          "distance/b8380aff0ab741c4890b80c113d9def4.png": {
+            "offset": 970749,
+            "bytes": 56905
+          },
+          "distance/199ea4cebeee414692595e64cdb7379e.png": {
+            "offset": 1027654,
+            "bytes": 41765
+          },
+          "distance/e203a481ec5a15e4d9a0a44075e878f5.png": {
+            "offset": 1069419,
+            "bytes": 81834
+          },
+          "distance/57fea2f1c4b854a4381c580cd09c6ca4.png": {
+            "offset": 1151253,
+            "bytes": 83719
+          },
+          "distance/edc6d7f313d4e134ab772be31f0d0d92.png": {
+            "offset": 1234972,
+            "bytes": 84018
+          },
+          "distance/f82deba9d42ca904f9929144d4acae28.png": {
+            "offset": 1318990,
+            "bytes": 83342
+          },
+          "distance/635f3bb45ce0978418dd0d913c574552.png": {
+            "offset": 1402332,
+            "bytes": 52141
+          },
+          "distance/336fd36ad492ddc4490618a5aa38d5be.png": {
+            "offset": 1454473,
+            "bytes": 84208
+          },
+          "distance/9236bbbb97c31884086bad41c072d3de.png": {
+            "offset": 1538681,
+            "bytes": 84463
+          },
+          "distance/7da195c5b48a0324591579aec25330f9.png": {
+            "offset": 1623144,
+            "bytes": 82707
+          },
+          "distance/965578ae429437549b98f8093c366ac7.png": {
+            "offset": 1705851,
+            "bytes": 82930
+          },
+          "distance/9ca4be6f2b9683842934ba6877d617a3.png": {
+            "offset": 1788781,
+            "bytes": 83093
+          }
+        }
+      }
     }
   },
-  "buildId": "8fb0095bf40268aadd05",
-  "packageBase": "versions/8fb0095bf40268aadd05/"
+  "buildId": "f16568894510623156b6",
+  "packageBase": "../../mobile-288/route-packs/network/versions/f70a2006d1c02c5f05bb/"
 }
