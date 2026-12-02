@@ -10878,7 +10878,7 @@
       ]
     },
     "map-surfaces": {
-      "index": "map-surfaces.json",
+      "index": "map-surfaces-c4c6b3bee57d742206c2.json",
       "dependencies": [
         "city-bus",
         "starter-geometry-7f",
@@ -10886,10 +10886,16 @@
       ],
       "files": [
         {
-          "url": "map-surfaces.json",
-          "bytes": 7317038,
-          "sha256": "2dd94f8092012240efa1a0b33c1284b5d8b8c259b5208dcbe16058c7142239b1",
-          "gzipBytes": 506617
+          "url": "map-surfaces-c4c6b3bee57d742206c2.json",
+          "bytes": 7320793,
+          "sha256": "1b0ee21560bf30e61e10af2a841a442efa4b083a7064cb578c68dde35e382ae9",
+          "gzipBytes": 507623
+        },
+        {
+          "url": "ground-indices.bin",
+          "bytes": 277416,
+          "sha256": "582a4aff803ccb6fbe9e4f0ee703964f7ad0cd884e1fd8fa6c1c5fcc380b5e19",
+          "gzipBytes": 106065
         }
       ]
     },
@@ -12571,6 +12577,6 @@
       }
     }
   },
-  "buildId": "f70a2006d1c02c5f05bb",
+  "buildId": "c4c6b3bee57d742206c2",
   "packageBase": "versions/f70a2006d1c02c5f05bb/"
 }
