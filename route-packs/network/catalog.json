@@ -6792,9 +6792,9 @@
         },
         {
           "url": "city-bus-textures.bin",
-          "bytes": 342045,
-          "sha256": "6fe4d683f594617d71aa9d3b20c16c3aee30509ea2099bcfb594a44fd1e3b72a",
-          "gzipBytes": 342045
+          "bytes": 247099,
+          "sha256": "a561f9f1d8aad9b112884e13eb259b8e65613016ff5664f6470ed2171aefb14b",
+          "gzipBytes": 247099
         }
       ],
       "textures": {
@@ -6806,7 +6806,7 @@
           },
           "081bf61881e241019add5b773e1e33a1.png": {
             "offset": 65467,
-            "bytes": 276578
+            "bytes": 181632
           }
         }
       }
@@ -6831,9 +6831,9 @@
         },
         {
           "url": "passengers-textures.bin",
-          "bytes": 819165,
-          "sha256": "dd26b26b00c5a8658e517d85a8159c8aa24932a26e2cdabf813605db499bbd69",
-          "gzipBytes": 819165
+          "bytes": 538129,
+          "sha256": "274bca7bd38b2706c82290d27abe5c9930f3a05957385eb9b830c4905732cf87",
+          "gzipBytes": 538129
         }
       ],
       "textures": {
@@ -6841,15 +6841,15 @@
         "ranges": {
           "336fd36ad492ddc4490618a5aa38d5be.png": {
             "offset": 4,
-            "bytes": 275804
+            "bytes": 180465
           },
           "9236bbbb97c31884086bad41c072d3de.png": {
-            "offset": 275808,
-            "bytes": 276395
+            "offset": 180469,
+            "bytes": 181052
           },
           "f7f6264723ac609408342f406094f71c.png": {
-            "offset": 552203,
-            "bytes": 266962
+            "offset": 361521,
+            "bytes": 176608
           }
         }
       }
@@ -6875,9 +6875,9 @@
         },
         {
           "url": "traffic-textures.bin",
-          "bytes": 953828,
-          "sha256": "742b87c2b1809422a6bb3830d7116460b634f722e2e0c0a043c342d5c3af65b6",
-          "gzipBytes": 953828
+          "bytes": 630360,
+          "sha256": "a4382a7ec8383e28f245a1da2e1dcd465010167fd673dc737f3b7fa60a30f48e",
+          "gzipBytes": 630360
         },
         {
           "url": "traffic.csv",
@@ -6891,19 +6891,19 @@
         "ranges": {
           "485c3b217a8cd0048b157353b61167af.png": {
             "offset": 4,
-            "bytes": 144827
+            "bytes": 97383
           },
           "7da195c5b48a0324591579aec25330f9.png": {
-            "offset": 144831,
-            "bytes": 266300
+            "offset": 97387,
+            "bytes": 175691
           },
           "965578ae429437549b98f8093c366ac7.png": {
-            "offset": 411131,
-            "bytes": 266652
+            "offset": 273078,
+            "bytes": 176661
           },
           "0a8886bb7c73cd449997df629e4c642f.png": {
-            "offset": 677783,
-            "bytes": 276045
+            "offset": 449739,
+            "bytes": 180621
           }
         }
       }
@@ -6928,9 +6928,9 @@
         },
         {
           "url": "road-events-textures.bin",
-          "bytes": 163486,
-          "sha256": "804bc28d3d067c023d3c2732af657ebdb1b0905eee830a0cf4c229850118a55a",
-          "gzipBytes": 163486
+          "bytes": 99700,
+          "sha256": "07bf7f65bf41951c185342ab6df97b34c0a571ae1cc766051c829e8bdac19273",
+          "gzipBytes": 99700
         }
       ],
       "textures": {
@@ -6938,7 +6938,7 @@
         "ranges": {
           "635f3bb45ce0978418dd0d913c574552.png": {
             "offset": 4,
-            "bytes": 163482
+            "bytes": 99696
           }
         }
       }
@@ -6959,9 +6959,9 @@
         },
         {
           "url": "starter-materials-textures.bin",
-          "bytes": 3290660,
-          "sha256": "9a875a41678817d00be9c4002cce56009785605042eb7b3a146f58b692b3ca78",
-          "gzipBytes": 3290660
+          "bytes": 1708018,
+          "sha256": "f5953168d9ddefc2d8f7bbd3554934bba45390744cfacbfdaf37060b9b41e8b4",
+          "gzipBytes": 1708018
         }
       ],
       "textures": {
@@ -6969,63 +6969,63 @@
         "ranges": {
           "72e3093080584b5b8c3e9f5d72a83f12.png": {
             "offset": 4,
-            "bytes": 168988
+            "bytes": 108341
           },
           "72d549b50edb4f519bf05fa5d4993f53.png": {
-            "offset": 168992,
-            "bytes": 174541
+            "offset": 108345,
+            "bytes": 114188
           },
           "21c7d62ce7554744eaba03a1a76d2591.png": {
-            "offset": 343533,
-            "bytes": 232717
+            "offset": 222533,
+            "bytes": 57855
           },
           "1e87d110b7eb91b44873cfff27328c25.png": {
-            "offset": 576250,
-            "bytes": 140544
+            "offset": 280388,
+            "bytes": 46900
           },
           "b3c7030edb17fe743b926469b5d25a45.png": {
-            "offset": 716794,
-            "bytes": 73543
+            "offset": 327288,
+            "bytes": 29335
           },
           "8b73b436518620949a57f29b3c67bdf5.png": {
-            "offset": 790337,
-            "bytes": 838930
+            "offset": 356623,
+            "bytes": 223755
           },
           "785170993e1243eab943b6f4e73c578b.png": {
-            "offset": 1629267,
-            "bytes": 176963
+            "offset": 580378,
+            "bytes": 121218
           },
           "c5580c36579bb504384d0ed6343bd108.png": {
-            "offset": 1806230,
-            "bytes": 277063
+            "offset": 701596,
+            "bytes": 181450
           },
           "588806fdf6f0b19489c87ca0eb188da3.png": {
-            "offset": 2083293,
-            "bytes": 275481
+            "offset": 883046,
+            "bytes": 177379
           },
           "73a24bf8aefed804db81b2a1ccea06bb.png": {
-            "offset": 2358774,
-            "bytes": 154973
+            "offset": 1060425,
+            "bytes": 103609
           },
           "7d3bb6da4e8020645936deb65ec966de.png": {
-            "offset": 2513747,
-            "bytes": 146221
+            "offset": 1164034,
+            "bytes": 97014
           },
           "84ab03a14f686d8469efe1c3264bd798.png": {
-            "offset": 2659968,
-            "bytes": 162838
+            "offset": 1261048,
+            "bytes": 107593
           },
           "ca1c8711a87fe584f82671b12f677b5c.png": {
-            "offset": 2822806,
-            "bytes": 26364
+            "offset": 1368641,
+            "bytes": 47435
           },
           "b8380aff0ab741c4890b80c113d9def4.png": {
-            "offset": 2849170,
-            "bytes": 165308
+            "offset": 1416076,
+            "bytes": 111460
           },
           "57fea2f1c4b854a4381c580cd09c6ca4.png": {
-            "offset": 3014478,
-            "bytes": 276182
+            "offset": 1527536,
+            "bytes": 180482
           }
         }
       }
@@ -9020,9 +9020,9 @@
         },
         {
           "url": "approach-4-textures.bin",
-          "bytes": 265465,
-          "sha256": "179625a59875c9f9c193847869bd691621057132bcd0799273b48a121c6681af",
-          "gzipBytes": 265465
+          "bytes": 172466,
+          "sha256": "f6096aacc2e877e9b7f898ff2a82f9551c8f54da8c7e3b10665017d7f114ea34",
+          "gzipBytes": 172466
         },
         {
           "url": "approach-4-building-indices.bin",
@@ -9036,7 +9036,7 @@
         "ranges": {
           "e203a481ec5a15e4d9a0a44075e878f5.png": {
             "offset": 4,
-            "bytes": 265461
+            "bytes": 172462
           }
         }
       },
@@ -9728,9 +9728,9 @@
         },
         {
           "url": "corridor-40-textures.bin",
-          "bytes": 479570,
-          "sha256": "c76553de4f9ea6e9a07c42728900a7dc0811da12cd78fcd7b7c9a584ab655f82",
-          "gzipBytes": 479570
+          "bytes": 277710,
+          "sha256": "97fcda5962b26a8090e303d17b584d0d3a1469fb7ba5a73c2d8bc7444ddb7b98",
+          "gzipBytes": 277710
         },
         {
           "url": "corridor-40-building-indices.bin",
@@ -9744,11 +9744,11 @@
         "ranges": {
           "f82deba9d42ca904f9929144d4acae28.png": {
             "offset": 4,
-            "bytes": 275284
+            "bytes": 176911
           },
           "199ea4cebeee414692595e64cdb7379e.png": {
-            "offset": 275288,
-            "bytes": 204282
+            "offset": 176915,
+            "bytes": 100795
           }
         }
       },
@@ -9951,9 +9951,9 @@
         },
         {
           "url": "world-view-textures.bin",
-          "bytes": 276854,
-          "sha256": "64fad78eb92a9284eb5e393bb12c6b24d8748c327cfef9b13bec29b6b498f065",
-          "gzipBytes": 276854
+          "bytes": 181011,
+          "sha256": "328153840becc9b8e5e13f037efb14d700ce4bd4f7f7673a4397acf3716c82dc",
+          "gzipBytes": 181011
         },
         {
           "url": "world-view-building-indices.bin",
@@ -9967,7 +9967,7 @@
         "ranges": {
           "edc6d7f313d4e134ab772be31f0d0d92.png": {
             "offset": 4,
-            "bytes": 276850
+            "bytes": 181007
           }
         }
       },
@@ -10252,9 +10252,9 @@
         },
         {
           "url": "world-agents-textures.bin",
-          "bytes": 274643,
-          "sha256": "af120c7510413e471ad89cf251df89ea6b6d500d1dada9059f5a8f65fa0d07dd",
-          "gzipBytes": 274643
+          "bytes": 176422,
+          "sha256": "2b0bd45f3402d8c362dc8da09c74b1e920b320f6481df6b4faafbefea0a062bb",
+          "gzipBytes": 176422
         }
       ],
       "textures": {
@@ -10262,7 +10262,7 @@
         "ranges": {
           "9ca4be6f2b9683842934ba6877d617a3.png": {
             "offset": 4,
-            "bytes": 274639
+            "bytes": 176418
           }
         }
       }
@@ -10413,6 +10413,6 @@
       }
     }
   },
-  "buildId": "c814a6a47580e12f1cb4",
-  "packageBase": "versions/c814a6a47580e12f1cb4/"
+  "buildId": "b6735cd0ee5d052b6fbc",
+  "packageBase": "versions/b6735cd0ee5d052b6fbc/"
 }
