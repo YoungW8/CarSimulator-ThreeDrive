@@ -6953,9 +6953,9 @@
       "files": [
         {
           "url": "starter-materials.json",
-          "bytes": 12088,
-          "sha256": "739af67eb72fa08bbb9d57fc0665ec023961afae7a6fc7505a0c47ff00cbf0d6",
-          "gzipBytes": 1956
+          "bytes": 12539,
+          "sha256": "5c5fc0409b85560fbfb37367d2b22cd013cc0da7e12dacf70c9abfeca9c83e9e",
+          "gzipBytes": 1987
         },
         {
           "url": "starter-materials-textures.bin",
@@ -8359,9 +8359,9 @@
       "files": [
         {
           "url": "start-1.json",
-          "bytes": 664857,
-          "sha256": "63aeb4fa0f34415839cb3b6c787c03a2f4e8efa93874c28300e8fa0e1642b671",
-          "gzipBytes": 69118
+          "bytes": 665484,
+          "sha256": "c2dd74a227daee814fe324741b60a0e72a160ebf4a5e7580bc49a0a25f3f3b04",
+          "gzipBytes": 69130
         }
       ]
     },
@@ -8385,9 +8385,9 @@
       "files": [
         {
           "url": "start-10.json",
-          "bytes": 483197,
-          "sha256": "57e0c3bb5a8743ed37466cc018d402f2ee6eaa1fb6de80b1fb208a357d017c5c",
-          "gzipBytes": 47241
+          "bytes": 483225,
+          "sha256": "fd4c351e9d31f4c1ac5fe76f60a1f427bdf5cdb083b37d75e0af5a139eec1e6d",
+          "gzipBytes": 47244
         }
       ]
     },
@@ -8395,7 +8395,6 @@
       "index": "start-2.json",
       "dependencies": [
         "city-bus",
-        "passengers",
         "starter-geometry-2",
         "starter-geometry-3",
         "starter-geometry-43",
@@ -8414,9 +8413,9 @@
       "files": [
         {
           "url": "start-2.json",
-          "bytes": 115364,
-          "sha256": "9a456d44d195a1410181cdb25afc3a8db256b980e6da222593847f04c703ed4e",
-          "gzipBytes": 14316
+          "bytes": 115505,
+          "sha256": "b89174ec9f5eae43cda2d7f84df447ceb47e2284130cd88755638aca595b3212",
+          "gzipBytes": 14305
         }
       ]
     },
@@ -8443,7 +8442,6 @@
       "index": "start-3.json",
       "dependencies": [
         "city-bus",
-        "passengers",
         "starter-geometry-3",
         "starter-geometry-43",
         "starter-geometry-47",
@@ -8454,9 +8452,9 @@
       "files": [
         {
           "url": "start-3.json",
-          "bytes": 53849,
-          "sha256": "09a6eeb0729a2bab5a3145ae1bf45c931f24383c85bd994d72c7e710a562124f",
-          "gzipBytes": 6269
+          "bytes": 53916,
+          "sha256": "67a445447458f44fbba5b57c4e9f54b5947960a83f06c179d63536401a5a3413",
+          "gzipBytes": 6259
         }
       ]
     },
@@ -8486,9 +8484,9 @@
       "files": [
         {
           "url": "start-4.json",
-          "bytes": 740456,
-          "sha256": "a5265bb24671c70df849be1149a2b67c592969239c57b446d7f1d32cb38b1290",
-          "gzipBytes": 95467
+          "bytes": 740614,
+          "sha256": "44f7586e1299e05d538684a516dad592b73aaffd88bb816ae37b5f5591e2dcab",
+          "gzipBytes": 95470
         }
       ]
     },
@@ -8516,9 +8514,9 @@
       "files": [
         {
           "url": "start-40.json",
-          "bytes": 113705,
-          "sha256": "70de059cb0eaa173a951a88c809393ef150e66a6c7adf7ad0d5dcd6b65b495fc",
-          "gzipBytes": 16789
+          "bytes": 113803,
+          "sha256": "767542993935e6e1758bfd63adde170f879c7bd6e9d6186b26eccb4c7df44c8d",
+          "gzipBytes": 16791
         }
       ]
     },
@@ -8526,7 +8524,6 @@
       "index": "start-41.json",
       "dependencies": [
         "city-bus",
-        "passengers",
         "starter-geometry-41",
         "starter-geometry-43",
         "starter-geometry-47",
@@ -8539,9 +8536,9 @@
       "files": [
         {
           "url": "start-41.json",
-          "bytes": 149025,
-          "sha256": "197bf0a51bbb337316b8861a0c2a59de77584dc07a2846be36c2cc0a394bb9f8",
-          "gzipBytes": 17051
+          "bytes": 149316,
+          "sha256": "f8013fa8be2d0ad95c9211d3ac81bb5c2eb438c3d3ead9da0b28ba3c0abff34b",
+          "gzipBytes": 17038
         }
       ]
     },
@@ -8565,9 +8562,9 @@
       "files": [
         {
           "url": "start-42.json",
-          "bytes": 189717,
-          "sha256": "23e84649d3db14fc061c581f803817d38a1d588b2fc25e458ec69691a5876780",
-          "gzipBytes": 28311
+          "bytes": 189900,
+          "sha256": "1ddadedf94302a88c53def5797fe23367708aacd2d59add692dab4722d98a616",
+          "gzipBytes": 28316
         }
       ]
     },
@@ -8589,9 +8586,9 @@
       "files": [
         {
           "url": "start-43.json",
-          "bytes": 525811,
-          "sha256": "fa2b619aee04d909e89072a1d56460d98691df772a4d50a03beb63157b957ac4",
-          "gzipBytes": 58926
+          "bytes": 526153,
+          "sha256": "4ff08c7acfc2eb00abb1475ae0f5288ce63070bc83461546bd6be34d0c2f532e",
+          "gzipBytes": 58935
         }
       ]
     },
@@ -8615,9 +8612,9 @@
       "files": [
         {
           "url": "start-46.json",
-          "bytes": 262194,
-          "sha256": "65335fad258c6d3f03f838e9f3019ffd3bdee61d88b59c373978137643b900db",
-          "gzipBytes": 39669
+          "bytes": 262304,
+          "sha256": "74dadeb652e980288c47c98491fcec89874a49a3a7e4d6ea14e0aebe3786f955",
+          "gzipBytes": 39675
         }
       ]
     },
@@ -8660,9 +8657,9 @@
       "files": [
         {
           "url": "start-6.json",
-          "bytes": 374276,
-          "sha256": "b5b0810aee1900b22e33bbe710586f3c1d1ac58cfd28fdc2cf2b5ac477dada78",
-          "gzipBytes": 47914
+          "bytes": 374378,
+          "sha256": "6b0ccd7db1dfee99b754f17ccec73346cc2c973ffe79edbec25586fb8282b9d8",
+          "gzipBytes": 47913
         }
       ]
     },
@@ -8689,9 +8686,9 @@
       "files": [
         {
           "url": "start-8.json",
-          "bytes": 1026423,
-          "sha256": "4ff1e5e28300c41539531f2f14623a4c712396f216a6c9986936229cca478fa3",
-          "gzipBytes": 111793
+          "bytes": 1026552,
+          "sha256": "5873aab4a2f5fc5472d5d63c171d14849273b459ee4f435ff3361805c754e4ef",
+          "gzipBytes": 111803
         }
       ]
     },
@@ -8716,9 +8713,9 @@
       "files": [
         {
           "url": "start-c.json",
-          "bytes": 577589,
-          "sha256": "ad5d370652164471757f20f1f05896617f788b2523a9015e753ae50e5b91d82a",
-          "gzipBytes": 64475
+          "bytes": 577667,
+          "sha256": "6759f786a99c1a220c3843450c109f651421383948bc1ca87aa2f39bd2cf11d5",
+          "gzipBytes": 64479
         }
       ]
     },
@@ -8726,7 +8723,6 @@
       "index": "approach-1.json",
       "dependencies": [
         "city-bus",
-        "passengers",
         "starter-geometry-1",
         "starter-geometry-3",
         "starter-geometry-43",
@@ -8745,9 +8741,9 @@
         },
         {
           "url": "approach-1.json",
-          "bytes": 20342,
-          "sha256": "f1f36849002407870bf76039775893a33239036bab9b085327d8da1bc4b994ad",
-          "gzipBytes": 4144
+          "bytes": 20361,
+          "sha256": "8628a7e220cd287dcecff5ed7862e3bdae78bc29f87379af3fa866df6208a581",
+          "gzipBytes": 4136
         }
       ]
     },
@@ -8786,9 +8782,9 @@
         },
         {
           "url": "approach-10.json",
-          "bytes": 225826,
-          "sha256": "b41f8e572f89f9382723d6de0066fef774bfe0fe5eba8b0192c5509f8402a126",
-          "gzipBytes": 33253
+          "bytes": 225920,
+          "sha256": "531d55e813165dbec7726f5de048c6025bc065a8b5a2923b3c7c45f8fbe7e274",
+          "gzipBytes": 33256
         },
         {
           "url": "approach-10-building-indices.bin",
@@ -8850,7 +8846,6 @@
       "dependencies": [
         "approach-10",
         "city-bus",
-        "passengers",
         "starter-geometry-18",
         "starter-geometry-4",
         "starter-geometry-40",
@@ -8877,9 +8872,9 @@
         },
         {
           "url": "approach-2.json",
-          "bytes": 114621,
-          "sha256": "41e5f417a7c82fbe0a51e7be40f59c16a67ac74f80b14994c872182eb77c11e5",
-          "gzipBytes": 17059
+          "bytes": 114658,
+          "sha256": "595013420b039151e4dbb200c89624534ca1ea116d475eb0fedae614812c3c19",
+          "gzipBytes": 17051
         },
         {
           "url": "approach-2-building-indices.bin",
@@ -9019,9 +9014,9 @@
         },
         {
           "url": "approach-4.json",
-          "bytes": 415254,
-          "sha256": "64a11fae1e0612464a5c46d874027d305a82bb2d6ada96da40b9cf2bd683c61a",
-          "gzipBytes": 50710
+          "bytes": 415408,
+          "sha256": "fd6ededf8a08701486707b214c1cded1e74fea2feef5fb70565c54bbe9830aad",
+          "gzipBytes": 50717
         },
         {
           "url": "approach-4-textures.bin",
@@ -9099,9 +9094,9 @@
         },
         {
           "url": "approach-40.json",
-          "bytes": 414142,
-          "sha256": "f3f8dc67000218c9a3b28980bbcea9c2e243968b04ae106a29f481e7d5fd7362",
-          "gzipBytes": 51105
+          "bytes": 414232,
+          "sha256": "461c4b1e5e6943e340226e1b40a4d49a10eab7df9d766070ef669fff0c591b4b",
+          "gzipBytes": 51112
         },
         {
           "url": "approach-40-building-indices.bin",
@@ -9198,7 +9193,6 @@
     "approach-46": {
       "index": "approach-46.json",
       "dependencies": [
-        "passengers",
         "starter-geometry-c",
         "starter-materials",
         "starter-small-geometry"
@@ -9212,9 +9206,9 @@
         },
         {
           "url": "approach-46.json",
-          "bytes": 3459,
-          "sha256": "cde2f86ae7482bd191bbf80d300396474585aae66ec81d7e3e19bd06f595832a",
-          "gzipBytes": 1062
+          "bytes": 3474,
+          "sha256": "49bced41a7b2f6b03a8c3ca86d671ff0ae417e114daf357dbae07b1a72e45570",
+          "gzipBytes": 1056
         },
         {
           "url": "approach-46-building-indices.bin",
@@ -9240,7 +9234,6 @@
       "index": "approach-5.json",
       "dependencies": [
         "city-bus",
-        "passengers",
         "starter-geometry-43",
         "starter-geometry-47",
         "starter-geometry-4f",
@@ -9256,9 +9249,9 @@
         },
         {
           "url": "approach-5.json",
-          "bytes": 8338,
-          "sha256": "ab04eddac5550300bfdbd359e33d8641fb68f36fad2147f7a645497da7dd747c",
-          "gzipBytes": 1814
+          "bytes": 8365,
+          "sha256": "962d584fb6aa76a69e369d851f2f0d9d318416ea8ff74692eee018a5ca8716dd",
+          "gzipBytes": 1807
         }
       ]
     },
@@ -9267,7 +9260,6 @@
       "dependencies": [
         "approach-40",
         "city-bus",
-        "passengers",
         "starter-geometry-18",
         "starter-geometry-4",
         "starter-geometry-43",
@@ -9296,9 +9288,9 @@
         },
         {
           "url": "approach-6.json",
-          "bytes": 93216,
-          "sha256": "0f1883ac0ee4b327c166ffadb149eed31812dfd68e9f0e8339b0039bdb79cdda",
-          "gzipBytes": 15598
+          "bytes": 93241,
+          "sha256": "1376d3143ab2d9d0a755f2edcdf71172eb1f45848a143aaa210316564074f7cf",
+          "gzipBytes": 15587
         },
         {
           "url": "approach-6-building-indices.bin",
@@ -9324,7 +9316,6 @@
       "dependencies": [
         "approach-40",
         "city-bus",
-        "passengers",
         "starter-geometry-43",
         "starter-geometry-4f",
         "starter-geometry-e",
@@ -9339,9 +9330,9 @@
         },
         {
           "url": "approach-7.json",
-          "bytes": 7624,
-          "sha256": "b7825c27d933fb245121a503f0e4f2d3fd7ce6a6b5f8445ca1f15bb6aceaf22f",
-          "gzipBytes": 1485
+          "bytes": 7665,
+          "sha256": "8e93aa1abcfcb7d041115d3d15628579a521451e7e6b77a6e84e2571561bface",
+          "gzipBytes": 1478
         }
       ]
     },
@@ -9381,9 +9372,9 @@
         },
         {
           "url": "approach-8.json",
-          "bytes": 238726,
-          "sha256": "f5e7efad3ffe1fc2e82d7a1c2a0ecd9d81f4c914431bb033f9aa6692d5be0b57",
-          "gzipBytes": 35224
+          "bytes": 238788,
+          "sha256": "ea591a689f4e9a13d283a6ea700a289cd611ba0eaa2c144f529d46d5c7d0e283",
+          "gzipBytes": 35232
         }
       ]
     },
@@ -9425,7 +9416,6 @@
         "approach-20",
         "approach-8",
         "city-bus",
-        "passengers",
         "starter-geometry-10",
         "starter-geometry-14",
         "starter-geometry-18",
@@ -9453,9 +9443,9 @@
         },
         {
           "url": "corridor-18.json",
-          "bytes": 495622,
-          "sha256": "d7acd74fc0bf0a9aa182968437a8b5f594ad6a84c91901ecb395399e11671ccc",
-          "gzipBytes": 83342
+          "bytes": 495655,
+          "sha256": "88763846af0e058047c14bc33005bca7eaf6d192b790f354c8c1428be93b1fc9",
+          "gzipBytes": 83335
         },
         {
           "url": "corridor-18-building-indices.bin",
@@ -9546,9 +9536,9 @@
         },
         {
           "url": "corridor-20.json",
-          "bytes": 110256,
-          "sha256": "487a81f28bd595d3aa2a31a7df05c2048eb38f519448f98fabf4c90705fe938f",
-          "gzipBytes": 17266
+          "bytes": 110322,
+          "sha256": "5365dc0d3a6c35069a069e18b9e818cc4b0361c7fce551c3218d6597e0afe0c1",
+          "gzipBytes": 17269
         }
       ]
     },
@@ -9556,7 +9546,6 @@
       "index": "corridor-24.json",
       "dependencies": [
         "city-bus",
-        "passengers",
         "starter-geometry-1",
         "starter-geometry-18",
         "starter-geometry-2",
@@ -9583,9 +9572,9 @@
         },
         {
           "url": "corridor-24.json",
-          "bytes": 116658,
-          "sha256": "4fb597a5f120695ef1170bb9d79916fb0a81f64896fb71bb582fa4bc6e26e394",
-          "gzipBytes": 14040
+          "bytes": 116679,
+          "sha256": "99f320c16ce29b8ac7755142528543948060ea60dfcff4e605f3d02e1835929e",
+          "gzipBytes": 14029
         },
         {
           "url": "corridor-24-building-indices.bin",
@@ -9648,9 +9637,9 @@
         },
         {
           "url": "corridor-4.json",
-          "bytes": 270966,
-          "sha256": "51d5f1cce8f08141ee639b19df75821fe95ecc7e09d35e7390c573be0632e2bf",
-          "gzipBytes": 37611
+          "bytes": 271076,
+          "sha256": "afeaab7052af97f1b1bf075213ae063ec08aaf805b031f288307e6515459be8f",
+          "gzipBytes": 37617
         },
         {
           "url": "corridor-4-building-indices.bin",
@@ -9733,9 +9722,9 @@
         },
         {
           "url": "corridor-40.json",
-          "bytes": 4831586,
-          "sha256": "0efea71400d6ff2b2188dcb048d104ca723c3419035cd0aa2b1d08bbc6e0bda9",
-          "gzipBytes": 335200
+          "bytes": 4831662,
+          "sha256": "7daa129fa67fdb7278746cf3c606079ab5d1b85a4e0e56e8f1ad8d9c4330c4d8",
+          "gzipBytes": 335213
         },
         {
           "url": "corridor-40-textures.bin",
@@ -9956,9 +9945,9 @@
         },
         {
           "url": "world-view.json",
-          "bytes": 4459146,
-          "sha256": "293a4b274253dcc44cb70dd6964613fba29561ead02760af3caa9d8dc6a0ec21",
-          "gzipBytes": 526649
+          "bytes": 4459729,
+          "sha256": "748e03939ce9d5e851c4ad6bce0e90ee0929b4c5251df5075592fe32f8bf3350",
+          "gzipBytes": 526691
         },
         {
           "url": "world-view-textures.bin",
@@ -10424,6 +10413,6 @@
       }
     }
   },
-  "buildId": "9f1cac23eba73c258857",
-  "packageBase": "versions/9f1cac23eba73c258857/"
+  "buildId": "c814a6a47580e12f1cb4",
+  "packageBase": "versions/c814a6a47580e12f1cb4/"
 }
