@@ -6780,9 +6780,10 @@
       "files": [
         {
           "url": "city-bus.bin",
-          "bytes": 7506632,
-          "sha256": "412b316911c82e6b1a3560049100d99817e5b114059fc1abcd964d86ebbb4e2d",
-          "gzipBytes": 2046028
+          "bytes": 3763968,
+          "sha256": "9b86567c0aaffa584c7eac8c12cf9e46872ffcf914f74f24083bf88a1ca12863",
+          "gzipBytes": 1357316,
+          "compactGeometryBytes": 7506632
         },
         {
           "url": "city-bus.json",
@@ -6819,9 +6820,10 @@
       "files": [
         {
           "url": "passengers.bin",
-          "bytes": 11662292,
-          "sha256": "3ddb13e0e222c1d61129772a4feef2ba75c4ca1217f2b1549b2b93dba90ab858",
-          "gzipBytes": 3630051
+          "bytes": 5852424,
+          "sha256": "55eb14341daaf0e94886c40f808c11dea63510d2913d2d872509a9f25756d23e",
+          "gzipBytes": 1964042,
+          "compactGeometryBytes": 11662292
         },
         {
           "url": "passengers.json",
@@ -6863,9 +6865,10 @@
       "files": [
         {
           "url": "traffic.bin",
-          "bytes": 11308408,
-          "sha256": "c93da7679aa3810b8f517694fad557be0723fff6db1a5b5ea80ede1a4d5731be",
-          "gzipBytes": 3654613
+          "bytes": 5679008,
+          "sha256": "e514d3d9c2c5f9d90edfc43be86d814a4ed8e7e81c0b10189323f1f35b17ebb2",
+          "gzipBytes": 2199993,
+          "compactGeometryBytes": 11308408
         },
         {
           "url": "traffic.json",
@@ -6916,9 +6919,10 @@
       "files": [
         {
           "url": "road-events.bin",
-          "bytes": 5618564,
-          "sha256": "0e149798394ab503b1db3fededeb0b86b23a87e60d7a8e9e6e97b485d7c38142",
-          "gzipBytes": 1521377
+          "bytes": 2818248,
+          "sha256": "145a1df4eb4114933c31a9ad19160507fc6c5d68f8b4c079d0b237f7be550aa3",
+          "gzipBytes": 930596,
+          "compactGeometryBytes": 5618564
         },
         {
           "url": "road-events.json",
@@ -7036,9 +7040,10 @@
       "files": [
         {
           "url": "starter-geometry-1.bin",
-          "bytes": 20110064,
-          "sha256": "a6390cf769a14653d83f3454defd3a9398e4f40fda60f7766de97688da2f15a6",
-          "gzipBytes": 4878997
+          "bytes": 10545276,
+          "sha256": "9a2c9b7119d449989b01420b81c1038807778cb3673a342c0517dc4fa531239a",
+          "gzipBytes": 3173480,
+          "compactGeometryBytes": 20110064
         },
         {
           "url": "starter-geometry-1.json",
@@ -7134,9 +7139,10 @@
       "files": [
         {
           "url": "starter-geometry-2.bin",
-          "bytes": 1711104,
-          "sha256": "0145882b51bfdd67c219b3322ea8003ff752c87c58b7f165c4f6b1bbf3829502",
-          "gzipBytes": 429442
+          "bytes": 856648,
+          "sha256": "03df3dd09a3a2d1649b632aa96352b99f8b38ff408bc83bef086570974f36509",
+          "gzipBytes": 275819,
+          "compactGeometryBytes": 1711104
         },
         {
           "url": "starter-geometry-2.json",
@@ -7175,9 +7181,10 @@
       "files": [
         {
           "url": "starter-geometry-3.bin",
-          "bytes": 1945624,
-          "sha256": "75d2969ff832aa11ceee43fb6816dd355fc4e1e30f60c4f7fc50dfcfa1a2697b",
-          "gzipBytes": 433539
+          "bytes": 978676,
+          "sha256": "41b3632919d26f1374f374525dfdb5c04d0e39f043d01c620b36773f51ed35e4",
+          "gzipBytes": 294687,
+          "compactGeometryBytes": 1945624
         },
         {
           "url": "starter-geometry-3.json",
@@ -7211,9 +7218,10 @@
       "files": [
         {
           "url": "starter-geometry-4.bin",
-          "bytes": 2913472,
-          "sha256": "836034233e21e3dfb30ec986c4ff38ba57559f5fdd23b5f84b8e6c67368adb99",
-          "gzipBytes": 770399
+          "bytes": 1463812,
+          "sha256": "091c2650d767e191a746a398dd4b543282d5e17ec96ceb17cd337e92984c5991",
+          "gzipBytes": 501787,
+          "compactGeometryBytes": 2913472
         },
         {
           "url": "starter-geometry-4.json",
@@ -7285,9 +7293,10 @@
       "files": [
         {
           "url": "starter-geometry-6.bin",
-          "bytes": 3301252,
-          "sha256": "5136b901e5b9b2d698deec67e94d051f0524a265b24d8b30a1adeb7de28ce2f9",
-          "gzipBytes": 900976
+          "bytes": 1656508,
+          "sha256": "86332d706241a986c245565e70c7ff9c668030e8ff22575efa83c03b3de35413",
+          "gzipBytes": 581739,
+          "compactGeometryBytes": 3301252
         },
         {
           "url": "starter-geometry-6.json",
@@ -7374,9 +7383,10 @@
       "files": [
         {
           "url": "starter-geometry-8.bin",
-          "bytes": 4709564,
-          "sha256": "9104e0c786b1383dbec69a14dc13f31be4511384651defdfc7006b510b0338bd",
-          "gzipBytes": 1401325
+          "bytes": 2362060,
+          "sha256": "c4d0c5749895109a0ef8ccdc084125135da280e0505773be6e2f71ad2d1f4625",
+          "gzipBytes": 883602,
+          "compactGeometryBytes": 4709564
         },
         {
           "url": "starter-geometry-8.json",
@@ -7434,9 +7444,10 @@
       "files": [
         {
           "url": "starter-geometry-c.bin",
-          "bytes": 9171144,
-          "sha256": "650e620de027b3e5e71b509bb59254a7b1af289556449cec4fbc060b56dfd54c",
-          "gzipBytes": 2587863
+          "bytes": 4599612,
+          "sha256": "48c0bd8747bb342b12584d1e0d3ba5fdf2674e28ea27aaf9371ef4cad40cf80c",
+          "gzipBytes": 1646965,
+          "compactGeometryBytes": 9171144
         },
         {
           "url": "starter-geometry-c.json",
@@ -7600,9 +7611,10 @@
       "files": [
         {
           "url": "starter-geometry-e.bin",
-          "bytes": 1509812,
-          "sha256": "89e51b2a38d4ad6a6818495f6c59ff29a27dea13b0ae4e5235c3a5db559d3ec3",
-          "gzipBytes": 467606
+          "bytes": 757624,
+          "sha256": "9e095aa340d9bb744055041ef0e9f23326afdfd19ac5b57404d57904d00784e8",
+          "gzipBytes": 297522,
+          "compactGeometryBytes": 1509812
         },
         {
           "url": "starter-geometry-e.json",
@@ -7635,9 +7647,10 @@
       "files": [
         {
           "url": "starter-geometry-10.bin",
-          "bytes": 2711576,
-          "sha256": "f449a4dbceb938ef6337a6709764533d3af3de2e1c2aeac3848534b8a5e75bd6",
-          "gzipBytes": 696053
+          "bytes": 1358204,
+          "sha256": "b323d74f7235d448610122202e27a39b59e908d0f2a314111b2ce17fcc1a865d",
+          "gzipBytes": 460844,
+          "compactGeometryBytes": 2711576
         },
         {
           "url": "starter-geometry-10.json",
@@ -7653,9 +7666,10 @@
       "files": [
         {
           "url": "starter-geometry-14.bin",
-          "bytes": 1163304,
-          "sha256": "52cb46f482cf03d8cb3c908d5aaccf2188bbdfbf3c1b26e59566f5c69bf06daf",
-          "gzipBytes": 347976
+          "bytes": 583864,
+          "sha256": "cae5044cdc1c87985ae30ae04d340e7c1d49429110df6b35f4248354f2e440ed",
+          "gzipBytes": 203712,
+          "compactGeometryBytes": 1163304
         },
         {
           "url": "starter-geometry-14.json",
@@ -7690,9 +7704,10 @@
       "files": [
         {
           "url": "starter-geometry-18.bin",
-          "bytes": 329608,
-          "sha256": "d26274661e9223cd5962bccd670309e7951704b410952c5da86eadd79f1a9f9c",
-          "gzipBytes": 99119
+          "bytes": 165364,
+          "sha256": "79cfa46cdfbc68cdbe79874f505d95a8be90e40eed0faf62063c676747e4e1c7",
+          "gzipBytes": 67554,
+          "compactGeometryBytes": 329608
         },
         {
           "url": "starter-geometry-18.json",
@@ -7708,9 +7723,10 @@
       "files": [
         {
           "url": "starter-geometry-40.bin",
-          "bytes": 626552,
-          "sha256": "2337908b8628e63b9799e6971569eba32b20b124381faf6f0d78dcf6c06fe5fd",
-          "gzipBytes": 181080
+          "bytes": 316564,
+          "sha256": "e20abef11b30ad3f59af65d5f2c0768d074117541835b7876014e8a463be5051",
+          "gzipBytes": 106866,
+          "compactGeometryBytes": 626552
         },
         {
           "url": "starter-geometry-40.json",
@@ -7785,9 +7801,10 @@
       "files": [
         {
           "url": "starter-geometry-41.bin",
-          "bytes": 5089136,
-          "sha256": "e2248266d16bca4281cd48a495317982391d2f31a325666437681503b6254ea1",
-          "gzipBytes": 1276768
+          "bytes": 2783156,
+          "sha256": "ad6fafde1c56f779b1342cbe2a60876be948ad04444cd369e2439fd518f9f541",
+          "gzipBytes": 793964,
+          "compactGeometryBytes": 5089136
         },
         {
           "url": "starter-geometry-41.json",
@@ -7820,9 +7837,10 @@
       "files": [
         {
           "url": "starter-geometry-42.bin",
-          "bytes": 1772616,
-          "sha256": "1ddc29d5743b22a261cbf25612ce09369c6da0496443790519d71e61b1fa2847",
-          "gzipBytes": 448760
+          "bytes": 888296,
+          "sha256": "ac76f1837f4c74a76832180478a2b3321ac249ea2006a5f1b8baca8314341116",
+          "gzipBytes": 300189,
+          "compactGeometryBytes": 1772616
         },
         {
           "url": "starter-geometry-42.json",
@@ -7863,9 +7881,10 @@
       "files": [
         {
           "url": "starter-geometry-43.bin",
-          "bytes": 19450536,
-          "sha256": "80c86b8f4afcb8014ba057e95428575adaf60f9e97ec3fad05d6bc4276b0aa71",
-          "gzipBytes": 4700032
+          "bytes": 10389160,
+          "sha256": "16381cb496805befd9f63dde37c46a2c3cc8696cc8494cf7c03d23f6c423578d",
+          "gzipBytes": 3051628,
+          "compactGeometryBytes": 19450536
         },
         {
           "url": "starter-geometry-43.json",
@@ -7976,9 +7995,10 @@
       "files": [
         {
           "url": "starter-geometry-46.bin",
-          "bytes": 3386744,
-          "sha256": "6634862795ec1e4dc692061d9706da0c420ac478ef194b8fd62b768eae5c5282",
-          "gzipBytes": 897485
+          "bytes": 1700704,
+          "sha256": "84367717fd8863932bf80ffd7ad330e0cdf961fc66fec9e03d87afd01ca91985",
+          "gzipBytes": 605516,
+          "compactGeometryBytes": 3386744
         },
         {
           "url": "starter-geometry-46.json",
@@ -8075,9 +8095,10 @@
       "files": [
         {
           "url": "starter-geometry-47.bin",
-          "bytes": 2335948,
-          "sha256": "9b44bbc2a92241e4cc43a601ee4cd8f9f8f2d7fa3c8197a02ce67e3f1b592714",
-          "gzipBytes": 627911
+          "bytes": 1172336,
+          "sha256": "6a94695fb47b8dea1d0100777238a10815769d00745efe5c216dc222273f78a0",
+          "gzipBytes": 440139,
+          "compactGeometryBytes": 2335948
         },
         {
           "url": "starter-geometry-47.json",
@@ -8131,9 +8152,10 @@
       "files": [
         {
           "url": "starter-geometry-4e.bin",
-          "bytes": 434664,
-          "sha256": "94ea479b406f95ca51e6372e928c008e3607fbdbf26249d3c7656e71a0eb3c31",
-          "gzipBytes": 126326
+          "bytes": 218948,
+          "sha256": "d344801134f282098f0da3347ca33ab6e3906bad6837d707ef0e9b2cbcc7718e",
+          "gzipBytes": 83395,
+          "compactGeometryBytes": 434664
         },
         {
           "url": "starter-geometry-4e.json",
@@ -8169,9 +8191,10 @@
       "files": [
         {
           "url": "starter-geometry-4f.bin",
-          "bytes": 1854368,
-          "sha256": "17c142fabb7c9967fbf98697398659e3af8dece760c4ae98aacc5a98aef79196",
-          "gzipBytes": 549301
+          "bytes": 932488,
+          "sha256": "011f93e182c28ff7491578f89093d1488a356679174ab832f21f98bd9f7d9be7",
+          "gzipBytes": 331854,
+          "compactGeometryBytes": 1854368
         },
         {
           "url": "starter-geometry-4f.json",
@@ -8187,9 +8210,10 @@
       "files": [
         {
           "url": "starter-geometry-50.bin",
-          "bytes": 140144,
-          "sha256": "bada7aea23961ff5a0200545c0085e770b36c6b9209eb99b1e7ae0178a191442",
-          "gzipBytes": 37664
+          "bytes": 70472,
+          "sha256": "7790ebadd460cabdb02f1b2c9dc852bf0095cb3870a3edf399d185c3eff9043f",
+          "gzipBytes": 25342,
+          "compactGeometryBytes": 140144
         },
         {
           "url": "starter-geometry-50.json",
@@ -8205,9 +8229,10 @@
       "files": [
         {
           "url": "starter-geometry-5d.bin",
-          "bytes": 660476,
-          "sha256": "9c0cd9ce076ceff869e5b4f559e3ba75b425b5aa83658a84dd8a74b196045abb",
-          "gzipBytes": 221911
+          "bytes": 331608,
+          "sha256": "2061a420dbe2f8f965c768115b378bd4392078294875a99521328f4420698309",
+          "gzipBytes": 130266,
+          "compactGeometryBytes": 660476
         },
         {
           "url": "starter-geometry-5d.json",
@@ -8225,9 +8250,10 @@
       "files": [
         {
           "url": "starter-geometry-5e.bin",
-          "bytes": 165368,
-          "sha256": "9696cf6ca36d64d9d339342a938f215d1c47ff45d381353b4f034bfd8b86ab6b",
-          "gzipBytes": 57664
+          "bytes": 83316,
+          "sha256": "952d28fdb3598aba202906dc5a07b6d8c6b9edeb7dac12ecddf96bac453c2292",
+          "gzipBytes": 33181,
+          "compactGeometryBytes": 165368
         },
         {
           "url": "starter-geometry-5e.json",
@@ -8245,9 +8271,10 @@
       "files": [
         {
           "url": "starter-geometry-5f.bin",
-          "bytes": 1336064,
-          "sha256": "cf9ab1a3de4cf0df616bac29782c4608c860bba7ba572c43937ca080dd1fafe5",
-          "gzipBytes": 397651
+          "bytes": 672456,
+          "sha256": "ece5574f74d0d1a3a896689fbe01dd5c7cf3a95d263ae11cbaeedc35cd9507a1",
+          "gzipBytes": 246639,
+          "compactGeometryBytes": 1336064
         },
         {
           "url": "starter-geometry-5f.json",
@@ -8263,9 +8290,10 @@
       "files": [
         {
           "url": "starter-geometry-6f.bin",
-          "bytes": 252344,
-          "sha256": "b56614946a42f74393eceff6fc08f5cdecbe031752e7845e431f9f318947cd66",
-          "gzipBytes": 85347
+          "bytes": 126472,
+          "sha256": "3d4c787ef8239d688e1ff2647eb15f6c59062ff8f2a2445a41e2e0a99a40c33f",
+          "gzipBytes": 54909,
+          "compactGeometryBytes": 252344
         },
         {
           "url": "starter-geometry-6f.json",
@@ -8283,9 +8311,10 @@
       "files": [
         {
           "url": "starter-geometry-7f.bin",
-          "bytes": 6695224,
-          "sha256": "58ed8d84de2f17d4f41169225c33a3eff8d0a4dd6730073d398554c631d2e7da",
-          "gzipBytes": 2334444
+          "bytes": 3364144,
+          "sha256": "0623c889c2aca8ee443b0fb6d8eb245ff8c523823d9aa172934ca30972b0ca34",
+          "gzipBytes": 1447012,
+          "compactGeometryBytes": 6695224
         },
         {
           "url": "starter-geometry-7f.json",
@@ -8303,9 +8332,10 @@
       "files": [
         {
           "url": "starter-small-geometry.bin",
-          "bytes": 1125668,
-          "sha256": "83483ef14bd448e2f7ac266180b56b4f643d17062e2ae8ac167da6a9e49d3e98",
-          "gzipBytes": 331614
+          "bytes": 567688,
+          "sha256": "38671075fe09e7d8c1d05318d1b30588e47a1d0282eae127729b145c0b5fd55e",
+          "gzipBytes": 215118,
+          "compactGeometryBytes": 1125668
         },
         {
           "url": "starter-small-geometry.json",
@@ -8735,9 +8765,10 @@
       "files": [
         {
           "url": "approach-1.bin",
-          "bytes": 182544,
-          "sha256": "9bcb7ca8364bb9a07ea1f35b9a0b80b87dc96cba06835f05c6753085d30ee4f7",
-          "gzipBytes": 46423
+          "bytes": 91576,
+          "sha256": "c6486aa2f64d317b8d4eeacf2e5b09682ba538baa6bd003538397cc2f3a5dc61",
+          "gzipBytes": 34376,
+          "compactGeometryBytes": 182544
         },
         {
           "url": "approach-1.json",
@@ -8776,9 +8807,10 @@
       "files": [
         {
           "url": "approach-10.bin",
-          "bytes": 3475248,
-          "sha256": "584d2172803b07f741c91bae8d9832ab8bc0674bef84984ce5d98a87696c2136",
-          "gzipBytes": 987927
+          "bytes": 1744504,
+          "sha256": "1347ef33b5f0f364fc7b3c02fa92a1fdfb35d12ee132c96119c84631241efbe9",
+          "gzipBytes": 612710,
+          "compactGeometryBytes": 3475248
         },
         {
           "url": "approach-10.json",
@@ -8866,9 +8898,10 @@
       "files": [
         {
           "url": "approach-2.bin",
-          "bytes": 1170904,
-          "sha256": "3cab2da3de4db964046b53bd9c1c869bd008e7da06222dd3706a8de62414d2dc",
-          "gzipBytes": 325813
+          "bytes": 588724,
+          "sha256": "97ea0efc7a2c46f7ff666e9f5ddfcec257586cf9a2ac02895ac39ad6b3cacb5f",
+          "gzipBytes": 205621,
+          "compactGeometryBytes": 1170904
         },
         {
           "url": "approach-2.json",
@@ -8941,9 +8974,10 @@
       "files": [
         {
           "url": "approach-20.bin",
-          "bytes": 40728,
-          "sha256": "6fc704160931df8ed4aba3d2e1d6316f80e0c8c05fca7a41bf66bab797caba06",
-          "gzipBytes": 12344
+          "bytes": 20608,
+          "sha256": "4aa59e245d0efbd3a947d3beed17a747c7309dccdb4546c88ecc870d8859af08",
+          "gzipBytes": 9666,
+          "compactGeometryBytes": 40728
         },
         {
           "url": "approach-20.json",
@@ -8968,9 +9002,10 @@
       "files": [
         {
           "url": "approach-28.bin",
-          "bytes": 10552,
-          "sha256": "1cd3ad308aafbd9b7ddff6f43f017203fda63001ede8eafc2b17af1c0f8e6e77",
-          "gzipBytes": 3254
+          "bytes": 5468,
+          "sha256": "b441b62e4cbd65dd5ac5592864153bc0601cbe20801cf12f7d26faba930799da",
+          "gzipBytes": 2228,
+          "compactGeometryBytes": 10552
         },
         {
           "url": "approach-28.json",
@@ -9008,9 +9043,10 @@
       "files": [
         {
           "url": "approach-4.bin",
-          "bytes": 1540152,
-          "sha256": "7e10651283db937131f319df8d055ebb0787cbd6d8a5155876a217200f509e3e",
-          "gzipBytes": 408788
+          "bytes": 770964,
+          "sha256": "b6f82fdc44b903ab900ef1476996fe58b08594b9835ae67bf7b67dbcde998152",
+          "gzipBytes": 283622,
+          "compactGeometryBytes": 1540152
         },
         {
           "url": "approach-4.json",
@@ -9088,9 +9124,10 @@
       "files": [
         {
           "url": "approach-40.bin",
-          "bytes": 10841556,
-          "sha256": "bd0776ae92b5decef0aa6d620a818f4edc4bb25cb8a9e38d23b8500a159b3a61",
-          "gzipBytes": 3141692
+          "bytes": 5671132,
+          "sha256": "89ea9267ef8b315e0ad1d6f55e5203ba89e975f99c4177a8401ac770379d36ac",
+          "gzipBytes": 2045945,
+          "compactGeometryBytes": 10841556
         },
         {
           "url": "approach-40.json",
@@ -9200,9 +9237,10 @@
       "files": [
         {
           "url": "approach-46.bin",
-          "bytes": 241600,
-          "sha256": "3e4c7801f60b1097a2b9e46811982f6281def02ee853aa6ef683c916914f74c7",
-          "gzipBytes": 48252
+          "bytes": 121116,
+          "sha256": "71b96bc24a53c8089de6f9de27d6f807a90c441bd2c6c540b52fd10eb424aea2",
+          "gzipBytes": 33407,
+          "compactGeometryBytes": 241600
         },
         {
           "url": "approach-46.json",
@@ -9243,9 +9281,10 @@
       "files": [
         {
           "url": "approach-5.bin",
-          "bytes": 39280,
-          "sha256": "7eaf8b20343cdc7e279be1f822ec3b9e35b770e06ace588aa627c16ab04c80c4",
-          "gzipBytes": 8067
+          "bytes": 20160,
+          "sha256": "b98ae64a2e159509194dca0a640f6e3a8a9cba7dd7d8fb3274e561d37c439add",
+          "gzipBytes": 5875,
+          "compactGeometryBytes": 39280
         },
         {
           "url": "approach-5.json",
@@ -9282,9 +9321,10 @@
       "files": [
         {
           "url": "approach-6.bin",
-          "bytes": 258596,
-          "sha256": "d76f34cb526a177a53bd92220cf7a5f069af1c8ee60f6be6ddaa766ee035e903",
-          "gzipBytes": 73850
+          "bytes": 130296,
+          "sha256": "5bae7579f179ee4bf9dcb02cca8add73d4f5410c4e2b259fa98fc818f52ca7d5",
+          "gzipBytes": 48511,
+          "compactGeometryBytes": 258596
         },
         {
           "url": "approach-6.json",
@@ -9324,9 +9364,10 @@
       "files": [
         {
           "url": "approach-7.bin",
-          "bytes": 3889900,
-          "sha256": "1f7f2062756b9a412d74ef7ecf8f97f5ca98de69e1fa1283325e55d4606fb409",
-          "gzipBytes": 917356
+          "bytes": 2280124,
+          "sha256": "7fafa2dd2262118f5644610e41ae126e9a9f5a97031beed95bba0882211528af",
+          "gzipBytes": 532988,
+          "compactGeometryBytes": 3889900
         },
         {
           "url": "approach-7.json",
@@ -9366,9 +9407,10 @@
       "files": [
         {
           "url": "approach-8.bin",
-          "bytes": 2419612,
-          "sha256": "d954a1e7f7c26bf063e60563195dcfd05002c1eb8c642ccb565691b99f0073d7",
-          "gzipBytes": 732913
+          "bytes": 1213868,
+          "sha256": "2e3d89572d587468496e98e3ee24404267f4608f3b4f7f500f4c0f615f8d6b96",
+          "gzipBytes": 434991,
+          "compactGeometryBytes": 2419612
         },
         {
           "url": "approach-8.json",
@@ -9397,9 +9439,10 @@
       "files": [
         {
           "url": "approach-c.bin",
-          "bytes": 135080,
-          "sha256": "e0704f986014d841bc55f59facee5c730fdfb460b41ef9a61f03c1d24924d070",
-          "gzipBytes": 42448
+          "bytes": 67720,
+          "sha256": "10a7a52dd3c6029083dd92b773689167bb6de0a7e1ff920fa8a1dc4b2f1eac97",
+          "gzipBytes": 26421,
+          "compactGeometryBytes": 135080
         },
         {
           "url": "approach-c.json",
@@ -9437,9 +9480,10 @@
       "files": [
         {
           "url": "corridor-18.bin",
-          "bytes": 1083076,
-          "sha256": "893ceb59e1f7229108f487351cde930be4bca2c3f5f5256999352364e80075e4",
-          "gzipBytes": 291771
+          "bytes": 545312,
+          "sha256": "e7a76f6e2faead347d7f8531eb824582e34105f9a01e091d0a305e877d8f005d",
+          "gzipBytes": 176754,
+          "compactGeometryBytes": 1083076
         },
         {
           "url": "corridor-18.json",
@@ -9530,9 +9574,10 @@
       "files": [
         {
           "url": "corridor-20.bin",
-          "bytes": 35428,
-          "sha256": "550052b2982646446ae78f358c87214665717b445e4607dcd338ce9128a04f27",
-          "gzipBytes": 9997
+          "bytes": 17968,
+          "sha256": "24d1fd853ad216b2cb3a42023f09263a93183e0e7ffbb50e5986ac8ebb2f208b",
+          "gzipBytes": 9037,
+          "compactGeometryBytes": 35428
         },
         {
           "url": "corridor-20.json",
@@ -9566,9 +9611,10 @@
       "files": [
         {
           "url": "corridor-24.bin",
-          "bytes": 367780,
-          "sha256": "774e307dc267705cdbd97222bfe3d106938bcdc0fe12489ca7ebc81fabd2054c",
-          "gzipBytes": 92956
+          "bytes": 184384,
+          "sha256": "78087b684500fd7608ccb724c061ac70e2eecb10b72443c60cca72ac171a78f0",
+          "gzipBytes": 60495,
+          "compactGeometryBytes": 367780
         },
         {
           "url": "corridor-24.json",
@@ -9631,9 +9677,10 @@
       "files": [
         {
           "url": "corridor-4.bin",
-          "bytes": 2195328,
-          "sha256": "0ddea6f0f5628589064e604cbb469ed835855b4d6d1904914ab59b93a4392471",
-          "gzipBytes": 685578
+          "bytes": 1100784,
+          "sha256": "a338e3242e7284231eed52abec6f059e427df26cb7a1b2e1ba4c14acf90c288f",
+          "gzipBytes": 419821,
+          "compactGeometryBytes": 2195328
         },
         {
           "url": "corridor-4.json",
@@ -9716,9 +9763,10 @@
       "files": [
         {
           "url": "corridor-40.bin",
-          "bytes": 23720656,
-          "sha256": "db4b06661cbe2a03c55abf1b6c6f99d31628db46a04a2d29cc6f76635b1a1481",
-          "gzipBytes": 6198647
+          "bytes": 11962016,
+          "sha256": "4396a9c33a5802c358bf6503c411471a07d1b927eb1ee4460d2f1cc76c910e2a",
+          "gzipBytes": 3980011,
+          "compactGeometryBytes": 23720656
         },
         {
           "url": "corridor-40.json",
@@ -9939,9 +9987,10 @@
       "files": [
         {
           "url": "world-view.bin",
-          "bytes": 21235028,
-          "sha256": "1368b361071b5088f94447a02707a0df51873c51d1b1820b982084d070fc580a",
-          "gzipBytes": 5472808
+          "bytes": 10650928,
+          "sha256": "4586b3aaac8d30a8f6a5460762854a9b45664975689af5e8495f65929b536db0",
+          "gzipBytes": 3485047,
+          "compactGeometryBytes": 21235028
         },
         {
           "url": "world-view.json",
@@ -10240,9 +10289,10 @@
       "files": [
         {
           "url": "world-agents.bin",
-          "bytes": 2605596,
-          "sha256": "7f9d2a5d08138873d9bde00184baae7b340e4e2046f5bc51b0317dc3059115e2",
-          "gzipBytes": 970801
+          "bytes": 1306400,
+          "sha256": "05ebb25f144c700274e530542352be4c69e3a2e09a9c09df41c129cc0c0542f8",
+          "gzipBytes": 574371,
+          "compactGeometryBytes": 2605596
         },
         {
           "url": "world-agents.json",
@@ -10413,6 +10463,6 @@
       }
     }
   },
-  "buildId": "b6735cd0ee5d052b6fbc",
-  "packageBase": "versions/b6735cd0ee5d052b6fbc/"
+  "buildId": "209655bf42d53e75b061",
+  "packageBase": "versions/209655bf42d53e75b061/"
 }
