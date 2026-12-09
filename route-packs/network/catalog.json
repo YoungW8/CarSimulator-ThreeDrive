@@ -27,16 +27,23 @@
         "map-surfaces",
         "start-1",
         "start-3",
+        "start-43",
+        "start-47",
         "start-5",
-        "start-7"
+        "start-7",
+        "start-81"
       ],
       "approach": [
         "start-2",
         "start-4",
+        "start-40",
+        "start-42",
+        "start-44",
+        "start-46",
         "start-6",
         "approach-1",
         "approach-3",
-        "approach-7",
+        "approach-43",
         "road-events"
       ],
       "prefetch": [],
@@ -174,36 +181,47 @@
           "map-surfaces",
           "start-1",
           "start-3",
+          "start-43",
+          "start-47",
           "start-5",
-          "start-7"
+          "start-7",
+          "start-81"
         ]
       },
       "world": [
         "start-10",
+        "start-100",
         "start-14",
         "start-18",
         "start-20",
-        "start-40",
+        "start-48",
+        "start-50",
+        "start-54",
         "start-8",
+        "start-80",
         "approach-10",
-        "approach-14",
-        "approach-16",
-        "approach-1c",
+        "approach-100",
         "approach-2",
         "approach-20",
         "approach-4",
         "approach-40",
+        "approach-42",
+        "approach-48",
+        "approach-4c",
+        "approach-5c",
         "approach-6",
         "approach-8",
-        "approach-a",
+        "approach-80",
         "approach-c",
         "corridor-10",
+        "corridor-100",
+        "corridor-120",
+        "corridor-140",
+        "corridor-180",
         "corridor-20",
         "corridor-30",
         "corridor-4",
-        "corridor-40",
-        "corridor-60",
-        "corridor-68",
+        "corridor-80",
         "world-view"
       ],
       "optional": [
@@ -219,6 +237,10 @@
         "map-surfaces",
         "start-2",
         "start-3",
+        "start-42",
+        "start-43",
+        "start-46",
+        "start-47",
         "start-6",
         "start-7"
       ],
@@ -227,13 +249,16 @@
         "start-10",
         "start-14",
         "start-4",
+        "start-40",
+        "start-44",
         "start-5",
-        "approach-16",
+        "start-50",
+        "start-54",
         "approach-2",
         "approach-3",
+        "approach-42",
+        "approach-43",
         "approach-6",
-        "approach-7",
-        "approach-a",
         "road-events"
       ],
       "prefetch": [],
@@ -459,31 +484,43 @@
           "map-surfaces",
           "start-2",
           "start-3",
+          "start-42",
+          "start-43",
+          "start-46",
+          "start-47",
           "start-6",
           "start-7"
         ]
       },
       "world": [
+        "start-100",
         "start-18",
         "start-20",
-        "start-40",
+        "start-48",
         "start-8",
+        "start-80",
+        "start-81",
         "approach-1",
         "approach-10",
-        "approach-14",
-        "approach-1c",
+        "approach-100",
         "approach-20",
         "approach-4",
         "approach-40",
+        "approach-48",
+        "approach-4c",
+        "approach-5c",
         "approach-8",
+        "approach-80",
         "approach-c",
         "corridor-10",
+        "corridor-100",
+        "corridor-120",
+        "corridor-140",
+        "corridor-180",
         "corridor-20",
         "corridor-30",
         "corridor-4",
-        "corridor-40",
-        "corridor-60",
-        "corridor-68",
+        "corridor-80",
         "world-view"
       ],
       "optional": [
@@ -499,7 +536,11 @@
         "map-surfaces",
         "start-14",
         "start-4",
+        "start-44",
+        "start-46",
+        "start-47",
         "start-5",
+        "start-54",
         "start-6",
         "start-7"
       ],
@@ -507,20 +548,23 @@
         "start-1",
         "start-10",
         "start-18",
-        "start-2",
         "start-3",
+        "start-40",
+        "start-42",
+        "start-43",
+        "start-48",
+        "start-50",
         "start-8",
-        "approach-14",
-        "approach-16",
-        "approach-1c",
         "approach-4",
+        "approach-4c",
+        "approach-5c",
         "approach-6",
-        "approach-7",
         "approach-c",
         "road-events"
       ],
       "prefetch": [
         "approach-10",
+        "approach-48",
         "approach-8",
         "corridor-4"
       ],
@@ -1018,26 +1062,38 @@
           "map-surfaces",
           "start-14",
           "start-4",
+          "start-44",
+          "start-46",
+          "start-47",
           "start-5",
+          "start-54",
           "start-6",
           "start-7"
         ]
       },
       "world": [
+        "start-100",
+        "start-2",
         "start-20",
-        "start-40",
+        "start-80",
+        "start-81",
         "approach-1",
+        "approach-100",
         "approach-2",
         "approach-20",
         "approach-3",
         "approach-40",
-        "approach-a",
+        "approach-42",
+        "approach-43",
+        "approach-80",
         "corridor-10",
+        "corridor-100",
+        "corridor-120",
+        "corridor-140",
+        "corridor-180",
         "corridor-20",
         "corridor-30",
-        "corridor-40",
-        "corridor-60",
-        "corridor-68",
+        "corridor-80",
         "world-view"
       ],
       "optional": [
@@ -1052,30 +1108,29 @@
       "starter": [
         "map-surfaces",
         "start-18",
+        "start-48",
         "start-8"
       ],
       "approach": [
         "start-10",
-        "approach-1c",
+        "start-40",
+        "start-50",
+        "approach-48",
+        "approach-4c",
+        "approach-5c",
         "approach-8",
-        "approach-a",
         "approach-c",
         "road-events"
       ],
       "prefetch": [
         "start-14",
-        "start-2",
         "start-4",
-        "start-6",
+        "start-42",
+        "start-44",
+        "start-46",
+        "start-54",
         "approach-10",
-        "approach-14",
-        "approach-16",
-        "approach-2",
-        "approach-3",
-        "approach-4",
-        "approach-6",
-        "approach-7",
-        "corridor-68"
+        "approach-40"
       ],
       "coverage": {
         "start": {
@@ -1742,25 +1797,42 @@
           "traffic",
           "map-surfaces",
           "start-18",
+          "start-48",
           "start-8"
         ]
       },
       "world": [
         "start-1",
+        "start-100",
+        "start-2",
         "start-20",
         "start-3",
-        "start-40",
+        "start-43",
+        "start-47",
         "start-5",
+        "start-6",
         "start-7",
+        "start-80",
+        "start-81",
         "approach-1",
+        "approach-100",
+        "approach-2",
         "approach-20",
-        "approach-40",
+        "approach-3",
+        "approach-4",
+        "approach-42",
+        "approach-43",
+        "approach-6",
+        "approach-80",
         "corridor-10",
+        "corridor-100",
+        "corridor-120",
+        "corridor-140",
+        "corridor-180",
         "corridor-20",
         "corridor-30",
         "corridor-4",
-        "corridor-40",
-        "corridor-60",
+        "corridor-80",
         "world-view"
       ],
       "optional": [
@@ -1770,21 +1842,23 @@
     },
     "east-viaduct": {
       "name": "East Viaduct",
-      "nextRouteId": "airport-express",
+      "nextRouteId": "farm-to-midtown",
       "routePackage": "route-east-viaduct",
       "starter": [
         "map-surfaces",
         "start-10",
         "start-14",
-        "start-18"
+        "start-18",
+        "start-50",
+        "start-54"
       ],
       "approach": [
         "start-4",
+        "start-40",
+        "start-44",
         "start-8",
         "approach-10",
-        "approach-14",
-        "approach-16",
-        "approach-1c",
+        "approach-5c",
         "road-events"
       ],
       "prefetch": [
@@ -2725,32 +2799,47 @@
           "map-surfaces",
           "start-10",
           "start-14",
-          "start-18"
+          "start-18",
+          "start-50",
+          "start-54"
         ]
       },
       "world": [
         "start-1",
+        "start-100",
         "start-2",
         "start-3",
-        "start-40",
+        "start-42",
+        "start-43",
+        "start-46",
+        "start-47",
+        "start-48",
         "start-5",
         "start-6",
         "start-7",
+        "start-80",
+        "start-81",
         "approach-1",
+        "approach-100",
         "approach-2",
         "approach-3",
         "approach-4",
         "approach-40",
+        "approach-42",
+        "approach-43",
+        "approach-48",
+        "approach-4c",
         "approach-6",
-        "approach-7",
         "approach-8",
-        "approach-a",
+        "approach-80",
         "approach-c",
+        "corridor-100",
+        "corridor-120",
+        "corridor-140",
+        "corridor-180",
         "corridor-20",
         "corridor-4",
-        "corridor-40",
-        "corridor-60",
-        "corridor-68",
+        "corridor-80",
         "world-view"
       ],
       "optional": [
@@ -2758,10 +2847,10 @@
         "distance-lod"
       ]
     },
-    "airport-express": {
-      "name": "Airport Express",
-      "nextRouteId": "port-shuttle",
-      "routePackage": "route-airport-express",
+    "farm-to-midtown": {
+      "name": "Farm to Midtown",
+      "nextRouteId": "west-pass",
+      "routePackage": "route-farm-to-midtown",
       "starter": [
         "map-surfaces",
         "start-20"
@@ -2771,7 +2860,6 @@
         "road-events"
       ],
       "prefetch": [
-        "start-1",
         "start-10",
         "start-14",
         "start-18",
@@ -2779,27 +2867,27 @@
         "start-3",
         "start-4",
         "start-40",
+        "start-42",
+        "start-43",
+        "start-44",
+        "start-46",
+        "start-47",
+        "start-48",
+        "start-50",
+        "start-54",
         "start-6",
         "start-7",
         "start-8",
-        "approach-1",
         "approach-10",
-        "approach-14",
-        "approach-16",
-        "approach-1c",
-        "approach-2",
-        "approach-3",
         "approach-4",
         "approach-40",
+        "approach-48",
+        "approach-4c",
+        "approach-5c",
         "approach-6",
-        "approach-7",
-        "approach-8",
-        "approach-a",
-        "approach-c",
+        "corridor-120",
         "corridor-20",
-        "corridor-30",
-        "corridor-60",
-        "corridor-68"
+        "corridor-30"
       ],
       "coverage": {
         "start": {
@@ -2870,131 +2958,137 @@
               -141.5
             ],
             [
-              -1132.0606,
+              -1132,
               -141.5
             ],
             [
-              -1126.1212,
+              -1126,
               -141.5
             ],
             [
-              -1120.1818,
+              -1120,
               -141.5
             ],
             [
-              -1114.2424,
+              -1114,
               -141.5
             ],
             [
-              -1108.303,
+              -1108,
               -141.5
             ],
             [
-              -1102.3636,
+              -1102,
               -141.5
             ],
             [
-              -1096.4242,
+              -1096,
               -141.5
             ],
             [
-              -1090.4848,
+              -1090,
               -141.5
             ],
             [
-              -1084.5455,
+              -1084,
               -141.5
             ],
             [
-              -1078.6061,
+              -1078,
               -141.5
             ],
             [
-              -1072.6667,
+              -1072,
               -141.5
             ],
             [
-              -1066.7273,
+              -1066,
               -141.5
             ],
             [
-              -1060.7879,
+              -1060,
               -141.5
             ],
             [
-              -1054.8485,
+              -1054,
               -141.5
             ],
             [
-              -1048.9091,
+              -1048,
               -141.5
             ],
             [
-              -1042.9697,
+              -1042,
               -141.5
             ],
             [
-              -1037.0303,
+              -1036,
               -141.5
             ],
             [
-              -1031.0909,
+              -1030,
               -141.5
             ],
             [
-              -1025.1515,
+              -1024,
               -141.5
             ],
             [
-              -1019.2121,
+              -1018,
               -141.5
             ],
             [
-              -1013.2727,
+              -1012,
               -141.5
             ],
             [
-              -1007.3333,
+              -1006,
               -141.5
             ],
             [
-              -1001.3939,
+              -1000,
+              -141.5
+            ]
+          ],
+          [
+            [
+              -1000,
               -141.5
             ],
             [
-              -995.4545,
+              -994.2,
               -141.5
             ],
             [
-              -989.5152,
+              -988.4,
               -141.5
             ],
             [
-              -983.5758,
+              -982.6,
               -141.5
             ],
             [
-              -977.6364,
+              -976.8,
               -141.5
             ],
             [
-              -971.697,
+              -971,
               -141.5
             ],
             [
-              -965.7576,
+              -965.2,
               -141.5
             ],
             [
-              -959.8182,
+              -959.4,
               -141.5
             ],
             [
-              -953.8788,
+              -953.6,
               -141.5
             ],
             [
-              -947.9394,
+              -947.8,
               -141.5
             ],
             [
@@ -4155,6 +4249,113 @@
             ],
             [
               107.5,
+              -25.5
+            ]
+          ]
+        ],
+        "approachDistance": 210,
+        "startVisualRadius": 118,
+        "trafficSpawnRadius": 96,
+        "physicsRadius": 132
+      },
+      "metres": [
+        185.3625,
+        1259.5993
+      ],
+      "buses": {
+        "city-bus": [
+          "route-farm-to-midtown",
+          "city-bus",
+          "passengers",
+          "traffic",
+          "map-surfaces",
+          "start-20"
+        ]
+      },
+      "world": [
+        "start-1",
+        "start-100",
+        "start-5",
+        "start-80",
+        "start-81",
+        "approach-1",
+        "approach-100",
+        "approach-2",
+        "approach-3",
+        "approach-42",
+        "approach-43",
+        "approach-8",
+        "approach-80",
+        "approach-c",
+        "corridor-10",
+        "corridor-100",
+        "corridor-140",
+        "corridor-180",
+        "corridor-4",
+        "corridor-80",
+        "world-view"
+      ],
+      "optional": [
+        "world-agents",
+        "distance-lod"
+      ]
+    },
+    "west-pass": {
+      "name": "West Pass",
+      "nextRouteId": "airport-express",
+      "routePackage": "route-west-pass",
+      "starter": [
+        "map-surfaces",
+        "start-40",
+        "start-42",
+        "start-43",
+        "start-44",
+        "start-46",
+        "start-47",
+        "start-48",
+        "start-50",
+        "start-54"
+      ],
+      "approach": [
+        "start-10",
+        "start-14",
+        "start-2",
+        "start-3",
+        "start-4",
+        "start-6",
+        "start-7",
+        "start-8",
+        "approach-40",
+        "approach-42",
+        "approach-43",
+        "approach-48",
+        "approach-4c",
+        "approach-5c",
+        "road-events"
+      ],
+      "prefetch": [
+        "start-1",
+        "start-80",
+        "start-81",
+        "approach-1",
+        "approach-3",
+        "approach-80",
+        "corridor-140"
+      ],
+      "coverage": {
+        "start": {
+          "x": 107.50000008742278,
+          "y": 0,
+          "z": -25.499999999999996
+        },
+        "corridor": [
+          [
+            [
+              107.5,
+              -25.5
+            ],
+            [
+              107.5,
               -27.5
             ],
             [
@@ -4333,6 +4534,12 @@
               202.5,
               -17.5
             ],
+            [
+              202.5,
+              -12.5
+            ]
+          ],
+          [
             [
               202.5,
               -12.5
@@ -4985,6 +5192,94 @@
               266.9615,
               481.267
             ],
+            [
+              268.668,
+              484.241
+            ]
+          ]
+        ],
+        "approachDistance": 210,
+        "startVisualRadius": 118,
+        "trafficSpawnRadius": 96,
+        "physicsRadius": 132
+      },
+      "metres": [
+        155.6732,
+        549.9396
+      ],
+      "buses": {
+        "city-bus": [
+          "route-west-pass",
+          "city-bus",
+          "passengers",
+          "traffic",
+          "map-surfaces",
+          "start-40",
+          "start-42",
+          "start-43",
+          "start-44",
+          "start-46",
+          "start-47",
+          "start-48",
+          "start-50",
+          "start-54"
+        ]
+      },
+      "world": [
+        "start-100",
+        "start-18",
+        "start-20",
+        "start-5",
+        "approach-10",
+        "approach-100",
+        "approach-2",
+        "approach-20",
+        "approach-4",
+        "approach-6",
+        "approach-8",
+        "approach-c",
+        "corridor-10",
+        "corridor-100",
+        "corridor-120",
+        "corridor-180",
+        "corridor-20",
+        "corridor-30",
+        "corridor-4",
+        "corridor-80",
+        "world-view"
+      ],
+      "optional": [
+        "world-agents",
+        "distance-lod"
+      ]
+    },
+    "airport-express": {
+      "name": "Airport Express",
+      "nextRouteId": "port-shuttle",
+      "routePackage": "route-airport-express",
+      "starter": [
+        "map-surfaces",
+        "start-80",
+        "start-81"
+      ],
+      "approach": [
+        "approach-80",
+        "road-events"
+      ],
+      "prefetch": [
+        "start-100",
+        "approach-100",
+        "corridor-180",
+        "corridor-80"
+      ],
+      "coverage": {
+        "start": {
+          "x": 268.668,
+          "y": 8.147,
+          "z": 484.241
+        },
+        "corridor": [
+          [
             [
               268.668,
               484.241
@@ -6395,7 +6690,7 @@
         "physicsRadius": 132
       },
       "metres": [
-        3057.8448,
+        907.2702,
         323.8603
       ],
       "buses": {
@@ -6405,14 +6700,54 @@
           "passengers",
           "traffic",
           "map-surfaces",
-          "start-20"
+          "start-80",
+          "start-81"
         ]
       },
       "world": [
+        "start-1",
+        "start-10",
+        "start-14",
+        "start-18",
+        "start-2",
+        "start-20",
+        "start-3",
+        "start-4",
+        "start-40",
+        "start-42",
+        "start-43",
+        "start-44",
+        "start-46",
+        "start-47",
+        "start-48",
         "start-5",
+        "start-50",
+        "start-54",
+        "start-6",
+        "start-7",
+        "start-8",
+        "approach-1",
+        "approach-10",
+        "approach-2",
+        "approach-20",
+        "approach-3",
+        "approach-4",
+        "approach-40",
+        "approach-42",
+        "approach-43",
+        "approach-48",
+        "approach-4c",
+        "approach-5c",
+        "approach-6",
+        "approach-8",
+        "approach-c",
         "corridor-10",
+        "corridor-100",
+        "corridor-120",
+        "corridor-140",
+        "corridor-20",
+        "corridor-30",
         "corridor-4",
-        "corridor-40",
         "world-view"
       ],
       "optional": [
@@ -6426,10 +6761,10 @@
       "routePackage": "route-port-shuttle",
       "starter": [
         "map-surfaces",
-        "start-40"
+        "start-100"
       ],
       "approach": [
-        "approach-40",
+        "approach-100",
         "road-events"
       ],
       "prefetch": [
@@ -6440,26 +6775,40 @@
         "start-2",
         "start-3",
         "start-4",
+        "start-40",
+        "start-42",
+        "start-43",
+        "start-44",
+        "start-46",
+        "start-47",
+        "start-48",
         "start-5",
+        "start-50",
+        "start-54",
         "start-6",
         "start-7",
         "start-8",
+        "start-80",
+        "start-81",
         "approach-1",
         "approach-10",
-        "approach-14",
-        "approach-16",
-        "approach-1c",
         "approach-2",
         "approach-3",
         "approach-4",
+        "approach-40",
+        "approach-42",
+        "approach-43",
+        "approach-48",
+        "approach-4c",
+        "approach-5c",
         "approach-6",
-        "approach-7",
         "approach-8",
-        "approach-a",
+        "approach-80",
         "approach-c",
-        "corridor-40",
-        "corridor-60",
-        "corridor-68"
+        "corridor-100",
+        "corridor-120",
+        "corridor-140",
+        "corridor-180"
       ],
       "coverage": {
         "start": {
@@ -11264,7 +11613,7 @@
           "passengers",
           "traffic",
           "map-surfaces",
-          "start-40"
+          "start-100"
         ]
       },
       "world": [
@@ -11274,6 +11623,7 @@
         "corridor-20",
         "corridor-30",
         "corridor-4",
+        "corridor-80",
         "world-view"
       ],
       "optional": [
@@ -11337,9 +11687,33 @@
       "files": [
         {
           "url": "route-east-viaduct.json",
-          "bytes": 8423,
-          "sha256": "91cc60137aa4ca561b39d3057e8410fd157fa27aa84930d669cb212a05a3e935",
-          "gzipBytes": 2209
+          "bytes": 8424,
+          "sha256": "ad82fcaea438561a2f5fd73157beba42e5e90e7b0ad328fb48e5ddf248744717",
+          "gzipBytes": 2211
+        }
+      ]
+    },
+    "route-farm-to-midtown": {
+      "index": "route-farm-to-midtown.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "route-farm-to-midtown.json",
+          "bytes": 8551,
+          "sha256": "01273bfd4bdda5f9838f73c910dac41e14a3f293ce0889bc20be8f7128bb8f54",
+          "gzipBytes": 2511
+        }
+      ]
+    },
+    "route-west-pass": {
+      "index": "route-west-pass.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "route-west-pass.json",
+          "bytes": 6366,
+          "sha256": "58105c5ed5793040585ae7fae060b979c31db7e0f41c65a2a32bbed9a1c07f31",
+          "gzipBytes": 2488
         }
       ]
     },
@@ -11349,9 +11723,9 @@
       "files": [
         {
           "url": "route-airport-express.json",
-          "bytes": 20656,
-          "sha256": "a146099474b56e0ae709ff8b3de5ed0616980892577baa24018ff72422aac75e",
-          "gzipBytes": 7130
+          "bytes": 9506,
+          "sha256": "244e8e19323c6ad0a01cd2a62c8f2993f565b2ddc0bc38fad6aa5c78b3d5e7d4",
+          "gzipBytes": 3655
         }
       ]
     },
@@ -11362,7 +11736,7 @@
         {
           "url": "route-port-shuttle.json",
           "bytes": 27252,
-          "sha256": "98629ae0447d75bda185d6a25e3d02743b322fdae9d4ef2cffec1ee747c90efe",
+          "sha256": "8c07812d25b2036dfbc22362a5f5e7801e0ecd762624a93abc134729dc9b2c87",
           "gzipBytes": 9053
         }
       ]
@@ -11546,9 +11920,9 @@
       "files": [
         {
           "url": "starter-materials.json",
-          "bytes": 12424,
-          "sha256": "01659fef6e1a7e23cfc6f96be05397ef765a74d2a12ecb925bf509e90495eb3b",
-          "gzipBytes": 1864
+          "bytes": 12750,
+          "sha256": "9604346c9b90e10693e987e83e7c4e59e346043350634d41a7f2575f732ede09",
+          "gzipBytes": 1914
         },
         {
           "url": "starter-materials-textures.bin",
@@ -11637,15 +12011,15 @@
       "files": [
         {
           "url": "starter-geometry-1.bin",
-          "bytes": 960296,
-          "sha256": "f9f73b32140ea28cb573501a14cc90de60eca65731d9e7ce213adb37eebb01d8",
-          "gzipBytes": 303275
+          "bytes": 917384,
+          "sha256": "93fa7f7ef83f410155d5171e51393983529f90e72148d2872be6b39cf2c53ed7",
+          "gzipBytes": 289658
         },
         {
           "url": "starter-geometry-1.json",
-          "bytes": 2159,
-          "sha256": "affbf2e2297e0b3f095ced5ee94805acdca46bfa544973bf58eb9af34ad944d9",
-          "gzipBytes": 549
+          "bytes": 1082,
+          "sha256": "90d8b119099ef13d46ecaf7ed6f68312abd932e05a79515bd0daae4047674234",
+          "gzipBytes": 354
         }
       ]
     },
@@ -11655,100 +12029,17 @@
       "files": [
         {
           "url": "starter-geometry-2.bin",
-          "bytes": 1824972,
-          "sha256": "bd8bc6619e84be47aa781dbcdeff483ae54ab754a7dd448798909927e232f5c4",
-          "gzipBytes": 522816
+          "bytes": 520888,
+          "sha256": "7ab4057f3eba37909505336f9f4a392d25dffe0057721711a11599bbcef94e36",
+          "gzipBytes": 171072
         },
         {
           "url": "starter-geometry-2.json",
-          "bytes": 13112,
-          "sha256": "22087c3b1a8488f03dbce5f48483ccf700a6820e66958f56ae10005c3c0bf06d",
-          "gzipBytes": 2267
-        },
-        {
-          "url": "starter-geometry-2-building-indices.bin",
-          "bytes": 55608,
-          "sha256": "d70ee99e1f587289b98bf8f90e62ec3f2d498523115d148cbb0e3dffa605adfe",
-          "gzipBytes": 21390
+          "bytes": 2672,
+          "sha256": "a0962c06e417c720d3eac5f264a3e7266f5fd5f9e6fb75812ebb9c4c4dc2c07b",
+          "gzipBytes": 635
         }
-      ],
-      "buildingLod": {
-        "file": "starter-geometry-2-building-indices.bin",
-        "variants": {
-          "1604": [
-            {
-              "offset": 48840,
-              "count": 1692
-            }
-          ],
-          "1661": [
-            {
-              "offset": 0,
-              "count": 3900
-            },
-            null
-          ],
-          "1662": [
-            {
-              "offset": 15600,
-              "count": 2796
-            }
-          ],
-          "1664": [
-            {
-              "offset": 26784,
-              "count": 645
-            }
-          ],
-          "1676": [
-            {
-              "offset": 29364,
-              "count": 2874
-            }
-          ],
-          "1713": [
-            {
-              "offset": 40860,
-              "count": 270
-            },
-            null
-          ],
-          "1714": [
-            {
-              "offset": 41940,
-              "count": 270
-            },
-            null
-          ],
-          "1716": [
-            {
-              "offset": 43020,
-              "count": 162
-            },
-            null
-          ],
-          "1717": [
-            {
-              "offset": 43668,
-              "count": 162
-            },
-            null
-          ],
-          "1719": [
-            {
-              "offset": 44316,
-              "count": 1011
-            }
-          ],
-          "1722": [
-            {
-              "offset": 48360,
-              "count": 120
-            },
-            null
-          ]
-        }
-      }
+      ]
     },
     "starter-geometry-3": {
       "index": "starter-geometry-3.json",
@@ -11756,21 +12047,21 @@
       "files": [
         {
           "url": "starter-geometry-3.bin",
-          "bytes": 2274004,
-          "sha256": "e3c100dd6b622f40c2c8f9b85c2dde4e2a24e8fbf022767f5b96351179399ed3",
-          "gzipBytes": 651704
+          "bytes": 1760292,
+          "sha256": "fa080bca01e1b34b5171057e365e3162cfff2a0661cc62f0f5979edf66cbd3b1",
+          "gzipBytes": 497214
         },
         {
           "url": "starter-geometry-3.json",
-          "bytes": 11540,
-          "sha256": "82cf23ab61c07b8dc663ffaf9abebfa7f4408cf91cf9509ad3f0584a8641a313",
-          "gzipBytes": 2105
+          "bytes": 9442,
+          "sha256": "95a99d5eb69d3b981cc20834c431000d161da63efce0aacab091c6aa841564d4",
+          "gzipBytes": 1747
         },
         {
           "url": "starter-geometry-3-building-indices.bin",
-          "bytes": 26376,
-          "sha256": "a1b2261334ea67658999b2635a1cd3b866a64680b9c72fe3b724d5569468f6fb",
-          "gzipBytes": 10984
+          "bytes": 12840,
+          "sha256": "b29e59b7fa985cdadf8888ba51b5dd127db16a2ec3e35f07339fd8238d3a392d",
+          "gzipBytes": 5895
         }
       ],
       "buildingLod": {
@@ -11778,14 +12069,8 @@
         "variants": {
           "1670": [
             {
-              "offset": 13536,
-              "count": 3210
-            }
-          ],
-          "1671": [
-            {
               "offset": 0,
-              "count": 3384
+              "count": 3210
             }
           ]
         }
@@ -11797,165 +12082,126 @@
       "files": [
         {
           "url": "starter-geometry-4.bin",
-          "bytes": 7393816,
-          "sha256": "fe8c21e84eade1a3af3b2c1045d63f90478f682a4c582b8c318fcb8331f774a1",
-          "gzipBytes": 2061205
+          "bytes": 5759028,
+          "sha256": "617d498567666c280474bb0acc9af6fc44494c108b8e5066827a1f1d324d573d",
+          "gzipBytes": 1638708
         },
         {
           "url": "starter-geometry-4.json",
-          "bytes": 39993,
-          "sha256": "663e944d976f04a2d2b5ee1c5ce549054199740680cf58b94fdb378ae96bdd9b",
-          "gzipBytes": 6743
+          "bytes": 29264,
+          "sha256": "ef1b68fbb7a73774e4adcb1f1b367b34f460e2f7ea2de8ee4a860f787df58956",
+          "gzipBytes": 4989
         },
         {
           "url": "starter-geometry-4-building-indices.bin",
-          "bytes": 201384,
-          "sha256": "0c65caf95b02c314ebb4cf21cbf77584f687859f45157805e3fce5fd5fe841fb",
-          "gzipBytes": 74827
+          "bytes": 168888,
+          "sha256": "601688e6cc6fefc09126f02b4d6d529a59d7830945ca044df21ed306db941cdf",
+          "gzipBytes": 63709
         }
       ],
       "buildingLod": {
         "file": "starter-geometry-4-building-indices.bin",
         "variants": {
-          "1472": [
-            {
-              "offset": 33204,
-              "count": 3039
-            },
-            null
-          ],
-          "1526": [
-            {
-              "offset": 0,
-              "count": 267
-            },
-            null
-          ],
-          "1527": [
-            {
-              "offset": 1068,
-              "count": 261
-            },
-            null
-          ],
           "1536": [
             {
-              "offset": 2112,
+              "offset": 0,
               "count": 6333
-            }
-          ],
-          "1541": [
-            {
-              "offset": 27444,
-              "count": 1440
-            }
-          ],
-          "1552": [
-            {
-              "offset": 45360,
-              "count": 2202
-            }
-          ],
-          "1599": [
-            {
-              "offset": 54168,
-              "count": 915
             }
           ],
           "1837": [
             {
-              "offset": 57828,
+              "offset": 25332,
               "count": 2685
             }
           ],
           "1842": [
             {
-              "offset": 68568,
+              "offset": 36072,
               "count": 2778
             },
             null
           ],
           "1845": [
             {
-              "offset": 79680,
+              "offset": 47184,
               "count": 2634
             }
           ],
           "1848": [
             {
-              "offset": 90216,
+              "offset": 57720,
               "count": 2700
             },
             null
           ],
           "1851": [
             {
-              "offset": 101016,
+              "offset": 68520,
               "count": 2535
             }
           ],
           "1854": [
             {
-              "offset": 111156,
+              "offset": 78660,
               "count": 2244
             },
             null
           ],
           "1857": [
             {
-              "offset": 120132,
+              "offset": 87636,
               "count": 2946
             }
           ],
           "1860": [
             {
-              "offset": 131916,
+              "offset": 99420,
               "count": 2454
             },
             null
           ],
           "1862": [
             {
-              "offset": 141732,
+              "offset": 109236,
               "count": 3561
             }
           ],
           "1866": [
             {
-              "offset": 155976,
+              "offset": 123480,
               "count": 4278
             }
           ],
           "1869": [
             {
-              "offset": 173088,
+              "offset": 140592,
               "count": 1086
             },
             null
           ],
           "1874": [
             {
-              "offset": 177432,
+              "offset": 144936,
               "count": 1086
             },
             null
           ],
           "1878": [
             {
-              "offset": 181776,
+              "offset": 149280,
               "count": 2016
             }
           ],
           "1938": [
             {
-              "offset": 189840,
+              "offset": 157344,
               "count": 1650
             },
             null
           ],
           "1940": [
             {
-              "offset": 196440,
+              "offset": 163944,
               "count": 1236
             },
             null
@@ -11969,74 +12215,35 @@
       "files": [
         {
           "url": "starter-geometry-6.bin",
-          "bytes": 3298664,
-          "sha256": "c656c51618a85b27d1c4edc319a86b250a04e105fcc8acbd839530c93453c4dd",
-          "gzipBytes": 883528
+          "bytes": 1286684,
+          "sha256": "475a4792353d12264d378e47bd67b6cd1271bc73125c007474e6f6b48202c339",
+          "gzipBytes": 342911
         },
         {
           "url": "starter-geometry-6.json",
-          "bytes": 16113,
-          "sha256": "4a21e91dbea8396340a217bab9394a55338fa9050aec3b78223809c470205dad",
-          "gzipBytes": 2794
+          "bytes": 5331,
+          "sha256": "4d56a563a1c42880ac94c00ae6fb91f655c37814205d32e5ac241f271219e432",
+          "gzipBytes": 1087
         },
         {
           "url": "starter-geometry-6-building-indices.bin",
-          "bytes": 124896,
-          "sha256": "c4a133bcc863bb14a633823e6522cb43cfe77bb1612e8426955c0f424b230193",
-          "gzipBytes": 52263
+          "bytes": 50688,
+          "sha256": "20d7d2dc41221caadcccd086e779e7be8e1ae6b28a8b472bc2ae693ac8528b9f",
+          "gzipBytes": 22049
         }
       ],
       "buildingLod": {
         "file": "starter-geometry-6-building-indices.bin",
         "variants": {
-          "1525": [
-            {
-              "offset": 75504,
-              "count": 10026
-            },
-            null
-          ],
-          "1582": [
-            {
-              "offset": 0,
-              "count": 3720
-            }
-          ],
-          "1589": [
-            {
-              "offset": 14880,
-              "count": 2484
-            }
-          ],
           "1612": [
             {
-              "offset": 24816,
+              "offset": 0,
               "count": 2445
             }
           ],
-          "1710": [
-            {
-              "offset": 115608,
-              "count": 1890
-            }
-          ],
-          "1712": [
-            {
-              "offset": 123168,
-              "count": 270
-            },
-            null
-          ],
-          "1715": [
-            {
-              "offset": 124248,
-              "count": 162
-            },
-            null
-          ],
           "1872": [
             {
-              "offset": 34596,
+              "offset": 9780,
               "count": 10227
             }
           ]
@@ -12045,27 +12252,25 @@
     },
     "starter-geometry-7": {
       "index": "starter-geometry-7.json",
-      "dependencies": [
-        "city-bus"
-      ],
+      "dependencies": [],
       "files": [
         {
           "url": "starter-geometry-7.bin",
-          "bytes": 6961124,
-          "sha256": "32a1cdad6b393bafb836e7d3f75a5994d1374ffd7612b48c4d4d4388092f3ab0",
-          "gzipBytes": 2000827
+          "bytes": 3184592,
+          "sha256": "97eb0fa7b6395b6f0e01e06033d4077f575a945fa1588d9fdd2d5bcad851fdf2",
+          "gzipBytes": 925204
         },
         {
           "url": "starter-geometry-7.json",
-          "bytes": 26429,
-          "sha256": "39dc3f31e2040e38659ccae3b146ccb04cee0e7cc309b8bf6ed6dd2bf4f723e3",
-          "gzipBytes": 4558
+          "bytes": 12790,
+          "sha256": "7de657918e51bdf818df69f7d071272874561f25fb7ca9a139aba8d941827380",
+          "gzipBytes": 2290
         },
         {
           "url": "starter-geometry-7-building-indices.bin",
-          "bytes": 169488,
-          "sha256": "421a9700c1aff2f91aa73cda4c9178339fbc00739772759a2763533f2707e187",
-          "gzipBytes": 70210
+          "bytes": 96048,
+          "sha256": "7c240e034ffa8c0e08db308c93b54bed96a3a4b66194ddf9198aa21839ec38af",
+          "gzipBytes": 40223
         }
       ],
       "buildingLod": {
@@ -12102,39 +12307,27 @@
               "count": 3297
             }
           ],
-          "1694": [
-            {
-              "offset": 58872,
-              "count": 8538
-            }
-          ],
           "1698": [
             {
               "offset": 0,
               "count": 180
             }
           ],
-          "1701": [
-            {
-              "offset": 93024,
-              "count": 9822
-            }
-          ],
           "1703": [
             {
-              "offset": 132312,
+              "offset": 58872,
               "count": 180
             }
           ],
           "1707": [
             {
-              "offset": 133032,
+              "offset": 59592,
               "count": 5982
             }
           ],
           "1799": [
             {
-              "offset": 156960,
+              "offset": 83520,
               "count": 3132
             }
           ]
@@ -12147,15 +12340,15 @@
       "files": [
         {
           "url": "starter-geometry-8.bin",
-          "bytes": 27014608,
-          "sha256": "c4561ee528e038970543534103b0463461f8031287bd2ec843b52bc812260710",
-          "gzipBytes": 6655986
+          "bytes": 26994224,
+          "sha256": "f3c1c4f1ca4f80f1b8cc4b079aa8851b4f4b3cfb638e7c7ac3816cfb2de20a47",
+          "gzipBytes": 6652716
         },
         {
           "url": "starter-geometry-8.json",
-          "bytes": 44089,
-          "sha256": "a09603dfbea8aa79950f43ba896eb0ebb4123882cc082a1023ad48ab7c242ec7",
-          "gzipBytes": 7243
+          "bytes": 43804,
+          "sha256": "aae5fa8c9b9c9015804b3b21b76683f522302f2c3de7270e2d3d307dc1153448",
+          "gzipBytes": 7185
         },
         {
           "url": "starter-geometry-8-building-indices.bin",
@@ -12373,26 +12566,6 @@
         }
       }
     },
-    "starter-geometry-a": {
-      "index": "starter-geometry-a.json",
-      "dependencies": [
-        "traffic"
-      ],
-      "files": [
-        {
-          "url": "starter-geometry-a.bin",
-          "bytes": 163688,
-          "sha256": "2dd2fa7b87c5f5811de6c330aaa5fc5119125a6df89559ada5b8fd630dd7b6dd",
-          "gzipBytes": 51977
-        },
-        {
-          "url": "starter-geometry-a.json",
-          "bytes": 1123,
-          "sha256": "3f1c75c021281e7165e845f19da3df8de9022ca0baf905b341a8703466227223",
-          "gzipBytes": 356
-        }
-      ]
-    },
     "starter-geometry-b": {
       "index": "starter-geometry-b.json",
       "dependencies": [],
@@ -12417,33 +12590,15 @@
       "files": [
         {
           "url": "starter-geometry-c.bin",
-          "bytes": 1034316,
-          "sha256": "802d2412811d47f735144ee646a46b4f663536e3a5533e26a734f2fb36aad7fc",
-          "gzipBytes": 341035
+          "bytes": 601320,
+          "sha256": "cabc35f09654c33bb850734af696843374e5ec43036f4dfdbe01a70bc3510fdb",
+          "gzipBytes": 213824
         },
         {
           "url": "starter-geometry-c.json",
-          "bytes": 6395,
-          "sha256": "8a951b3fcdaac1ef8f5a37d28126ad07cf752c5eadcf968c624ed4f5617f81f8",
-          "gzipBytes": 1246
-        }
-      ]
-    },
-    "starter-geometry-e": {
-      "index": "starter-geometry-e.json",
-      "dependencies": [],
-      "files": [
-        {
-          "url": "starter-geometry-e.bin",
-          "bytes": 665712,
-          "sha256": "c5877ff6cb980c8a8eac772d3f282ce33a28cff5b5e028617f41390f12f4b779",
-          "gzipBytes": 204938
-        },
-        {
-          "url": "starter-geometry-e.json",
-          "bytes": 4371,
-          "sha256": "1888cb27b1514550684c74b698aa5a3a4c32927833168b1fa9022e2fdbcf716b",
-          "gzipBytes": 859
+          "bytes": 1480,
+          "sha256": "51f9e4098650ad350f1a232f017ba027106346b76e3f20494420757b3cce2e7f",
+          "gzipBytes": 435
         }
       ]
     },
@@ -12453,15 +12608,15 @@
       "files": [
         {
           "url": "starter-geometry-f.bin",
-          "bytes": 384584,
-          "sha256": "8064bc710a384f7e98763341f641c40b46eae9b92576c03fe71f6fbbfe13ed91",
-          "gzipBytes": 122949
+          "bytes": 241856,
+          "sha256": "4e5a15cdca8aeaea86c4505268bd4cf15c0061cd7188b6f832139fe166a45487",
+          "gzipBytes": 71118
         },
         {
           "url": "starter-geometry-f.json",
-          "bytes": 2346,
-          "sha256": "5e72f63607994442a4ebae86bf40f1976645c887fba75da58ceba1316c32991b",
-          "gzipBytes": 570
+          "bytes": 1706,
+          "sha256": "7c7757fd22899fc1f51929a76fee7d2eba42e0ad1b5454895755f0f3a43c1989",
+          "gzipBytes": 462
         }
       ]
     },
@@ -12471,21 +12626,21 @@
       "files": [
         {
           "url": "starter-geometry-10.bin",
-          "bytes": 23044180,
-          "sha256": "91ffae3ee6430104846a909f57ef5e4a6eabae1072a6c6c79d2ab7c95efd44e2",
-          "gzipBytes": 5710841
+          "bytes": 22303908,
+          "sha256": "d1c5204d5a6dfc47ddb589ff952cbfa0f27a8cd62794ff7a202d1e7de6a8862f",
+          "gzipBytes": 5513603
         },
         {
           "url": "starter-geometry-10.json",
-          "bytes": 76054,
-          "sha256": "1aef2d2beb22078a66bda8cc6582ac1f80559827619ee51fa2ad128c0e1a00e8",
-          "gzipBytes": 10682
+          "bytes": 71485,
+          "sha256": "05d9b2af847a8d4bc99f56f659f87b8a73eb6bfddf9b8a7e7385ed768097bd0b",
+          "gzipBytes": 9951
         },
         {
           "url": "starter-geometry-10-building-indices.bin",
-          "bytes": 1353876,
-          "sha256": "0e30be61e3bd00eff73147814f388fb31021e2ec3dc0e0ab5be4f2b4a319b3d7",
-          "gzipBytes": 548733
+          "bytes": 1316292,
+          "sha256": "7ee8de0ab7cb0ce01d8648a6942deb1bc86cdd7db62b623c673b25d511af11f4",
+          "gzipBytes": 532558
         }
       ],
       "buildingLod": {
@@ -12629,136 +12784,100 @@
           ],
           "1255": [
             {
-              "offset": 1299540,
+              "offset": 1261956,
               "count": 8544
             },
             null
           ],
           "1260": [
             {
-              "offset": 1333716,
+              "offset": 1296132,
               "count": 192
             }
           ],
           "1261": [
             {
-              "offset": 1334484,
+              "offset": 1296900,
               "count": 192
             }
           ],
           "1262": [
             {
-              "offset": 1335252,
+              "offset": 1297668,
               "count": 192
             }
           ],
           "1263": [
             {
-              "offset": 1222068,
+              "offset": 1184484,
               "count": 192
             }
           ],
           "1264": [
             {
-              "offset": 1222836,
+              "offset": 1185252,
               "count": 192
-            }
-          ],
-          "1267": [
-            {
-              "offset": 1184484,
-              "count": 3342
-            }
-          ],
-          "1488": [
-            {
-              "offset": 1197852,
-              "count": 5970
-            }
-          ],
-          "1547": [
-            {
-              "offset": 1221732,
-              "count": 84
             }
           ],
           "1893": [
             {
-              "offset": 1252164,
+              "offset": 1214580,
               "count": 11376
             },
             null
           ],
           "1896": [
             {
-              "offset": 1297668,
+              "offset": 1260084,
               "count": 156
             }
           ],
           "1897": [
             {
-              "offset": 1298292,
+              "offset": 1260708,
               "count": 156
             }
           ],
           "1898": [
             {
-              "offset": 1298916,
+              "offset": 1261332,
               "count": 156
             }
           ],
           "1899": [
             {
-              "offset": 1336020,
+              "offset": 1298436,
               "count": 4272
             },
             null
           ],
           "1902": [
             {
-              "offset": 1353108,
+              "offset": 1315524,
               "count": 192
             }
           ],
           "1930": [
             {
-              "offset": 1223604,
+              "offset": 1186020,
               "count": 6756
             },
             null
           ],
           "1934": [
             {
-              "offset": 1250628,
+              "offset": 1213044,
               "count": 192
             }
           ],
           "1935": [
             {
-              "offset": 1251396,
+              "offset": 1213812,
               "count": 192
             }
           ]
         }
       }
-    },
-    "starter-geometry-12": {
-      "index": "starter-geometry-12.json",
-      "dependencies": [],
-      "files": [
-        {
-          "url": "starter-geometry-12.bin",
-          "bytes": 173952,
-          "sha256": "d090ccedfdffbec3a82546c83826e8b9a1c6dc0b59de5924a844629a0f286dce",
-          "gzipBytes": 51830
-        },
-        {
-          "url": "starter-geometry-12.json",
-          "bytes": 1463,
-          "sha256": "e47e2bc5ac9a12956fe69499903754f872aacf6cd8b8fc45275b5065c39ce9e5",
-          "gzipBytes": 419
-        }
-      ]
     },
     "starter-geometry-13": {
       "index": "starter-geometry-13.json",
@@ -12766,15 +12885,15 @@
       "files": [
         {
           "url": "starter-geometry-13.bin",
-          "bytes": 288536,
-          "sha256": "438506b63d7b756721af9c08c6dae9ead7c3d4180df70277dc625241f08e39b9",
-          "gzipBytes": 72490
+          "bytes": 186216,
+          "sha256": "fea6cd375be7da8d38456698dbc4a658605516743188f13a8ddb92b1b8cfd045",
+          "gzipBytes": 49478
         },
         {
           "url": "starter-geometry-13.json",
-          "bytes": 2022,
-          "sha256": "d8c761cc6799682e9615e63b61d0fe012bc74eee357e1ff9dd398503617c2620",
-          "gzipBytes": 511
+          "bytes": 1308,
+          "sha256": "9513ef5e784864c90ad8e98dae10e562a8407b17a5ea9eaee094df987cbb60fa",
+          "gzipBytes": 379
         }
       ]
     },
@@ -12784,21 +12903,21 @@
       "files": [
         {
           "url": "starter-geometry-14.bin",
-          "bytes": 1969748,
-          "sha256": "d880b77cb7a4178cb87f52b785eaa92ad9028595afbba9261faa361f0dce9cf7",
-          "gzipBytes": 521286
+          "bytes": 540728,
+          "sha256": "917cd5601a169479f8b61d90a1eff5e577987e9d172ab9e6103abe3078f0f959",
+          "gzipBytes": 143769
         },
         {
           "url": "starter-geometry-14.json",
-          "bytes": 11653,
-          "sha256": "fb61a3a4a6452178f10400bc6437385e1d9dbcaf0d1bee8cc6893231d4a80567",
-          "gzipBytes": 2086
+          "bytes": 1666,
+          "sha256": "fb2c619d37b2f688a011798be1cc484a351eba981a4f2ac2800f0dce0fd17ab8",
+          "gzipBytes": 479
         },
         {
           "url": "starter-geometry-14-building-indices.bin",
-          "bytes": 111552,
-          "sha256": "c2cfed99fca41cb8eac19e26b47ba077aba498affd4a1711dae6e85ff3896c37",
-          "gzipBytes": 44503
+          "bytes": 31800,
+          "sha256": "89a0cc4ea6c0e05e4602cc100f5cb02232e91776d0ec3a6d9e7284344c93b4a4",
+          "gzipBytes": 14376
         }
       ],
       "buildingLod": {
@@ -12806,78 +12925,14 @@
         "variants": {
           "1528": [
             {
-              "offset": 79752,
+              "offset": 0,
               "count": 7950
             },
             null,
             null
-          ],
-          "1548": [
-            {
-              "offset": 0,
-              "count": 5700
-            }
-          ],
-          "1556": [
-            {
-              "offset": 22800,
-              "count": 2664
-            }
-          ],
-          "1560": [
-            {
-              "offset": 33456,
-              "count": 1686
-            }
-          ],
-          "1564": [
-            {
-              "offset": 40200,
-              "count": 2445
-            }
-          ],
-          "1570": [
-            {
-              "offset": 49980,
-              "count": 864
-            }
-          ],
-          "1575": [
-            {
-              "offset": 53436,
-              "count": 6027
-            },
-            null
-          ],
-          "1578": [
-            {
-              "offset": 77544,
-              "count": 552
-            }
           ]
         }
       }
-    },
-    "starter-geometry-17": {
-      "index": "starter-geometry-17.json",
-      "dependencies": [
-        "city-bus",
-        "traffic"
-      ],
-      "files": [
-        {
-          "url": "starter-geometry-17.bin",
-          "bytes": 822024,
-          "sha256": "177cdbcc6984cf850ac0b9898db8d714cd6f66563ca2edf83030c2cc7fdc4833",
-          "gzipBytes": 253779
-        },
-        {
-          "url": "starter-geometry-17.json",
-          "bytes": 5664,
-          "sha256": "68ffeb27e15e888d3b1898dc77a53c5bbe57fae5b042ec95c297fab3d1346ba2",
-          "gzipBytes": 1097
-        }
-      ]
     },
     "starter-geometry-18": {
       "index": "starter-geometry-18.json",
@@ -12885,21 +12940,21 @@
       "files": [
         {
           "url": "starter-geometry-18.bin",
-          "bytes": 7996496,
-          "sha256": "3587198a20c686b1872d545c969e63f7439aad068613ad2884f614d57c2ad0ad",
-          "gzipBytes": 2052697
+          "bytes": 6637448,
+          "sha256": "40e5b4fa738dabcbcc11697aa627c01b65c7ed2619b6a9aeb275df801bea7548",
+          "gzipBytes": 1686398
         },
         {
           "url": "starter-geometry-18.json",
-          "bytes": 32419,
-          "sha256": "230d57aa1606099c3cd37a0845ce6fa923fce0deccf77b2ad5c50015767724c1",
-          "gzipBytes": 5263
+          "bytes": 26439,
+          "sha256": "3faff93326d6755f535207bbdc1abc5b60e47dfe47b001a07f245da1adcf347d",
+          "gzipBytes": 4275
         },
         {
           "url": "starter-geometry-18-building-indices.bin",
-          "bytes": 460704,
-          "sha256": "807cf6b05f303cc367236282491f806bdfbc144a49cf825ae42cce8898d62a7d",
-          "gzipBytes": 184060
+          "bytes": 398244,
+          "sha256": "20ef3eb1107df292f71d511bec976b4c129193f4079a445b513823ac35d23975",
+          "gzipBytes": 157939
         }
       ],
       "buildingLod": {
@@ -12913,7 +12968,7 @@
           ],
           "877": [
             {
-              "offset": 106020,
+              "offset": 43560,
               "count": 64950
             }
           ],
@@ -12929,52 +12984,21 @@
               "count": 3096
             }
           ],
-          "996": [
-            {
-              "offset": 43560,
-              "count": 8721
-            },
-            null
-          ],
-          "999": [
-            {
-              "offset": 78444,
-              "count": 6894
-            }
-          ],
           "1142": [
             {
-              "offset": 365820,
+              "offset": 303360,
               "count": 13944
             },
             null
           ],
           "1143": [
             {
-              "offset": 421596,
+              "offset": 359136,
               "count": 9777
             }
           ]
         }
       }
-    },
-    "starter-geometry-19": {
-      "index": "starter-geometry-19.json",
-      "dependencies": [],
-      "files": [
-        {
-          "url": "starter-geometry-19.bin",
-          "bytes": 220892,
-          "sha256": "5d5dfb8f54c6ea0171ca4b63fadcd10d2bf37a2bd09aa80fa2c4039aab1c4234",
-          "gzipBytes": 70931
-        },
-        {
-          "url": "starter-geometry-19.json",
-          "bytes": 638,
-          "sha256": "327a57d65daa1bca0e17b3cda84a2484b779391a7990a62187efd488a02c6804",
-          "gzipBytes": 269
-        }
-      ]
     },
     "starter-geometry-1c": {
       "index": "starter-geometry-1c.json",
@@ -12982,77 +13006,15 @@
       "files": [
         {
           "url": "starter-geometry-1c.bin",
-          "bytes": 1133044,
-          "sha256": "1e079dcd01af64ad4005d93bbd0727d13952acee739392d04aa0ee243cbfe6c7",
-          "gzipBytes": 285741
+          "bytes": 222616,
+          "sha256": "fa98cf135e7308b922cd9bbbff62d8f463921d908d834fcf55d69f5e172c0b42",
+          "gzipBytes": 55396
         },
         {
           "url": "starter-geometry-1c.json",
-          "bytes": 5607,
-          "sha256": "1a96bcedd6686179cf01636663750dcf471a2cb3f2b50f5ff404cc883fc81d76",
-          "gzipBytes": 1118
-        },
-        {
-          "url": "starter-geometry-1c-building-indices.bin",
-          "bytes": 54492,
-          "sha256": "d43ae2287719da9730229b98ad79021e8dbff5101f7bbc5306aff349d29045a8",
-          "gzipBytes": 22594
-        }
-      ],
-      "buildingLod": {
-        "file": "starter-geometry-1c-building-indices.bin",
-        "variants": {
-          "988": [
-            {
-              "offset": 38292,
-              "count": 4050
-            }
-          ],
-          "1272": [
-            {
-              "offset": 0,
-              "count": 9573
-            },
-            null
-          ]
-        }
-      }
-    },
-    "starter-geometry-1e": {
-      "index": "starter-geometry-1e.json",
-      "dependencies": [],
-      "files": [
-        {
-          "url": "starter-geometry-1e.bin",
-          "bytes": 556360,
-          "sha256": "b5d42ecd61a643956292339ddfac28f055152f0574620a883778c0a9036728c7",
-          "gzipBytes": 147339
-        },
-        {
-          "url": "starter-geometry-1e.json",
-          "bytes": 5207,
-          "sha256": "ccd473dcf538808bb0ba2ea859f568914f05033e075e1b909b278b6981885ee1",
-          "gzipBytes": 1057
-        }
-      ]
-    },
-    "starter-geometry-1f": {
-      "index": "starter-geometry-1f.json",
-      "dependencies": [
-        "traffic"
-      ],
-      "files": [
-        {
-          "url": "starter-geometry-1f.bin",
-          "bytes": 822608,
-          "sha256": "8e341c1fa78fe5970d23a76a32a2c75b596f2e17843904b71cd548ab0db649df",
-          "gzipBytes": 246744
-        },
-        {
-          "url": "starter-geometry-1f.json",
-          "bytes": 5463,
-          "sha256": "4a89ce19ebdc4cfffe8d2a80bc8ee48d302c325bda6f912e57ee303c23ac9747",
-          "gzipBytes": 1079
+          "bytes": 1945,
+          "sha256": "24af439999b2404e1f186f0a6dbec9c788e510d3fe17bcdd14b2ecd66cd2ad5e",
+          "gzipBytes": 508
         }
       ]
     },
@@ -13064,15 +13026,15 @@
       "files": [
         {
           "url": "starter-geometry-20.bin",
-          "bytes": 17028944,
-          "sha256": "b6b213d8bc8b821a8f934f736aaf1f568c087f988fd05e7e7505aa12a84c3125",
-          "gzipBytes": 4768419
+          "bytes": 17023288,
+          "sha256": "f961d4cd5b3107f001e9cf1a35f3ec3147e7fce824cf0f2f557c01e3b3492590",
+          "gzipBytes": 4766455
         },
         {
           "url": "starter-geometry-20.json",
-          "bytes": 56842,
-          "sha256": "54f2532488b51a3e3925ed405665a270ebebe492e59c86d519bc1e95e39a353f",
-          "gzipBytes": 9696
+          "bytes": 56597,
+          "sha256": "39f3359054eb7b0a6610b0c73fd121e677bf0c053db5a4bcb6a3dac240394216",
+          "gzipBytes": 9652
         },
         {
           "url": "starter-geometry-20-building-indices.bin",
@@ -13209,33 +13171,15 @@
       "files": [
         {
           "url": "starter-geometry-27.bin",
-          "bytes": 466808,
-          "sha256": "1f8256b375f3d77351a2c9776742e95a6a72acbb4ab92390e5fdcb256d6c4dbd",
-          "gzipBytes": 148107
+          "bytes": 253160,
+          "sha256": "1ef6f66e05f3095ccdc1aa13d0231d1adc081b5a6a2290898ae38f0a4fe17b05",
+          "gzipBytes": 77458
         },
         {
           "url": "starter-geometry-27.json",
-          "bytes": 2928,
-          "sha256": "9c005a04d5cc8e224cfa2206edb3b92a30c4021cde20f07e835b7cbcf87c725f",
-          "gzipBytes": 684
-        }
-      ]
-    },
-    "starter-geometry-37": {
-      "index": "starter-geometry-37.json",
-      "dependencies": [],
-      "files": [
-        {
-          "url": "starter-geometry-37.bin",
-          "bytes": 474696,
-          "sha256": "52f0e4495e8664e7fe03bfeb09dc421eacf5dd16ac0bdddc892a8d84b8c79bb7",
-          "gzipBytes": 170385
-        },
-        {
-          "url": "starter-geometry-37.json",
-          "bytes": 533,
-          "sha256": "4c0bbfc336eb95ec98fe9f2e79bb335ea367f9e89c6a970b2311ee232ae14e11",
-          "gzipBytes": 252
+          "bytes": 932,
+          "sha256": "f6cf47e19964f15e70e0bd30e97ed8885e625d839f52e7d9e9efc5a15e35dd21",
+          "gzipBytes": 330
         }
       ]
     },
@@ -13245,25 +13189,811 @@
       "files": [
         {
           "url": "starter-geometry-40.bin",
+          "bytes": 4173188,
+          "sha256": "c0972381ecbec41bca17fc1efa35f9c4b2bb062864cbe7f170a3c233761e78ac",
+          "gzipBytes": 1115604
+        },
+        {
+          "url": "starter-geometry-40.json",
+          "bytes": 14372,
+          "sha256": "dca909ded589c9c1a4e311a7d2a0b7f6e98cd37f59b3ed16ec95ba7f62020777",
+          "gzipBytes": 2541
+        },
+        {
+          "url": "starter-geometry-40-building-indices.bin",
+          "bytes": 229932,
+          "sha256": "d006607841837abf10c8b1e84266c5e0ee796ab6998e3e1056607f1e0b26a951",
+          "gzipBytes": 90786
+        }
+      ],
+      "buildingLod": {
+        "file": "starter-geometry-40-building-indices.bin",
+        "variants": {
+          "1439": [
+            {
+              "offset": 0,
+              "count": 4083
+            }
+          ],
+          "1442": [
+            {
+              "offset": 16332,
+              "count": 3750
+            }
+          ],
+          "1445": [
+            {
+              "offset": 31332,
+              "count": 4560
+            }
+          ],
+          "1448": [
+            {
+              "offset": 49572,
+              "count": 5478
+            }
+          ],
+          "1451": [
+            {
+              "offset": 71484,
+              "count": 5856
+            }
+          ],
+          "1454": [
+            {
+              "offset": 94908,
+              "count": 3852
+            }
+          ],
+          "1457": [
+            {
+              "offset": 110316,
+              "count": 3501
+            }
+          ],
+          "1460": [
+            {
+              "offset": 124320,
+              "count": 4392
+            }
+          ],
+          "1463": [
+            {
+              "offset": 141888,
+              "count": 5097
+            }
+          ],
+          "1466": [
+            {
+              "offset": 162276,
+              "count": 5538
+            }
+          ],
+          "1469": [
+            {
+              "offset": 184428,
+              "count": 5553
+            }
+          ],
+          "1658": [
+            {
+              "offset": 206640,
+              "count": 5823
+            }
+          ]
+        }
+      }
+    },
+    "starter-geometry-42": {
+      "index": "starter-geometry-42.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-42.bin",
+          "bytes": 1304084,
+          "sha256": "7dd57e17666ba1acdb0898230682af37a6ba1b8bb79d59301e3f4a3803085c0b",
+          "gzipBytes": 350052
+        },
+        {
+          "url": "starter-geometry-42.json",
+          "bytes": 10523,
+          "sha256": "6656d136b2d38b4a9b8a4c01120ae5ddec8e09d555fd027f5452cb4f7dc5fc4e",
+          "gzipBytes": 1820
+        },
+        {
+          "url": "starter-geometry-42-building-indices.bin",
+          "bytes": 55608,
+          "sha256": "ee12651f6c336a7de45c95d24f7d8ac17f11c3717bc79cc611c28bd9e3214789",
+          "gzipBytes": 21219
+        }
+      ],
+      "buildingLod": {
+        "file": "starter-geometry-42-building-indices.bin",
+        "variants": {
+          "1604": [
+            {
+              "offset": 0,
+              "count": 1692
+            }
+          ],
+          "1661": [
+            {
+              "offset": 6768,
+              "count": 3900
+            },
+            null
+          ],
+          "1662": [
+            {
+              "offset": 22368,
+              "count": 2796
+            }
+          ],
+          "1664": [
+            {
+              "offset": 33552,
+              "count": 645
+            }
+          ],
+          "1676": [
+            {
+              "offset": 36132,
+              "count": 2874
+            }
+          ],
+          "1713": [
+            {
+              "offset": 47628,
+              "count": 270
+            },
+            null
+          ],
+          "1714": [
+            {
+              "offset": 48708,
+              "count": 270
+            },
+            null
+          ],
+          "1716": [
+            {
+              "offset": 49788,
+              "count": 162
+            },
+            null
+          ],
+          "1717": [
+            {
+              "offset": 50436,
+              "count": 162
+            },
+            null
+          ],
+          "1719": [
+            {
+              "offset": 51084,
+              "count": 1011
+            }
+          ],
+          "1722": [
+            {
+              "offset": 55128,
+              "count": 120
+            },
+            null
+          ]
+        }
+      }
+    },
+    "starter-geometry-43": {
+      "index": "starter-geometry-43.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-43.bin",
+          "bytes": 513712,
+          "sha256": "82f89bafd3aadaa173b67c6f064ba5b40c32cd5bc44feca1c1e65ce34d4b9190",
+          "gzipBytes": 157682
+        },
+        {
+          "url": "starter-geometry-43.json",
+          "bytes": 2196,
+          "sha256": "0ca8e22c96e54bc56aee9d700fd7572259da39e3aff1d0f1e78f0688b619000f",
+          "gzipBytes": 564
+        },
+        {
+          "url": "starter-geometry-43-building-indices.bin",
+          "bytes": 13536,
+          "sha256": "ee7964dca1afc95d036fd6b5fdc856b4373772a16e4eb075427e464cdb526bec",
+          "gzipBytes": 5868
+        }
+      ],
+      "buildingLod": {
+        "file": "starter-geometry-43-building-indices.bin",
+        "variants": {
+          "1671": [
+            {
+              "offset": 0,
+              "count": 3384
+            }
+          ]
+        }
+      }
+    },
+    "starter-geometry-44": {
+      "index": "starter-geometry-44.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-44.bin",
+          "bytes": 1634788,
+          "sha256": "569139c60dbcde1001d06c90f5363f11179b3300f0de6e7701e6470c558d5ad3",
+          "gzipBytes": 423355
+        },
+        {
+          "url": "starter-geometry-44.json",
+          "bytes": 10833,
+          "sha256": "722c2f5637272d55427f83c6d9acade26713e72b0c2a2bd73ba0e05bd246cd08",
+          "gzipBytes": 1966
+        },
+        {
+          "url": "starter-geometry-44-building-indices.bin",
+          "bytes": 32496,
+          "sha256": "d79a808e52c9624c86b87f61aaac3951af29010f8b03843c1f41f0aede1b10bc",
+          "gzipBytes": 12195
+        }
+      ],
+      "buildingLod": {
+        "file": "starter-geometry-44-building-indices.bin",
+        "variants": {
+          "1472": [
+            {
+              "offset": 3660,
+              "count": 3039
+            },
+            null
+          ],
+          "1526": [
+            {
+              "offset": 15816,
+              "count": 267
+            },
+            null
+          ],
+          "1527": [
+            {
+              "offset": 16884,
+              "count": 261
+            },
+            null
+          ],
+          "1541": [
+            {
+              "offset": 17928,
+              "count": 1440
+            }
+          ],
+          "1552": [
+            {
+              "offset": 23688,
+              "count": 2202
+            }
+          ],
+          "1599": [
+            {
+              "offset": 0,
+              "count": 915
+            }
+          ]
+        }
+      }
+    },
+    "starter-geometry-46": {
+      "index": "starter-geometry-46.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-46.bin",
+          "bytes": 2011980,
+          "sha256": "ca079674dd7bc1d1b4f07c5934158f1a39e35f9fcf9abaa71637f1850ff5edf7",
+          "gzipBytes": 542742
+        },
+        {
+          "url": "starter-geometry-46.json",
+          "bytes": 10873,
+          "sha256": "5fc108820b3482e866980e8e019f229e80ed1b7ce98b78c9c56bc4cff4f8422d",
+          "gzipBytes": 1950
+        },
+        {
+          "url": "starter-geometry-46-building-indices.bin",
+          "bytes": 74208,
+          "sha256": "03b878d0a600f6ab5ea377b1f95194f21bff4eca25383d995816862077614c55",
+          "gzipBytes": 30060
+        }
+      ],
+      "buildingLod": {
+        "file": "starter-geometry-46-building-indices.bin",
+        "variants": {
+          "1525": [
+            {
+              "offset": 24816,
+              "count": 10026
+            },
+            null
+          ],
+          "1582": [
+            {
+              "offset": 0,
+              "count": 3720
+            }
+          ],
+          "1589": [
+            {
+              "offset": 14880,
+              "count": 2484
+            }
+          ],
+          "1710": [
+            {
+              "offset": 64920,
+              "count": 1890
+            }
+          ],
+          "1712": [
+            {
+              "offset": 72480,
+              "count": 270
+            },
+            null
+          ],
+          "1715": [
+            {
+              "offset": 73560,
+              "count": 162
+            },
+            null
+          ]
+        }
+      }
+    },
+    "starter-geometry-47": {
+      "index": "starter-geometry-47.json",
+      "dependencies": [
+        "city-bus"
+      ],
+      "files": [
+        {
+          "url": "starter-geometry-47.bin",
+          "bytes": 3776532,
+          "sha256": "3239a4d44c39cea072ca46a3e2fbe368b9f36e1330fada286189d0f2734179b8",
+          "gzipBytes": 1078814
+        },
+        {
+          "url": "starter-geometry-47.json",
+          "bytes": 13752,
+          "sha256": "5163ba75fe218e74d4e43e8462f16a62badf4325cb6e95abfbe5f4f6bb13d2f6",
+          "gzipBytes": 2466
+        },
+        {
+          "url": "starter-geometry-47-building-indices.bin",
+          "bytes": 73440,
+          "sha256": "9eb6d0c95aa6f73e564884ef5dd529383ea26bb9b7b1fdb53072a04faf6f2735",
+          "gzipBytes": 30175
+        }
+      ],
+      "buildingLod": {
+        "file": "starter-geometry-47-building-indices.bin",
+        "variants": {
+          "1694": [
+            {
+              "offset": 0,
+              "count": 8538
+            }
+          ],
+          "1701": [
+            {
+              "offset": 34152,
+              "count": 9822
+            }
+          ]
+        }
+      }
+    },
+    "starter-geometry-4c": {
+      "index": "starter-geometry-4c.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-4c.bin",
+          "bytes": 432996,
+          "sha256": "2ac11bfda6f6eeebcc2665a64b4dd9d3666f0c550f92832272ad47643b6c6077",
+          "gzipBytes": 130544
+        },
+        {
+          "url": "starter-geometry-4c.json",
+          "bytes": 5037,
+          "sha256": "156e756f69af5182ef7dfd79060bc539e9f539172576263622cb2d6fa8955ce6",
+          "gzipBytes": 986
+        }
+      ]
+    },
+    "starter-geometry-4e": {
+      "index": "starter-geometry-4e.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-4e.bin",
+          "bytes": 665712,
+          "sha256": "c5877ff6cb980c8a8eac772d3f282ce33a28cff5b5e028617f41390f12f4b779",
+          "gzipBytes": 204938
+        },
+        {
+          "url": "starter-geometry-4e.json",
+          "bytes": 4390,
+          "sha256": "d37cd1121112a69b7c9d5b08e2563754232410f1e405f1b6b1dffb97fd1c658d",
+          "gzipBytes": 862
+        }
+      ]
+    },
+    "starter-geometry-4f": {
+      "index": "starter-geometry-4f.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-4f.bin",
+          "bytes": 142728,
+          "sha256": "a4408284305503e7906decf2db9fbfacb7fe1ead991ed8e441f20120fade9d98",
+          "gzipBytes": 52516
+        },
+        {
+          "url": "starter-geometry-4f.json",
+          "bytes": 759,
+          "sha256": "6e147f321815fd16206cd83672c2913b7dd979369bad351415c4fd2b486647fa",
+          "gzipBytes": 300
+        }
+      ]
+    },
+    "starter-geometry-50": {
+      "index": "starter-geometry-50.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-50.bin",
+          "bytes": 740272,
+          "sha256": "87d0a057f8aef00d019bf0c91284286d4598c9ca0b235cf86addf8c58844d9d1",
+          "gzipBytes": 202576
+        },
+        {
+          "url": "starter-geometry-50.json",
+          "bytes": 4545,
+          "sha256": "baa24a6a1470259d76fd55e5e404668a9ef98760c87511349c2e7e9392b89846",
+          "gzipBytes": 929
+        },
+        {
+          "url": "starter-geometry-50-building-indices.bin",
+          "bytes": 37584,
+          "sha256": "b8bc78fbf16310a3ac615916f4eac5c1103cc04086577149fd8695a8dcb82e4e",
+          "gzipBytes": 15400
+        }
+      ],
+      "buildingLod": {
+        "file": "starter-geometry-50-building-indices.bin",
+        "variants": {
+          "1267": [
+            {
+              "offset": 0,
+              "count": 3342
+            }
+          ],
+          "1488": [
+            {
+              "offset": 13704,
+              "count": 5970
+            }
+          ],
+          "1547": [
+            {
+              "offset": 13368,
+              "count": 84
+            }
+          ]
+        }
+      }
+    },
+    "starter-geometry-52": {
+      "index": "starter-geometry-52.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-52.bin",
+          "bytes": 147312,
+          "sha256": "149381858a1d8905781fc2eef4d9c7131252ccc65bfa3792276955c99742a66f",
+          "gzipBytes": 43570
+        },
+        {
+          "url": "starter-geometry-52.json",
+          "bytes": 953,
+          "sha256": "bb81d64b4b5c12ef94832d53295a931ac10de927d5769587c7a6b8d24b2a5a4b",
+          "gzipBytes": 323
+        }
+      ]
+    },
+    "starter-geometry-54": {
+      "index": "starter-geometry-54.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-54.bin",
+          "bytes": 1429020,
+          "sha256": "a10560f652511951064539cc80dd14e46ed3caad30815eb2551448dc66daa626",
+          "gzipBytes": 377076
+        },
+        {
+          "url": "starter-geometry-54.json",
+          "bytes": 10022,
+          "sha256": "43c81b15b112cce9e659f88768ee485763dceb64b729d9a66684b304f8523086",
+          "gzipBytes": 1811
+        },
+        {
+          "url": "starter-geometry-54-building-indices.bin",
+          "bytes": 79752,
+          "sha256": "36b863bcdd61aced70629545b92cc9c7ed2f325234dc0d525a80ced0c8cfc49b",
+          "gzipBytes": 30721
+        }
+      ],
+      "buildingLod": {
+        "file": "starter-geometry-54-building-indices.bin",
+        "variants": {
+          "1548": [
+            {
+              "offset": 53496,
+              "count": 5700
+            }
+          ],
+          "1556": [
+            {
+              "offset": 0,
+              "count": 2664
+            }
+          ],
+          "1560": [
+            {
+              "offset": 10656,
+              "count": 1686
+            }
+          ],
+          "1564": [
+            {
+              "offset": 17400,
+              "count": 2445
+            }
+          ],
+          "1570": [
+            {
+              "offset": 76296,
+              "count": 864
+            }
+          ],
+          "1575": [
+            {
+              "offset": 29388,
+              "count": 6027
+            },
+            null
+          ],
+          "1578": [
+            {
+              "offset": 27180,
+              "count": 552
+            }
+          ]
+        }
+      }
+    },
+    "starter-geometry-57": {
+      "index": "starter-geometry-57.json",
+      "dependencies": [
+        "city-bus",
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "starter-geometry-57.bin",
+          "bytes": 737048,
+          "sha256": "831a2a5c156afd003b5bfbb4aa02e50d00dff1889a07ce3637286ad49756e159",
+          "gzipBytes": 229998
+        },
+        {
+          "url": "starter-geometry-57.json",
+          "bytes": 4946,
+          "sha256": "42d466cc3bb7719612c8625be338a2cbf32f39a2a71208e750145c77929bca68",
+          "gzipBytes": 981
+        }
+      ]
+    },
+    "starter-geometry-58": {
+      "index": "starter-geometry-58.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-58.bin",
+          "bytes": 1359048,
+          "sha256": "a80c05ecc87c4dce8f8e539b84f062c295c937139d52ac573313eff7994bab8e",
+          "gzipBytes": 368185
+        },
+        {
+          "url": "starter-geometry-58.json",
+          "bytes": 6056,
+          "sha256": "7ff7c2d216065cb7ff5a621478e7f070b79e2b8e4a81d93932d5581d48e315ea",
+          "gzipBytes": 1189
+        },
+        {
+          "url": "starter-geometry-58-building-indices.bin",
+          "bytes": 62460,
+          "sha256": "a89c2db2fb50ac3625b95f549bf3c8474cd3a7f7a05ebce4a75dd42eb3bff1cf",
+          "gzipBytes": 26508
+        }
+      ],
+      "buildingLod": {
+        "file": "starter-geometry-58-building-indices.bin",
+        "variants": {
+          "996": [
+            {
+              "offset": 0,
+              "count": 8721
+            },
+            null
+          ],
+          "999": [
+            {
+              "offset": 34884,
+              "count": 6894
+            }
+          ]
+        }
+      }
+    },
+    "starter-geometry-5c": {
+      "index": "starter-geometry-5c.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-5c.bin",
+          "bytes": 910428,
+          "sha256": "62082291515d0351e327de7576de4dc48fff1761d1fa585ec4aa62ddc150ade5",
+          "gzipBytes": 230723
+        },
+        {
+          "url": "starter-geometry-5c.json",
+          "bytes": 3744,
+          "sha256": "b23aafc54de6604e42078ecf160998faa785dd049ed68097c1e9bd7a76829980",
+          "gzipBytes": 801
+        },
+        {
+          "url": "starter-geometry-5c-building-indices.bin",
+          "bytes": 54492,
+          "sha256": "d43ae2287719da9730229b98ad79021e8dbff5101f7bbc5306aff349d29045a8",
+          "gzipBytes": 22594
+        }
+      ],
+      "buildingLod": {
+        "file": "starter-geometry-5c-building-indices.bin",
+        "variants": {
+          "988": [
+            {
+              "offset": 38292,
+              "count": 4050
+            }
+          ],
+          "1272": [
+            {
+              "offset": 0,
+              "count": 9573
+            },
+            null
+          ]
+        }
+      }
+    },
+    "starter-geometry-5e": {
+      "index": "starter-geometry-5e.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-5e.bin",
+          "bytes": 556360,
+          "sha256": "b5d42ecd61a643956292339ddfac28f055152f0574620a883778c0a9036728c7",
+          "gzipBytes": 147339
+        },
+        {
+          "url": "starter-geometry-5e.json",
+          "bytes": 5207,
+          "sha256": "fb602012a9e90d7828a357a75ca5f073b8a4107336bc2f3389ffe848b660bc8e",
+          "gzipBytes": 1057
+        }
+      ]
+    },
+    "starter-geometry-5f": {
+      "index": "starter-geometry-5f.json",
+      "dependencies": [
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "starter-geometry-5f.bin",
+          "bytes": 752864,
+          "sha256": "afa80a019d90386ff722e12f501439fb8a1bafef86f5ebd7b3870e69797d3238",
+          "gzipBytes": 224378
+        },
+        {
+          "url": "starter-geometry-5f.json",
+          "bytes": 4901,
+          "sha256": "c5aba7c6e429c255c69b1e97f44f99fe18558e466c59dcef164343edbf56d5b1",
+          "gzipBytes": 973
+        }
+      ]
+    },
+    "starter-geometry-67": {
+      "index": "starter-geometry-67.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-67.bin",
+          "bytes": 203976,
+          "sha256": "83cf397b2fda048e97ac72a4f6d432566e0f28b320418a84d31955561a16747b",
+          "gzipBytes": 65977
+        },
+        {
+          "url": "starter-geometry-67.json",
+          "bytes": 1877,
+          "sha256": "fe644e97244c92b97758a4e64f51594549e6d6282892d364434be99abf9c5125",
+          "gzipBytes": 498
+        }
+      ]
+    },
+    "starter-geometry-77": {
+      "index": "starter-geometry-77.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-77.bin",
+          "bytes": 474696,
+          "sha256": "52f0e4495e8664e7fe03bfeb09dc421eacf5dd16ac0bdddc892a8d84b8c79bb7",
+          "gzipBytes": 170385
+        },
+        {
+          "url": "starter-geometry-77.json",
+          "bytes": 533,
+          "sha256": "3d5c7002fc8eabbd1cbd0a82c8646b4a13a03ca51099947465f9c573df87fd71",
+          "gzipBytes": 252
+        }
+      ]
+    },
+    "starter-geometry-100": {
+      "index": "starter-geometry-100.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "starter-geometry-100.bin",
           "bytes": 4352304,
           "sha256": "e588087dcbb4811a4b926a7679ea10ab91893719bdb3d648d4c1141f7eb187a8",
           "gzipBytes": 1123863
         },
         {
-          "url": "starter-geometry-40.json",
-          "bytes": 19612,
-          "sha256": "263f4f0765fe853d1b1aaeb2b1fa5219b4cf8159939041a3534074b901cb8bcc",
-          "gzipBytes": 3284
+          "url": "starter-geometry-100.json",
+          "bytes": 19693,
+          "sha256": "3ece5b8019da9dd3ac02cc4f0dfef704f205bc77925e441ff1003f90860bd733",
+          "gzipBytes": 3288
         },
         {
-          "url": "starter-geometry-40-building-indices.bin",
+          "url": "starter-geometry-100-building-indices.bin",
           "bytes": 20028,
           "sha256": "39b6cf0dd8e7385a2a0da95d793d4fc4bb59d9ec788e7d4b2164d1cf3276ebd0",
           "gzipBytes": 5194
         }
       ],
       "buildingLod": {
-        "file": "starter-geometry-40-building-indices.bin",
+        "file": "starter-geometry-100-building-indices.bin",
         "variants": {
           "2102": [
             {
@@ -13310,133 +14040,133 @@
         }
       }
     },
-    "starter-geometry-44": {
-      "index": "starter-geometry-44.json",
+    "starter-geometry-104": {
+      "index": "starter-geometry-104.json",
       "dependencies": [],
       "files": [
         {
-          "url": "starter-geometry-44.bin",
-          "bytes": 407056,
-          "sha256": "b8cbe3f1078f68b3aff4eb6065751fc8b5ee9864afb4708e46b6aaffee4cadb8",
-          "gzipBytes": 118337
+          "url": "starter-geometry-104.bin",
+          "bytes": 403856,
+          "sha256": "372068baec1fafb4cf24875a4318a2438d6b780b091e1fa06e1525e76a4be36d",
+          "gzipBytes": 117543
         },
         {
-          "url": "starter-geometry-44.json",
-          "bytes": 2513,
-          "sha256": "0b72de596ff4b4285e270682770df60186c2bdda0eb3e023d0bcffb10aa80d4f",
-          "gzipBytes": 556
+          "url": "starter-geometry-104.json",
+          "bytes": 2290,
+          "sha256": "51e480710d02ee4b361ad05709fae472af0fcac5a6a5b1ea946a70785907ba0c",
+          "gzipBytes": 517
         }
       ]
     },
-    "starter-geometry-50": {
-      "index": "starter-geometry-50.json",
+    "starter-geometry-110": {
+      "index": "starter-geometry-110.json",
       "dependencies": [],
       "files": [
         {
-          "url": "starter-geometry-50.bin",
+          "url": "starter-geometry-110.bin",
           "bytes": 472000,
           "sha256": "2dd9cffc00c9af66a1e0f8c0a7b7441fbf9dc24df5f002570b5ef040f21c1109",
           "gzipBytes": 139436
         },
         {
-          "url": "starter-geometry-50.json",
-          "bytes": 2756,
-          "sha256": "fbaa19af5fbcadaf65859b9b3590dcdd77ffae5165ad3b81c040a4c02971e062",
-          "gzipBytes": 625
+          "url": "starter-geometry-110.json",
+          "bytes": 2768,
+          "sha256": "e18f0f14ce1cd90aefb57fd3717472a171e7a8deb081ccd8bbef144187f03e25",
+          "gzipBytes": 626
         }
       ]
     },
-    "starter-geometry-54": {
-      "index": "starter-geometry-54.json",
+    "starter-geometry-114": {
+      "index": "starter-geometry-114.json",
       "dependencies": [],
       "files": [
         {
-          "url": "starter-geometry-54.bin",
+          "url": "starter-geometry-114.bin",
           "bytes": 711588,
           "sha256": "fd139c2dcc02ddf36d1378a492979b34bf23d26cb8cfb7816140cf4cc58b03f1",
           "gzipBytes": 217076
         },
         {
-          "url": "starter-geometry-54.json",
-          "bytes": 2749,
-          "sha256": "4cf2fcc25f4f521bfa8fb71a8dbe8275e008837dd67db0bd082f3a745b4a0b1b",
+          "url": "starter-geometry-114.json",
+          "bytes": 2761,
+          "sha256": "439e435faef9b65d6e839b41c89747851c8ad49007de8f1d2b4e7bfeeeafb8ba",
           "gzipBytes": 620
         }
       ]
     },
-    "starter-geometry-5e": {
-      "index": "starter-geometry-5e.json",
+    "starter-geometry-15e": {
+      "index": "starter-geometry-15e.json",
       "dependencies": [
         "traffic"
       ],
       "files": [
         {
-          "url": "starter-geometry-5e.bin",
+          "url": "starter-geometry-15e.bin",
           "bytes": 214516,
           "sha256": "6d58c32d4ecc5acc5d8ab28726e94285a2dc88dad0e7262ee31dffe72eb2f3de",
           "gzipBytes": 61846
         },
         {
-          "url": "starter-geometry-5e.json",
-          "bytes": 1543,
-          "sha256": "a63e91dd0a87f2d86611449013adc25425c9a303b25c12875e6349f66e3337e9",
-          "gzipBytes": 447
+          "url": "starter-geometry-15e.json",
+          "bytes": 1549,
+          "sha256": "c3c442e5976f2e4c312d88952d895676661491ca7252a77275eab9aeeb08c402",
+          "gzipBytes": 448
         }
       ]
     },
-    "starter-geometry-5f": {
-      "index": "starter-geometry-5f.json",
+    "starter-geometry-15f": {
+      "index": "starter-geometry-15f.json",
       "dependencies": [],
       "files": [
         {
-          "url": "starter-geometry-5f.bin",
-          "bytes": 929768,
-          "sha256": "77086b334891a308d75e47ac8641d8048d1c4e96aca8bff27bc2dca03fca93e4",
-          "gzipBytes": 304238
+          "url": "starter-geometry-15f.bin",
+          "bytes": 903616,
+          "sha256": "3aea399f032e2aa11282709748c4fb46bfa3b572929e9e6a22bcfd68a7f426c5",
+          "gzipBytes": 296711
         },
         {
-          "url": "starter-geometry-5f.json",
-          "bytes": 6471,
-          "sha256": "81bd130e7f6b5075383f720e2cf2564cf6c6fd56ee5c71dafad1a46f5fca8712",
-          "gzipBytes": 1234
+          "url": "starter-geometry-15f.json",
+          "bytes": 6021,
+          "sha256": "0a74b90c1cb37a819b62ccaa9f7d5e32f325dcf42ac1c4571554f7448073dba8",
+          "gzipBytes": 1153
         }
       ]
     },
-    "starter-geometry-67": {
-      "index": "starter-geometry-67.json",
+    "starter-geometry-167": {
+      "index": "starter-geometry-167.json",
       "dependencies": [],
       "files": [
         {
-          "url": "starter-geometry-67.bin",
-          "bytes": 365616,
-          "sha256": "663444b7c7547b45f6bb4505541ada64502fcc16c47425b512edaae26aa1656e",
-          "gzipBytes": 120002
+          "url": "starter-geometry-167.bin",
+          "bytes": 217808,
+          "sha256": "644153394b30ac3dc7adea871aefb938e2f355b05281523c3e31d6ebaaf8099f",
+          "gzipBytes": 71157
         },
         {
-          "url": "starter-geometry-67.json",
-          "bytes": 1561,
-          "sha256": "e42857108e71e90f16d7775e804362b6b1781dec4061b415ba63b1381355a808",
-          "gzipBytes": 442
+          "url": "starter-geometry-167.json",
+          "bytes": 364,
+          "sha256": "64a601873784a5e085eddfd710bcf62f32fd0342b2d28d4f6cbff4e42a856531",
+          "gzipBytes": 212
         }
       ]
     },
-    "starter-geometry-7f": {
-      "index": "starter-geometry-7f.json",
+    "starter-geometry-1ff": {
+      "index": "starter-geometry-1ff.json",
       "dependencies": [
         "city-bus"
       ],
       "files": [
         {
-          "url": "starter-geometry-7f.bin",
-          "bytes": 6858256,
-          "sha256": "39ea7e59aedc7d732f2ef8cd1560b4da00c421ff4dcd58321d6aff1d34e6c8f9",
-          "gzipBytes": 2372058
+          "url": "starter-geometry-1ff.bin",
+          "bytes": 6745648,
+          "sha256": "80fa5d6278f9faf79ef848b26c0edbf0866628acda8f88639433a3012a0c6065",
+          "gzipBytes": 2341046
         },
         {
-          "url": "starter-geometry-7f.json",
-          "bytes": 46689,
-          "sha256": "822accd98b0e2c327deac17b8c03d9aa89fb5a120b7943501986602b80c094f6",
-          "gzipBytes": 7782
+          "url": "starter-geometry-1ff.json",
+          "bytes": 44252,
+          "sha256": "ce06da817ca3fc4e54a5b36afadaa77a3cfc5ae2ced904266c8bf9b7f9763857",
+          "gzipBytes": 7348
         }
       ]
     },
@@ -13448,15 +14178,15 @@
       "files": [
         {
           "url": "starter-small-geometry.bin",
-          "bytes": 1129976,
-          "sha256": "719a26e640d0bcaefb6dd0742f2e9f4695e6e6ce96dc2d7b610c852814ae8c71",
-          "gzipBytes": 340734
+          "bytes": 2231908,
+          "sha256": "1e1c6aa9c97988743a765e3c4beb6d81e694469795a480b36aa7aebc49c0e743",
+          "gzipBytes": 668296
         },
         {
           "url": "starter-small-geometry.json",
-          "bytes": 12693,
-          "sha256": "4248320421f46549abecd78046c0486bc9c488e14957d942f918a313f2fd1175",
-          "gzipBytes": 2302
+          "bytes": 24117,
+          "sha256": "3d278c80e6c0978269eae3c25608172f42ff5afb14a24e6b3e18bd2c3fe0cecf",
+          "gzipBytes": 4162
         }
       ]
     },
@@ -13464,14 +14194,14 @@
       "index": "map-surfaces.json",
       "dependencies": [
         "city-bus",
-        "starter-geometry-7f",
+        "starter-geometry-1ff",
         "starter-materials"
       ],
       "files": [
         {
           "url": "map-surfaces.json",
-          "bytes": 7320988,
-          "sha256": "3e72df1bb326c5d88234a6821b78b37b953dc39ce3599e31edb9fc1d19654b36",
+          "bytes": 7321168,
+          "sha256": "8997791f93d215c7b6104eee1a5a591492db6869c34a0ebbae7ef00b329dcfa5",
           "gzipBytes": 507660
         },
         {
@@ -13487,14 +14217,14 @@
       "dependencies": [
         "city-bus",
         "starter-geometry-1",
-        "starter-geometry-19",
-        "starter-geometry-1f",
+        "starter-geometry-15f",
+        "starter-geometry-1ff",
         "starter-geometry-27",
         "starter-geometry-3",
+        "starter-geometry-47",
         "starter-geometry-5f",
         "starter-geometry-67",
         "starter-geometry-7",
-        "starter-geometry-7f",
         "starter-geometry-b",
         "starter-geometry-f",
         "starter-materials",
@@ -13504,9 +14234,9 @@
       "files": [
         {
           "url": "start-1.json",
-          "bytes": 110297,
-          "sha256": "79b91821040cf2f2dfde69eec3d6db13bc6b0a9377b3df33434c8f0dad39343b",
-          "gzipBytes": 20004
+          "bytes": 109522,
+          "sha256": "f0b329e926aa6801ece375c53686ac2ca44d55f8eaa44a655f1e38634a32c13f",
+          "gzipBytes": 19835
         }
       ]
     },
@@ -13516,21 +14246,24 @@
         "city-bus",
         "passengers",
         "starter-geometry-10",
-        "starter-geometry-12",
+        "starter-geometry-110",
+        "starter-geometry-114",
         "starter-geometry-13",
         "starter-geometry-14",
-        "starter-geometry-17",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
         "starter-geometry-18",
-        "starter-geometry-19",
         "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
-        "starter-geometry-37",
+        "starter-geometry-1ff",
         "starter-geometry-50",
+        "starter-geometry-52",
         "starter-geometry-54",
+        "starter-geometry-57",
+        "starter-geometry-58",
+        "starter-geometry-5c",
         "starter-geometry-5e",
         "starter-geometry-5f",
-        "starter-geometry-7f",
+        "starter-geometry-77",
         "starter-materials",
         "starter-small-geometry",
         "traffic"
@@ -13538,9 +14271,35 @@
       "files": [
         {
           "url": "start-10.json",
-          "bytes": 1016902,
-          "sha256": "225dfa132885679ef841a278ea5853661e8c7768f8a30566f03edce239092593",
-          "gzipBytes": 129975
+          "bytes": 923663,
+          "sha256": "2fc709b6e06b3b3df50ec757224ab20b7680a8387cd221943535025b3bc8797d",
+          "gzipBytes": 115755
+        }
+      ]
+    },
+    "start-100": {
+      "index": "start-100.json",
+      "dependencies": [
+        "city-bus",
+        "passengers",
+        "starter-geometry-100",
+        "starter-geometry-104",
+        "starter-geometry-110",
+        "starter-geometry-114",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-167",
+        "starter-geometry-1ff",
+        "starter-materials",
+        "starter-small-geometry",
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "start-100.json",
+          "bytes": 523838,
+          "sha256": "7fa204032f568a099524952a669087b09816704725dbd5d1277cd459a55d81c1",
+          "gzipBytes": 49697
         }
       ]
     },
@@ -13550,21 +14309,22 @@
         "city-bus",
         "passengers",
         "starter-geometry-14",
-        "starter-geometry-17",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
         "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
+        "starter-geometry-57",
+        "starter-geometry-5c",
         "starter-geometry-5e",
-        "starter-geometry-5f",
         "starter-materials",
+        "starter-small-geometry",
         "traffic"
       ],
       "files": [
         {
           "url": "start-14.json",
-          "bytes": 64847,
-          "sha256": "620695064d40ab44ce147052829ee3c549423fd80cb6bbdf90912f2e904a6dda",
-          "gzipBytes": 9671
+          "bytes": 40912,
+          "sha256": "1523881fec7d8d40144eab34257eb1e393e9f2cae3ce3ad52a9b4277acf70b56",
+          "gzipBytes": 6518
         }
       ]
     },
@@ -13572,13 +14332,12 @@
       "index": "start-18.json",
       "dependencies": [
         "city-bus",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
         "starter-geometry-18",
-        "starter-geometry-19",
         "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
+        "starter-geometry-5c",
         "starter-geometry-5e",
-        "starter-geometry-5f",
         "starter-materials",
         "starter-small-geometry",
         "traffic"
@@ -13586,9 +14345,9 @@
       "files": [
         {
           "url": "start-18.json",
-          "bytes": 90209,
-          "sha256": "c380558978a6941406b150f0562355d6ec5e083cce391404ba86297402d9d637",
-          "gzipBytes": 9775
+          "bytes": 90237,
+          "sha256": "94f9fd59d5f3754af329c35a5888abe1434562455a98606b7b01109507faf799",
+          "gzipBytes": 9770
         }
       ]
     },
@@ -13596,21 +14355,19 @@
       "index": "start-2.json",
       "dependencies": [
         "city-bus",
-        "starter-geometry-12",
-        "starter-geometry-17",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-167",
+        "starter-geometry-1ff",
         "starter-geometry-2",
-        "starter-geometry-27",
-        "starter-geometry-3",
+        "starter-geometry-42",
+        "starter-geometry-46",
+        "starter-geometry-47",
+        "starter-geometry-4e",
+        "starter-geometry-57",
         "starter-geometry-5e",
         "starter-geometry-5f",
         "starter-geometry-6",
-        "starter-geometry-67",
-        "starter-geometry-7",
-        "starter-geometry-7f",
-        "starter-geometry-a",
-        "starter-geometry-e",
         "starter-geometry-f",
         "starter-materials",
         "starter-small-geometry",
@@ -13619,9 +14376,9 @@
       "files": [
         {
           "url": "start-2.json",
-          "bytes": 523509,
-          "sha256": "48e1597fe5608ab84cee853d7974870d910738a0eb9e7b6a28e50842b4cdddee",
-          "gzipBytes": 70324
+          "bytes": 265613,
+          "sha256": "deeecd9263ea0ca53c0153dbd9e66e9a5a4b04b7ec8582711fe1e9f9ea81ee6d",
+          "gzipBytes": 37313
         }
       ]
     },
@@ -13630,11 +14387,12 @@
       "dependencies": [
         "city-bus",
         "passengers",
+        "starter-geometry-167",
+        "starter-geometry-1ff",
         "starter-geometry-20",
         "starter-geometry-27",
-        "starter-geometry-37",
         "starter-geometry-67",
-        "starter-geometry-7f",
+        "starter-geometry-77",
         "starter-materials",
         "starter-small-geometry",
         "traffic"
@@ -13642,9 +14400,9 @@
       "files": [
         {
           "url": "start-20.json",
-          "bytes": 4571612,
-          "sha256": "77eba0da93a8a25b732726610fad3f50d4448b80360b9395d94e3ed37342d8b5",
-          "gzipBytes": 306557
+          "bytes": 4574116,
+          "sha256": "12c1fc5802942c36ec349e6da7b1b6f9be91fd22cd93a17b16f1633440d65fed",
+          "gzipBytes": 306776
         }
       ]
     },
@@ -13654,15 +14412,19 @@
         "city-bus",
         "passengers",
         "starter-geometry-13",
-        "starter-geometry-17",
-        "starter-geometry-1f",
+        "starter-geometry-15f",
+        "starter-geometry-167",
+        "starter-geometry-1ff",
         "starter-geometry-27",
         "starter-geometry-3",
-        "starter-geometry-37",
+        "starter-geometry-43",
+        "starter-geometry-47",
+        "starter-geometry-4f",
+        "starter-geometry-57",
         "starter-geometry-5f",
         "starter-geometry-67",
         "starter-geometry-7",
-        "starter-geometry-7f",
+        "starter-geometry-77",
         "starter-geometry-b",
         "starter-geometry-f",
         "starter-materials",
@@ -13672,9 +14434,9 @@
       "files": [
         {
           "url": "start-3.json",
-          "bytes": 636415,
-          "sha256": "a065b7823a86343ced4bb3900e2f6902cc27dca16b4ade20961cf2a2312c6710",
-          "gzipBytes": 62512
+          "bytes": 604334,
+          "sha256": "bde935898f29cd4d504969aaaaa38d7270f927dc44f34241e4bd36a09a9fd309",
+          "gzipBytes": 59706
         }
       ]
     },
@@ -13682,25 +14444,32 @@
       "index": "start-4.json",
       "dependencies": [
         "city-bus",
-        "passengers",
+        "starter-geometry-104",
+        "starter-geometry-114",
         "starter-geometry-14",
-        "starter-geometry-17",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-167",
         "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
+        "starter-geometry-1ff",
         "starter-geometry-27",
-        "starter-geometry-37",
         "starter-geometry-4",
         "starter-geometry-44",
+        "starter-geometry-46",
+        "starter-geometry-47",
+        "starter-geometry-4c",
+        "starter-geometry-4e",
+        "starter-geometry-4f",
         "starter-geometry-54",
+        "starter-geometry-57",
+        "starter-geometry-5c",
         "starter-geometry-5e",
         "starter-geometry-5f",
         "starter-geometry-6",
         "starter-geometry-67",
         "starter-geometry-7",
-        "starter-geometry-7f",
+        "starter-geometry-77",
         "starter-geometry-c",
-        "starter-geometry-e",
         "starter-geometry-f",
         "starter-materials",
         "starter-small-geometry",
@@ -13709,9 +14478,9 @@
       "files": [
         {
           "url": "start-4.json",
-          "bytes": 1131595,
-          "sha256": "345159e5055263cb1c32fa5d4b7a4490b28d984928bd0acadda6a1bd403cf1e6",
-          "gzipBytes": 138527
+          "bytes": 817010,
+          "sha256": "8dd990eada61d8e662fc9db444bb3f637150c432be8df8315a6680a4f6d872a3",
+          "gzipBytes": 96095
         }
       ]
     },
@@ -13720,14 +14489,26 @@
       "dependencies": [
         "city-bus",
         "passengers",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-167",
+        "starter-geometry-1ff",
         "starter-geometry-40",
+        "starter-geometry-42",
+        "starter-geometry-43",
         "starter-geometry-44",
+        "starter-geometry-46",
+        "starter-geometry-47",
+        "starter-geometry-4e",
+        "starter-geometry-4f",
         "starter-geometry-50",
         "starter-geometry-54",
+        "starter-geometry-57",
+        "starter-geometry-58",
+        "starter-geometry-5c",
         "starter-geometry-5e",
         "starter-geometry-5f",
         "starter-geometry-67",
-        "starter-geometry-7f",
         "starter-materials",
         "starter-small-geometry",
         "traffic"
@@ -13735,9 +14516,155 @@
       "files": [
         {
           "url": "start-40.json",
-          "bytes": 523635,
-          "sha256": "885001bc13236fddf9e95a53b7b6e7359efa61c2d1ab67bf939b19b22e22f376",
-          "gzipBytes": 49710
+          "bytes": 999459,
+          "sha256": "7613d7fe9b4690420bc0fa755281a255a91a314e1c9449dd249dfc305280383f",
+          "gzipBytes": 106854
+        }
+      ]
+    },
+    "start-42": {
+      "index": "start-42.json",
+      "dependencies": [
+        "city-bus",
+        "passengers",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-1ff",
+        "starter-geometry-42",
+        "starter-geometry-43",
+        "starter-geometry-46",
+        "starter-geometry-47",
+        "starter-geometry-52",
+        "starter-geometry-57",
+        "starter-geometry-5e",
+        "starter-geometry-5f",
+        "starter-geometry-67",
+        "starter-materials",
+        "starter-small-geometry",
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "start-42.json",
+          "bytes": 266869,
+          "sha256": "d6c1688876b28548d3d47f36072e8994ca3531f69540e1b972fb7b82d4023b0f",
+          "gzipBytes": 36657
+        }
+      ]
+    },
+    "start-43": {
+      "index": "start-43.json",
+      "dependencies": [
+        "city-bus",
+        "starter-geometry-15f",
+        "starter-geometry-47",
+        "starter-geometry-57",
+        "starter-geometry-5f",
+        "starter-geometry-67",
+        "starter-materials",
+        "starter-small-geometry"
+      ],
+      "files": [
+        {
+          "url": "start-43.json",
+          "bytes": 32710,
+          "sha256": "66f223bdb16ad73e02d4b5cd1a16b8785f6d0c4374f8406a1f3e941612b069e9",
+          "gzipBytes": 4082
+        }
+      ]
+    },
+    "start-44": {
+      "index": "start-44.json",
+      "dependencies": [
+        "city-bus",
+        "passengers",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-1ff",
+        "starter-geometry-44",
+        "starter-geometry-46",
+        "starter-geometry-47",
+        "starter-geometry-4c",
+        "starter-geometry-4e",
+        "starter-geometry-4f",
+        "starter-geometry-54",
+        "starter-geometry-57",
+        "starter-geometry-5c",
+        "starter-geometry-5e",
+        "starter-geometry-5f",
+        "starter-geometry-67",
+        "starter-geometry-77",
+        "starter-materials",
+        "starter-small-geometry",
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "start-44.json",
+          "bytes": 317972,
+          "sha256": "ff9e09356d004f962a824e9faef9bf9ad178bca43f2db2cd7cd57d66ecbab2af",
+          "gzipBytes": 46898
+        }
+      ]
+    },
+    "start-46": {
+      "index": "start-46.json",
+      "dependencies": [
+        "city-bus",
+        "passengers",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-1ff",
+        "starter-geometry-46",
+        "starter-geometry-47",
+        "starter-geometry-5e",
+        "starter-geometry-5f",
+        "starter-geometry-67",
+        "starter-geometry-77",
+        "starter-materials",
+        "starter-small-geometry",
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "start-46.json",
+          "bytes": 228059,
+          "sha256": "8a044ed16d5af995ba973a119f2f64f1a4d3837b4d59fcca3e26fe5339938bef",
+          "gzipBytes": 29567
+        }
+      ]
+    },
+    "start-47": {
+      "index": "start-47.json",
+      "dependencies": [
+        "city-bus",
+        "starter-geometry-15f",
+        "starter-geometry-47",
+        "starter-geometry-67",
+        "starter-materials",
+        "starter-small-geometry",
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "start-47.json",
+          "bytes": 74523,
+          "sha256": "9d58e45d19612da144c516b2bc2a77ae485e3206da7e899195a97061287d2130",
+          "gzipBytes": 8912
+        }
+      ]
+    },
+    "start-48": {
+      "index": "start-48.json",
+      "dependencies": [
+        "starter-geometry-58"
+      ],
+      "files": [
+        {
+          "url": "start-48.json",
+          "bytes": 1182,
+          "sha256": "0519984db7c509e12305d6bc8f2de9926d2f30d0adcbc2381852adc7ade87864",
+          "gzipBytes": 396
         }
       ]
     },
@@ -13745,22 +14672,66 @@
       "index": "start-5.json",
       "dependencies": [
         "city-bus",
-        "starter-geometry-17",
-        "starter-geometry-1f",
-        "starter-geometry-27",
+        "starter-geometry-15f",
+        "starter-geometry-1ff",
+        "starter-geometry-47",
         "starter-geometry-5f",
         "starter-geometry-67",
         "starter-geometry-7",
-        "starter-geometry-7f",
         "starter-materials",
         "starter-small-geometry"
       ],
       "files": [
         {
           "url": "start-5.json",
-          "bytes": 96249,
-          "sha256": "1a78956e4680b15dfda0a04cb38a852f94bc55db87cc745a87e54eb9a19b8179",
-          "gzipBytes": 7933
+          "bytes": 96298,
+          "sha256": "bc6753db1c0633e455ce992df17d4ed6e1de942857907077d3e7356c571fd2ea",
+          "gzipBytes": 7920
+        }
+      ]
+    },
+    "start-50": {
+      "index": "start-50.json",
+      "dependencies": [
+        "city-bus",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-50",
+        "starter-geometry-54",
+        "starter-geometry-58",
+        "starter-geometry-5c",
+        "starter-geometry-5e",
+        "starter-geometry-5f",
+        "starter-materials",
+        "starter-small-geometry",
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "start-50.json",
+          "bytes": 92527,
+          "sha256": "7d1c316a1ec1c904eb8bbaf8b7fada0a11492c07171e7221582f91e663958252",
+          "gzipBytes": 16469
+        }
+      ]
+    },
+    "start-54": {
+      "index": "start-54.json",
+      "dependencies": [
+        "city-bus",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-54",
+        "starter-geometry-5c",
+        "starter-geometry-5e",
+        "starter-materials"
+      ],
+      "files": [
+        {
+          "url": "start-54.json",
+          "bytes": 24331,
+          "sha256": "9c346516ea32c44c012aeaeba4a10bf2d38437c6a170a91c2bf10784245b239a",
+          "gzipBytes": 4355
         }
       ]
     },
@@ -13768,18 +14739,13 @@
       "index": "start-6.json",
       "dependencies": [
         "city-bus",
-        "passengers",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
         "starter-geometry-27",
-        "starter-geometry-37",
-        "starter-geometry-5e",
+        "starter-geometry-47",
+        "starter-geometry-4e",
         "starter-geometry-5f",
         "starter-geometry-6",
         "starter-geometry-67",
         "starter-geometry-7",
-        "starter-geometry-7f",
-        "starter-geometry-e",
         "starter-materials",
         "starter-small-geometry",
         "traffic"
@@ -13787,9 +14753,9 @@
       "files": [
         {
           "url": "start-6.json",
-          "bytes": 312852,
-          "sha256": "bebc1e09746ba4bdf48de73b9c51c6ccc45ffb9490b8c136c3b5c57756bc6b1a",
-          "gzipBytes": 38359
+          "bytes": 85883,
+          "sha256": "2ca2de70807ad9d3df7aeddd0506308ba3281d4d9b84934120bbf8a83ede8a5c",
+          "gzipBytes": 10016
         }
       ]
     },
@@ -13797,14 +14763,15 @@
       "index": "start-7.json",
       "dependencies": [
         "city-bus",
-        "starter-geometry-17",
-        "starter-geometry-1f",
+        "starter-geometry-15f",
+        "starter-geometry-167",
+        "starter-geometry-1ff",
         "starter-geometry-27",
-        "starter-geometry-37",
-        "starter-geometry-5f",
+        "starter-geometry-47",
+        "starter-geometry-57",
         "starter-geometry-67",
         "starter-geometry-7",
-        "starter-geometry-7f",
+        "starter-geometry-77",
         "starter-geometry-f",
         "starter-materials",
         "starter-small-geometry",
@@ -13813,9 +14780,9 @@
       "files": [
         {
           "url": "start-7.json",
-          "bytes": 242329,
-          "sha256": "b7da8b7d2eafb1d6fa7359fdf3836db318d35e0f74b8c0bdbcc8d27eebe328d7",
-          "gzipBytes": 25808
+          "bytes": 168348,
+          "sha256": "b9815cc0bac450c6c7867e839302799de6e7ca1a318298d6bb4bc4acd53934f5",
+          "gzipBytes": 18942
         }
       ]
     },
@@ -13824,19 +14791,21 @@
       "dependencies": [
         "city-bus",
         "passengers",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
         "starter-geometry-18",
-        "starter-geometry-19",
         "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
+        "starter-geometry-1ff",
+        "starter-geometry-4c",
+        "starter-geometry-4e",
+        "starter-geometry-4f",
+        "starter-geometry-58",
+        "starter-geometry-5c",
         "starter-geometry-5e",
         "starter-geometry-5f",
-        "starter-geometry-7f",
         "starter-geometry-8",
-        "starter-geometry-a",
         "starter-geometry-b",
         "starter-geometry-c",
-        "starter-geometry-e",
         "starter-geometry-f",
         "starter-materials",
         "starter-small-geometry",
@@ -13845,9 +14814,42 @@
       "files": [
         {
           "url": "start-8.json",
-          "bytes": 900626,
-          "sha256": "2171861e2402c73edb30b64df92eacc30e988fe99ea1215f8596ae283ec0220c",
-          "gzipBytes": 100155
+          "bytes": 899709,
+          "sha256": "e5ba370b3fc534b93698c0d03823ed4108f26b6f74f24030a302dcca1350a7c5",
+          "gzipBytes": 100011
+        }
+      ]
+    },
+    "start-80": {
+      "index": "start-80.json",
+      "dependencies": [
+        "city-bus",
+        "passengers",
+        "starter-geometry-1ff",
+        "starter-materials",
+        "starter-small-geometry"
+      ],
+      "files": [
+        {
+          "url": "start-80.json",
+          "bytes": 119904,
+          "sha256": "b735b8525dd91dc8e96ea92b847463f5d5f3579516bf7ecaea6539316eb28889",
+          "gzipBytes": 33291
+        }
+      ]
+    },
+    "start-81": {
+      "index": "start-81.json",
+      "dependencies": [
+        "starter-materials",
+        "starter-small-geometry"
+      ],
+      "files": [
+        {
+          "url": "start-81.json",
+          "bytes": 1010,
+          "sha256": "cbf53057d959d4d78ce13675608f51e34f0a85221c82beeb345b6a838d7d69c3",
+          "gzipBytes": 428
         }
       ]
     },
@@ -13856,10 +14858,8 @@
       "dependencies": [
         "city-bus",
         "starter-geometry-1",
-        "starter-geometry-27",
         "starter-geometry-3",
         "starter-geometry-7",
-        "starter-geometry-7f",
         "starter-geometry-b",
         "starter-materials",
         "starter-small-geometry"
@@ -13867,9 +14867,9 @@
       "files": [
         {
           "url": "approach-1.json",
-          "bytes": 5062,
-          "sha256": "5be817f5af3f8c473653d979788249a4c23340ea89f81e5f05a554395b8bdd53",
-          "gzipBytes": 1668
+          "bytes": 5072,
+          "sha256": "41eea344d09f09e0903937b54ae73bcab89a0e870e3a52540e3b6ea638992081",
+          "gzipBytes": 1662
         }
       ]
     },
@@ -13879,21 +14879,24 @@
         "city-bus",
         "passengers",
         "starter-geometry-10",
+        "starter-geometry-100",
         "starter-geometry-13",
         "starter-geometry-14",
-        "starter-geometry-17",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
         "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
+        "starter-geometry-1ff",
         "starter-geometry-27",
         "starter-geometry-3",
         "starter-geometry-4",
-        "starter-geometry-40",
+        "starter-geometry-43",
+        "starter-geometry-47",
+        "starter-geometry-54",
+        "starter-geometry-57",
         "starter-geometry-5e",
         "starter-geometry-5f",
         "starter-geometry-67",
         "starter-geometry-7",
-        "starter-geometry-7f",
         "starter-geometry-8",
         "starter-geometry-c",
         "starter-geometry-f",
@@ -13910,9 +14913,9 @@
         },
         {
           "url": "approach-10.json",
-          "bytes": 285763,
-          "sha256": "af74e5d3555dcac97588a08cc57abd2268a1f86c8dcb89f492d8780c8c039b67",
-          "gzipBytes": 34449
+          "bytes": 285839,
+          "sha256": "c523a00039021adb7a5a6ecf6aed9d231a48e62a260a1d99348530e7b9bf0b37",
+          "gzipBytes": 34438
         },
         {
           "url": "approach-10-building-indices.bin",
@@ -13969,58 +14972,41 @@
         }
       }
     },
-    "approach-14": {
-      "index": "approach-14.json",
+    "approach-100": {
+      "index": "approach-100.json",
       "dependencies": [
         "city-bus",
-        "starter-geometry-1f",
-        "starter-geometry-4",
+        "starter-geometry-1",
+        "starter-geometry-100",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-1ff",
+        "starter-geometry-20",
+        "starter-geometry-27",
+        "starter-geometry-3",
+        "starter-geometry-47",
+        "starter-geometry-57",
+        "starter-geometry-5f",
+        "starter-geometry-67",
+        "starter-geometry-7",
+        "starter-geometry-b",
+        "starter-geometry-f",
         "starter-materials",
+        "starter-small-geometry",
         "traffic"
       ],
       "files": [
         {
-          "url": "approach-14.bin",
-          "bytes": 35752,
-          "sha256": "69480f087e33a2bdd5c36c04840018242051689f364bcfe3fc86161250bb2ab9",
-          "gzipBytes": 11621
+          "url": "approach-100.bin",
+          "bytes": 255748,
+          "sha256": "4d067d0ff634333b91e239dba9d6422a809320d4d0f1ce11fe2cd8234ccda2c3",
+          "gzipBytes": 82060
         },
         {
-          "url": "approach-14.json",
-          "bytes": 11155,
-          "sha256": "bcea941ada68c04de6b6d85900846d697cccf94f28ad9d6505bac4f1d9d66527",
-          "gzipBytes": 2706
-        }
-      ]
-    },
-    "approach-16": {
-      "index": "approach-16.json",
-      "dependencies": [
-        "starter-geometry-8",
-        "starter-materials"
-      ],
-      "files": [
-        {
-          "url": "approach-16.json",
-          "bytes": 547,
-          "sha256": "80c1d5824591246d4223f332d4ecc665b189748d362ef9c779b46783fd1b2d19",
-          "gzipBytes": 326
-        }
-      ]
-    },
-    "approach-1c": {
-      "index": "approach-1c.json",
-      "dependencies": [
-        "city-bus",
-        "starter-geometry-19",
-        "starter-materials"
-      ],
-      "files": [
-        {
-          "url": "approach-1c.json",
-          "bytes": 5334,
-          "sha256": "7c204bdd221ee67ee6f09d9fac501b235bb81ab4d09fe7cba325bb81b148f973",
-          "gzipBytes": 1177
+          "url": "approach-100.json",
+          "bytes": 187412,
+          "sha256": "5153d5f80854a4f6a502454393dc56bbbcebee6195cfc526a0ee91ce45284846",
+          "gzipBytes": 35262
         }
       ]
     },
@@ -14028,43 +15014,39 @@
       "index": "approach-2.json",
       "dependencies": [
         "city-bus",
-        "starter-geometry-1f",
-        "starter-geometry-2",
-        "starter-geometry-5e",
-        "starter-geometry-5f",
-        "starter-geometry-7",
-        "starter-geometry-7f",
+        "starter-geometry-47",
         "starter-materials",
-        "starter-small-geometry",
-        "traffic"
+        "starter-small-geometry"
       ],
       "files": [
         {
           "url": "approach-2.json",
-          "bytes": 25561,
-          "sha256": "9249473fdedd431547f8df044bd611ec2ea31e124da0bb647732f2d1e3a33d7c",
-          "gzipBytes": 4516
+          "bytes": 2321,
+          "sha256": "9be60bb816d7df1fcf86717c9dee938960070de3a564a0369936bed85e5f1de5",
+          "gzipBytes": 586
         }
       ]
     },
     "approach-20": {
       "index": "approach-20.json",
       "dependencies": [
+        "approach-100",
         "city-bus",
         "passengers",
-        "starter-geometry-17",
-        "starter-geometry-19",
+        "starter-geometry-100",
+        "starter-geometry-15f",
+        "starter-geometry-167",
+        "starter-geometry-1ff",
         "starter-geometry-20",
         "starter-geometry-27",
         "starter-geometry-3",
-        "starter-geometry-37",
-        "starter-geometry-40",
-        "starter-geometry-5f",
-        "starter-geometry-6",
+        "starter-geometry-46",
+        "starter-geometry-47",
+        "starter-geometry-4c",
+        "starter-geometry-57",
         "starter-geometry-67",
         "starter-geometry-7",
-        "starter-geometry-7f",
-        "starter-geometry-c",
+        "starter-geometry-77",
         "starter-materials",
         "starter-small-geometry",
         "traffic"
@@ -14072,15 +15054,15 @@
       "files": [
         {
           "url": "approach-20.bin",
-          "bytes": 725272,
-          "sha256": "df57e63072768a26ab06751f712e5dc1d4a66ffe3bbe7921ab0326ec6fc573de",
-          "gzipBytes": 220610
+          "bytes": 486200,
+          "sha256": "e5d705f544278bb0b5bfe8985bf40f54fe92956fe17b253df2345502186164ca",
+          "gzipBytes": 143830
         },
         {
           "url": "approach-20.json",
-          "bytes": 1133419,
-          "sha256": "e76ed1e3d2086455ceb25a58e56953514021378c6357fae20f1e090804fe7887",
-          "gzipBytes": 96786
+          "bytes": 1132512,
+          "sha256": "6c3c364736e19c3f76ed6cb3c8a296d08d093607dd9d6d2388cf5bbb522d86cc",
+          "gzipBytes": 96608
         },
         {
           "url": "approach-20-building-indices.bin",
@@ -14130,24 +15112,14 @@
       "dependencies": [
         "city-bus",
         "starter-geometry-3",
-        "starter-geometry-5e",
-        "starter-geometry-5f",
-        "starter-geometry-7f",
-        "starter-materials",
         "starter-small-geometry"
       ],
       "files": [
         {
-          "url": "approach-3.bin",
-          "bytes": 20288,
-          "sha256": "609cb4efb4185315c38cdbaf913e62f12e51963464037a87a69b03a39fba5b94",
-          "gzipBytes": 6096
-        },
-        {
           "url": "approach-3.json",
-          "bytes": 6882,
-          "sha256": "c87a18f07db05d3b5814f296e5373cc5184d2883e7c170c92fc128f6b814664f",
-          "gzipBytes": 1817
+          "bytes": 1489,
+          "sha256": "8af512ab9094a74200ca6219960222a1cac30a402bb38cf166620b2caa210291",
+          "gzipBytes": 636
         }
       ]
     },
@@ -14155,86 +15127,46 @@
       "index": "approach-4.json",
       "dependencies": [
         "city-bus",
-        "starter-geometry-10",
-        "starter-geometry-12",
-        "starter-geometry-14",
-        "starter-geometry-18",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
-        "starter-geometry-2",
+        "starter-geometry-15f",
         "starter-geometry-27",
         "starter-geometry-4",
-        "starter-geometry-5e",
-        "starter-geometry-5f",
-        "starter-geometry-6",
-        "starter-geometry-67",
-        "starter-geometry-7",
-        "starter-geometry-7f",
-        "starter-geometry-a",
-        "starter-geometry-e",
-        "starter-geometry-f",
+        "starter-geometry-4e",
+        "starter-geometry-52",
         "starter-materials",
-        "starter-small-geometry",
-        "traffic"
+        "starter-small-geometry"
       ],
       "files": [
         {
           "url": "approach-4.bin",
-          "bytes": 631292,
-          "sha256": "c1ab4eb698aaa728359ebce859dc0de8e50df8f759768043d4d10c828fda94d2",
-          "gzipBytes": 164917
+          "bytes": 18312,
+          "sha256": "dcdbb59afe74e7cc59c80edd13406d0fbc4e9f1dad597c81a147ce3df4ffbdf1",
+          "gzipBytes": 6251
         },
         {
           "url": "approach-4.json",
-          "bytes": 91104,
-          "sha256": "0054871a0be469e3ae03f9f098cd5aa7fb371f12a6aefa780885d1ef582a116b",
-          "gzipBytes": 14563
-        },
-        {
-          "url": "approach-4-building-indices.bin",
-          "bytes": 34572,
-          "sha256": "22db52ec1fd12b7a06187d0779217f420a08a6c92af59b9fcacc2b30a9234871",
-          "gzipBytes": 14348
+          "bytes": 8009,
+          "sha256": "b54ea8f2c2fc3a0a62aa4d679727ac539ccea45907274324b180c1cfcd612d8d",
+          "gzipBytes": 1919
         }
-      ],
-      "buildingLod": {
-        "file": "approach-4-building-indices.bin",
-        "variants": {
-          "1439": [
-            {
-              "offset": 0,
-              "count": 4083
-            }
-          ],
-          "1445": [
-            {
-              "offset": 16332,
-              "count": 4560
-            }
-          ]
-        }
-      }
+      ]
     },
     "approach-40": {
       "index": "approach-40.json",
       "dependencies": [
-        "approach-20",
         "city-bus",
-        "starter-geometry-1",
-        "starter-geometry-17",
-        "starter-geometry-19",
-        "starter-geometry-1f",
-        "starter-geometry-20",
+        "starter-geometry-100",
+        "starter-geometry-110",
+        "starter-geometry-114",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-1ff",
         "starter-geometry-27",
         "starter-geometry-3",
-        "starter-geometry-40",
+        "starter-geometry-58",
+        "starter-geometry-5c",
         "starter-geometry-5e",
         "starter-geometry-5f",
-        "starter-geometry-67",
-        "starter-geometry-7",
-        "starter-geometry-7f",
         "starter-geometry-b",
-        "starter-geometry-f",
         "starter-materials",
         "starter-small-geometry",
         "traffic"
@@ -14242,194 +15174,50 @@
       "files": [
         {
           "url": "approach-40.bin",
-          "bytes": 25316,
-          "sha256": "9330cd1043ca2e59607d7516120aec7072d9426a20d833034fa68bddf8e778d2",
-          "gzipBytes": 7583
+          "bytes": 1465136,
+          "sha256": "5355392527b04a78ae9f2e6a00e1287d956c5a4fa0991909a22cc3651a55809f",
+          "gzipBytes": 427436
         },
         {
           "url": "approach-40.json",
-          "bytes": 186529,
-          "sha256": "d6e156a89c9402c7a861076c6102e3bf99f2cc07757b25554166a1e4c91c1a09",
-          "gzipBytes": 35114
-        }
-      ]
-    },
-    "approach-6": {
-      "index": "approach-6.json",
-      "dependencies": [
-        "city-bus",
-        "starter-geometry-10",
-        "starter-geometry-14",
-        "starter-geometry-18",
-        "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
-        "starter-geometry-4",
-        "starter-geometry-5e",
-        "starter-geometry-5f",
-        "starter-geometry-7",
-        "starter-geometry-7f",
-        "starter-materials",
-        "starter-small-geometry",
-        "traffic"
-      ],
-      "files": [
-        {
-          "url": "approach-6.bin",
-          "bytes": 37836,
-          "sha256": "e3769699ed44197c47b37e3b3f5fd3e1e086789afdc2d3f094c9768cb89e2913",
-          "gzipBytes": 10154
+          "bytes": 170013,
+          "sha256": "c7fd7d1a5da9cbb572f84a58be09089df0f918a18b4247ceb7bd3a7a63f5eb16",
+          "gzipBytes": 23632
         },
         {
-          "url": "approach-6.json",
-          "bytes": 81621,
-          "sha256": "ee68b042c5529f8ad75dbc66d04833443f7f6dbe3daab4f0f91abcc5339a5dc6",
-          "gzipBytes": 11294
-        }
-      ]
-    },
-    "approach-7": {
-      "index": "approach-7.json",
-      "dependencies": [
-        "city-bus",
-        "starter-geometry-18",
-        "starter-geometry-5e",
-        "starter-geometry-5f",
-        "starter-materials",
-        "traffic"
-      ],
-      "files": [
-        {
-          "url": "approach-7.json",
-          "bytes": 11045,
-          "sha256": "c85afbf3c8c7502ff1144125fa95938edc83689d9a286c4f293138e327bbef49",
-          "gzipBytes": 2198
-        }
-      ]
-    },
-    "approach-8": {
-      "index": "approach-8.json",
-      "dependencies": [
-        "approach-10",
-        "approach-4",
-        "city-bus",
-        "passengers",
-        "starter-geometry-1",
-        "starter-geometry-10",
-        "starter-geometry-14",
-        "starter-geometry-17",
-        "starter-geometry-18",
-        "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
-        "starter-geometry-27",
-        "starter-geometry-3",
-        "starter-geometry-4",
-        "starter-geometry-40",
-        "starter-geometry-44",
-        "starter-geometry-50",
-        "starter-geometry-54",
-        "starter-geometry-5e",
-        "starter-geometry-5f",
-        "starter-geometry-6",
-        "starter-geometry-67",
-        "starter-geometry-7",
-        "starter-geometry-7f",
-        "starter-geometry-8",
-        "starter-geometry-b",
-        "starter-geometry-c",
-        "starter-geometry-e",
-        "starter-geometry-f",
-        "starter-materials",
-        "starter-small-geometry",
-        "traffic"
-      ],
-      "files": [
-        {
-          "url": "approach-8.bin",
-          "bytes": 4479996,
-          "sha256": "8adb001a0366a92432ffb67add398360f3569ae0f43e097b8daaab76368485ba",
-          "gzipBytes": 1185491
-        },
-        {
-          "url": "approach-8.json",
-          "bytes": 748473,
-          "sha256": "21495ed5887f137418db7bca55400bb5f3004e444113ff9d54deb21e8ebf8bde",
-          "gzipBytes": 93328
-        },
-        {
-          "url": "approach-8-building-indices.bin",
-          "bytes": 219996,
-          "sha256": "ab25b09967701a22a69ac2da5002d32444161fe9c26e51054066843b436369ab",
-          "gzipBytes": 86716
+          "url": "approach-40-building-indices.bin",
+          "bytes": 7488,
+          "sha256": "9444e00e77c3fb059d1b6883c5a114a063e019d40e2eca331a0b9410bad1e428",
+          "gzipBytes": 857
         }
       ],
       "buildingLod": {
-        "file": "approach-8-building-indices.bin",
+        "file": "approach-40-building-indices.bin",
         "variants": {
-          "851": [
+          "1806": [
             {
               "offset": 0,
-              "count": 18834
-            }
+              "count": 468
+            },
+            null
           ],
-          "1442": [
+          "1807": [
             {
-              "offset": 75336,
-              "count": 3750
-            }
+              "offset": 1872,
+              "count": 468
+            },
+            null
           ],
-          "1454": [
+          "1808": [
             {
-              "offset": 90336,
-              "count": 3852
-            }
+              "offset": 3744,
+              "count": 468
+            },
+            null
           ],
-          "1457": [
+          "1809": [
             {
-              "offset": 105744,
-              "count": 3501
-            }
-          ],
-          "1460": [
-            {
-              "offset": 119748,
-              "count": 4392
-            }
-          ],
-          "1469": [
-            {
-              "offset": 141132,
-              "count": 5553
-            }
-          ],
-          "1485": [
-            {
-              "offset": 137316,
-              "count": 486
-            }
-          ],
-          "1658": [
-            {
-              "offset": 163344,
-              "count": 5823
-            }
-          ],
-          "1767": [
-            {
-              "offset": 203004,
-              "count": 4248
-            }
-          ],
-          "1800": [
-            {
-              "offset": 186636,
-              "count": 4092
-            }
-          ],
-          "1805": [
-            {
-              "offset": 139260,
+              "offset": 5616,
               "count": 468
             },
             null
@@ -14437,78 +15225,155 @@
         }
       }
     },
-    "approach-a": {
-      "index": "approach-a.json",
+    "approach-42": {
+      "index": "approach-42.json",
       "dependencies": [
         "city-bus",
-        "starter-geometry-5f"
+        "starter-geometry-15f",
+        "starter-small-geometry"
       ],
       "files": [
         {
-          "url": "approach-a.json",
-          "bytes": 4758,
-          "sha256": "5fafc6e7be3b234d3a2bc5ae317a57ca8a654aabd1426d146f29a66fa3569648",
-          "gzipBytes": 1015
+          "url": "approach-42.json",
+          "bytes": 2238,
+          "sha256": "50e583d087559f8e4c2f585892e9a841c400b504da22fe37ac17330b3d9b85c9",
+          "gzipBytes": 889
         }
       ]
     },
-    "approach-c": {
-      "index": "approach-c.json",
+    "approach-43": {
+      "index": "approach-43.json",
       "dependencies": [
-        "approach-4",
-        "approach-8",
         "city-bus",
-        "starter-geometry-13",
-        "starter-geometry-14",
-        "starter-geometry-17",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-small-geometry"
+      ],
+      "files": [
+        {
+          "url": "approach-43.json",
+          "bytes": 4446,
+          "sha256": "f8da43919868e2215aabb12ebe548d57ecd495400720bf0eef44313a624ae9b8",
+          "gzipBytes": 1065
+        }
+      ]
+    },
+    "approach-48": {
+      "index": "approach-48.json",
+      "dependencies": [
+        "approach-40",
+        "city-bus",
+        "passengers",
+        "starter-geometry-10",
+        "starter-geometry-100",
+        "starter-geometry-104",
+        "starter-geometry-110",
+        "starter-geometry-114",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
         "starter-geometry-18",
-        "starter-geometry-19",
         "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
-        "starter-geometry-2",
-        "starter-geometry-27",
-        "starter-geometry-3",
+        "starter-geometry-40",
+        "starter-geometry-47",
+        "starter-geometry-4c",
+        "starter-geometry-4e",
+        "starter-geometry-54",
+        "starter-geometry-57",
+        "starter-geometry-58",
+        "starter-geometry-5c",
         "starter-geometry-5e",
         "starter-geometry-5f",
         "starter-geometry-6",
-        "starter-geometry-67",
-        "starter-geometry-7",
-        "starter-geometry-7f",
         "starter-geometry-8",
-        "starter-geometry-f",
         "starter-materials",
         "starter-small-geometry",
         "traffic"
       ],
       "files": [
         {
-          "url": "approach-c.bin",
-          "bytes": 4848800,
-          "sha256": "5b69dedea5422a96cecda358506d3aaa620217180cf47817d97449b342bc8a3c",
-          "gzipBytes": 1170526
+          "url": "approach-48.bin",
+          "bytes": 996264,
+          "sha256": "5e65c2ca732105d0ee76a18cd4d11361d8b4d39a838dfccc75f1339db92d118b",
+          "gzipBytes": 255428
         },
         {
-          "url": "approach-c.json",
-          "bytes": 417347,
-          "sha256": "a1fa053839826fe873f21b1406e16c5b9facaef448640f474700743ee6a8a99d",
-          "gzipBytes": 46076
+          "url": "approach-48.json",
+          "bytes": 191617,
+          "sha256": "39ca59e208d12934bbc3f521c4893b02cb820682783ba54a9b64293a42d1d74b",
+          "gzipBytes": 25464
         },
         {
-          "url": "approach-c-textures.bin",
+          "url": "approach-48-building-indices.bin",
+          "bytes": 93576,
+          "sha256": "dd413ac6d3e0acad85c2fd396608f65d57079361a156be460655ed3c5f4546a6",
+          "gzipBytes": 37908
+        }
+      ],
+      "buildingLod": {
+        "file": "approach-48-building-indices.bin",
+        "variants": {
+          "851": [
+            {
+              "offset": 0,
+              "count": 18834
+            }
+          ],
+          "1800": [
+            {
+              "offset": 77208,
+              "count": 4092
+            }
+          ],
+          "1805": [
+            {
+              "offset": 75336,
+              "count": 468
+            },
+            null
+          ]
+        }
+      }
+    },
+    "approach-4c": {
+      "index": "approach-4c.json",
+      "dependencies": [
+        "city-bus",
+        "starter-geometry-15f",
+        "starter-geometry-18",
+        "starter-geometry-58",
+        "starter-geometry-5c",
+        "starter-geometry-5e",
+        "starter-geometry-5f",
+        "starter-materials"
+      ],
+      "files": [
+        {
+          "url": "approach-4c.bin",
+          "bytes": 3369316,
+          "sha256": "fa00c87da748a3f94928cbd8fbeae3778c6d62278e44d98d31559a56084797b7",
+          "gzipBytes": 777804
+        },
+        {
+          "url": "approach-4c.json",
+          "bytes": 43190,
+          "sha256": "e98af01f0672cb1ea3bd4d6f02f0e1dc85b337d4fd03b99fcbdf58fece4f0821",
+          "gzipBytes": 6107
+        },
+        {
+          "url": "approach-4c-textures.bin",
           "bytes": 265465,
           "sha256": "179625a59875c9f9c193847869bd691621057132bcd0799273b48a121c6681af",
           "gzipBytes": 265465
         },
         {
-          "url": "approach-c-building-indices.bin",
-          "bytes": 308064,
-          "sha256": "2e1fad8d562127d751a1fdfaed7f0e87306dc6c7ca6b5a1b2ad532bc8413ebf7",
-          "gzipBytes": 127059
+          "url": "approach-4c-building-indices.bin",
+          "bytes": 220188,
+          "sha256": "2274a36477b6e9bf322970950f774efbbcfee5dfaea7875e9e596d10bd0e7669",
+          "gzipBytes": 91748
         }
       ],
       "textures": {
-        "file": "approach-c-textures.bin",
+        "file": "approach-4c-textures.bin",
         "ranges": {
           "e203a481ec5a15e4d9a0a44075e878f5.png": {
             "offset": 4,
@@ -14517,7 +15382,7 @@
         }
       },
       "buildingLod": {
-        "file": "approach-c-building-indices.bin",
+        "file": "approach-4c-building-indices.bin",
         "variants": {
           "846": [
             {
@@ -14543,33 +15408,159 @@
               "offset": 218412,
               "count": 444
             }
-          ],
-          "1448": [
+          ]
+        }
+      }
+    },
+    "approach-5c": {
+      "index": "approach-5c.json",
+      "dependencies": [],
+      "files": [
+        {
+          "url": "approach-5c.json",
+          "bytes": 3463,
+          "sha256": "cf669b7a0f0ede605540bf8f4bda638d8091473b1132bf5798ba97ba1e3654c5",
+          "gzipBytes": 567
+        }
+      ]
+    },
+    "approach-6": {
+      "index": "approach-6.json",
+      "dependencies": [
+        "city-bus",
+        "starter-geometry-15f",
+        "starter-geometry-4",
+        "starter-geometry-47",
+        "starter-geometry-58",
+        "starter-geometry-7",
+        "starter-materials",
+        "starter-small-geometry"
+      ],
+      "files": [
+        {
+          "url": "approach-6.bin",
+          "bytes": 37836,
+          "sha256": "e3769699ed44197c47b37e3b3f5fd3e1e086789afdc2d3f094c9768cb89e2913",
+          "gzipBytes": 10154
+        },
+        {
+          "url": "approach-6.json",
+          "bytes": 6286,
+          "sha256": "a15a68fec6c849422af780d37d0e9e84aecb97fee6a767df1112de5075065046",
+          "gzipBytes": 1901
+        }
+      ]
+    },
+    "approach-8": {
+      "index": "approach-8.json",
+      "dependencies": [
+        "approach-10",
+        "approach-48",
+        "city-bus",
+        "starter-geometry-1",
+        "starter-geometry-100",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-18",
+        "starter-geometry-1c",
+        "starter-geometry-1ff",
+        "starter-geometry-27",
+        "starter-geometry-4c",
+        "starter-geometry-4f",
+        "starter-geometry-57",
+        "starter-geometry-58",
+        "starter-geometry-5c",
+        "starter-geometry-5e",
+        "starter-geometry-5f",
+        "starter-geometry-67",
+        "starter-geometry-8",
+        "starter-geometry-b",
+        "starter-geometry-f",
+        "starter-materials",
+        "starter-small-geometry",
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "approach-8.bin",
+          "bytes": 1381760,
+          "sha256": "4e56ce4e7c84aaf8886b800b8a6dbae07027727de3f8cd35c205deee9e26a789",
+          "gzipBytes": 355478
+        },
+        {
+          "url": "approach-8.json",
+          "bytes": 131626,
+          "sha256": "5933f878f64cf0cbced126e32afc9be543dd2c1903d422eefe0b384725a133d8",
+          "gzipBytes": 20721
+        },
+        {
+          "url": "approach-8-building-indices.bin",
+          "bytes": 18936,
+          "sha256": "8f2e8131f2481aca4728c47bbd3f285c0d4dd15d7e76512c20adc9b54610fefd",
+          "gzipBytes": 7777
+        }
+      ],
+      "buildingLod": {
+        "file": "approach-8-building-indices.bin",
+        "variants": {
+          "1485": [
             {
-              "offset": 220188,
-              "count": 5478
+              "offset": 0,
+              "count": 486
             }
           ],
-          "1451": [
+          "1767": [
             {
-              "offset": 242100,
-              "count": 5856
-            }
-          ],
-          "1463": [
-            {
-              "offset": 265524,
-              "count": 5097
-            }
-          ],
-          "1466": [
-            {
-              "offset": 285912,
-              "count": 5538
+              "offset": 1944,
+              "count": 4248
             }
           ]
         }
       }
+    },
+    "approach-80": {
+      "index": "approach-80.json",
+      "dependencies": [
+        "city-bus",
+        "starter-geometry-1ff",
+        "starter-materials",
+        "starter-small-geometry"
+      ],
+      "files": [
+        {
+          "url": "approach-80.bin",
+          "bytes": 23232,
+          "sha256": "424910b65675bf17c4ca605925f6831a3cb57d08cc117b6e9a6ec64b84f3d729",
+          "gzipBytes": 6230
+        },
+        {
+          "url": "approach-80.json",
+          "bytes": 103607,
+          "sha256": "025bd2b7190b549d6115a1458e1e259952472730e2966208b1727b6d20ad3fd6",
+          "gzipBytes": 28171
+        }
+      ]
+    },
+    "approach-c": {
+      "index": "approach-c.json",
+      "dependencies": [
+        "starter-geometry-8",
+        "starter-materials"
+      ],
+      "files": [
+        {
+          "url": "approach-c.bin",
+          "bytes": 15088,
+          "sha256": "1ab9157e4fe057ddedb261ef2cf146a93bf2d256a114585ebd3c1cab2115860e",
+          "gzipBytes": 3672
+        },
+        {
+          "url": "approach-c.json",
+          "bytes": 2429,
+          "sha256": "817c8e8c9479ef9bcd263c6012856ae2bb7cc14a1a9782fed983f2f5f6c11b2e",
+          "gzipBytes": 645
+        }
+      ]
     },
     "corridor-10": {
       "index": "corridor-10.json",
@@ -14585,38 +15576,309 @@
         }
       ]
     },
-    "corridor-20": {
-      "index": "corridor-20.json",
+    "corridor-100": {
+      "index": "corridor-100.json",
       "dependencies": [
         "approach-10",
-        "approach-14",
+        "approach-100",
         "approach-20",
-        "approach-3",
+        "approach-6",
+        "approach-8",
         "city-bus",
         "passengers",
         "starter-geometry-1",
         "starter-geometry-10",
-        "starter-geometry-12",
-        "starter-geometry-14",
-        "starter-geometry-17",
+        "starter-geometry-100",
+        "starter-geometry-104",
+        "starter-geometry-110",
+        "starter-geometry-114",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-167",
         "starter-geometry-18",
         "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
+        "starter-geometry-1ff",
         "starter-geometry-2",
+        "starter-geometry-20",
         "starter-geometry-27",
         "starter-geometry-3",
-        "starter-geometry-37",
-        "starter-geometry-40",
-        "starter-geometry-50",
+        "starter-geometry-4",
+        "starter-geometry-42",
+        "starter-geometry-46",
+        "starter-geometry-47",
+        "starter-geometry-4c",
+        "starter-geometry-52",
+        "starter-geometry-57",
+        "starter-geometry-58",
+        "starter-geometry-5c",
         "starter-geometry-5e",
         "starter-geometry-5f",
+        "starter-geometry-6",
         "starter-geometry-67",
         "starter-geometry-7",
-        "starter-geometry-7f",
+        "starter-geometry-77",
+        "starter-geometry-8",
         "starter-geometry-b",
-        "starter-geometry-c",
-        "starter-geometry-e",
+        "starter-geometry-f",
+        "starter-materials",
+        "starter-small-geometry",
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "corridor-100.bin",
+          "bytes": 5273700,
+          "sha256": "0cff617ac32c5e312a09544c8b3884a24246dd3d33306697cbec8a217003ee0d",
+          "gzipBytes": 1248321
+        },
+        {
+          "url": "corridor-100.json",
+          "bytes": 586699,
+          "sha256": "7a573603fc84ade8633b26c116b866db451e6fdb308212c65af4e9b061cad051",
+          "gzipBytes": 77828
+        },
+        {
+          "url": "corridor-100-building-indices.bin",
+          "bytes": 84984,
+          "sha256": "fe899529147bf56613d7d344b166ea129256864bd0b1b4aec8a9194ccb997637",
+          "gzipBytes": 33614
+        }
+      ],
+      "buildingLod": {
+        "file": "corridor-100-building-indices.bin",
+        "variants": {
+          "1759": [
+            {
+              "offset": 0,
+              "count": 468
+            },
+            null
+          ],
+          "1760": [
+            {
+              "offset": 1872,
+              "count": 468
+            },
+            null
+          ],
+          "2074": [
+            {
+              "offset": 3744,
+              "count": 9885
+            },
+            null
+          ],
+          "2076": [
+            {
+              "offset": 43284,
+              "count": 78
+            }
+          ],
+          "2077": [
+            {
+              "offset": 43596,
+              "count": 699
+            }
+          ],
+          "2078": [
+            {
+              "offset": 46392,
+              "count": 660
+            }
+          ],
+          "2079": [
+            {
+              "offset": 49032,
+              "count": 114
+            }
+          ],
+          "2080": [
+            {
+              "offset": 49488,
+              "count": 114
+            }
+          ],
+          "2081": [
+            {
+              "offset": 49944,
+              "count": 3714
+            },
+            null
+          ],
+          "2082": [
+            {
+              "offset": 64800,
+              "count": 528
+            }
+          ],
+          "2083": [
+            {
+              "offset": 66912,
+              "count": 114
+            }
+          ],
+          "2084": [
+            {
+              "offset": 67368,
+              "count": 114
+            }
+          ],
+          "2097": [
+            {
+              "offset": 67824,
+              "count": 4290
+            }
+          ]
+        }
+      }
+    },
+    "corridor-120": {
+      "index": "corridor-120.json",
+      "dependencies": [
+        "approach-10",
+        "city-bus",
+        "starter-geometry-100",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-4",
+        "starter-geometry-4e",
+        "starter-geometry-52",
+        "starter-geometry-57",
+        "starter-geometry-5e",
+        "starter-materials",
+        "starter-small-geometry",
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "corridor-120.bin",
+          "bytes": 629024,
+          "sha256": "de8706df252ee8c729f54771989830da8659c142cf9443de293ee979d3493b35",
+          "gzipBytes": 201961
+        },
+        {
+          "url": "corridor-120.json",
+          "bytes": 64296,
+          "sha256": "ea39ae7b948ffd51f365c5570b7d2e8fd4f3af6c9e7304e7f1498836a632ece6",
+          "gzipBytes": 9749
+        },
+        {
+          "url": "corridor-120-building-indices.bin",
+          "bytes": 6348,
+          "sha256": "31b03bc43cedb892bea2f911327dab3d9313f92c317b3e47e6a8831f9a5cca21",
+          "gzipBytes": 2527
+        }
+      ],
+      "buildingLod": {
+        "file": "corridor-120-building-indices.bin",
+        "variants": {
+          "1936": [
+            {
+              "offset": 0,
+              "count": 1587
+            },
+            null
+          ]
+        }
+      }
+    },
+    "corridor-140": {
+      "index": "corridor-140.json",
+      "dependencies": [
+        "approach-10",
+        "approach-100",
+        "approach-4c",
+        "city-bus",
+        "corridor-100",
+        "starter-geometry-1",
+        "starter-geometry-100",
+        "starter-geometry-18",
+        "starter-geometry-1c",
+        "starter-geometry-1ff",
+        "starter-geometry-20",
+        "starter-geometry-27",
+        "starter-geometry-3",
+        "starter-geometry-5e",
+        "starter-geometry-67",
+        "starter-geometry-7",
+        "starter-geometry-b",
+        "starter-materials",
+        "starter-small-geometry",
+        "traffic"
+      ],
+      "files": [
+        {
+          "url": "corridor-140.bin",
+          "bytes": 800064,
+          "sha256": "f39079b02df5cbeac8c9cf9909874ff20c8f151463f99e0407850c48881ff655",
+          "gzipBytes": 223343
+        },
+        {
+          "url": "corridor-140.json",
+          "bytes": 90480,
+          "sha256": "aab91d21b901bd7c5fcbc84b3c3e916ca49e4b3ff14601d7a42a63f9f11de127",
+          "gzipBytes": 17298
+        },
+        {
+          "url": "corridor-140-building-indices.bin",
+          "bytes": 14628,
+          "sha256": "4fc98d16eca40dcf1c6aaa4af983d5a869cf8db34dfc8393d27e4d9aa8c7aaec",
+          "gzipBytes": 5152
+        }
+      ],
+      "buildingLod": {
+        "file": "corridor-140-building-indices.bin",
+        "variants": {
+          "1757": [
+            {
+              "offset": 0,
+              "count": 2721
+            },
+            null
+          ],
+          "1761": [
+            {
+              "offset": 10884,
+              "count": 468
+            },
+            null
+          ],
+          "1762": [
+            {
+              "offset": 12756,
+              "count": 468
+            },
+            null
+          ]
+        }
+      }
+    },
+    "corridor-180": {
+      "index": "corridor-180.json",
+      "dependencies": [
+        "city-bus",
+        "starter-geometry-1ff",
+        "starter-geometry-3",
+        "starter-materials",
+        "starter-small-geometry"
+      ],
+      "files": [
+        {
+          "url": "corridor-180.json",
+          "bytes": 47793,
+          "sha256": "c61e12d48511e33aeb09bb02fbe5698ad5a6e9adc339f5c6007b1837c40a1d21",
+          "gzipBytes": 11468
+        }
+      ]
+    },
+    "corridor-20": {
+      "index": "corridor-20.json",
+      "dependencies": [
+        "approach-10",
+        "approach-100",
+        "city-bus",
+        "corridor-100",
+        "starter-geometry-27",
         "starter-materials",
         "starter-small-geometry",
         "traffic"
@@ -14624,118 +15886,61 @@
       "files": [
         {
           "url": "corridor-20.bin",
-          "bytes": 2433956,
-          "sha256": "a1653c12224bd0f1c0ada18c31a4dc2b832b21b28146d72ecd8ab8990f0c7475",
-          "gzipBytes": 656273
+          "bytes": 244684,
+          "sha256": "fd80a975ddff267a62b87665ed5b2f78b326191f43955c0d7f6a68ad7ae6839d",
+          "gzipBytes": 71212
         },
         {
           "url": "corridor-20.json",
-          "bytes": 376260,
-          "sha256": "202852e115dee6fa4a6d0fc5b7260e4bbca8840ebf65d3abe2909222c799ba5d",
-          "gzipBytes": 49619
-        },
-        {
-          "url": "corridor-20-building-indices.bin",
-          "bytes": 43668,
-          "sha256": "9af9c22148f793388588df7d7849ea1da5418b3a6451c2727744c56bee819c64",
-          "gzipBytes": 14980
+          "bytes": 7232,
+          "sha256": "64fa447f5bf12623a2d23588f138f34863f8eb888f5dad2a40f696c2b74d00c6",
+          "gzipBytes": 2003
         }
-      ],
-      "buildingLod": {
-        "file": "corridor-20-building-indices.bin",
-        "variants": {
-          "1757": [
-            {
-              "offset": 23424,
-              "count": 2721
-            },
-            null
-          ],
-          "1759": [
-            {
-              "offset": 34308,
-              "count": 468
-            },
-            null
-          ],
-          "1760": [
-            {
-              "offset": 36180,
-              "count": 468
-            },
-            null
-          ],
-          "1761": [
-            {
-              "offset": 38052,
-              "count": 468
-            },
-            null
-          ],
-          "1762": [
-            {
-              "offset": 39924,
-              "count": 468
-            },
-            null
-          ],
-          "1765": [
-            {
-              "offset": 41796,
-              "count": 468
-            },
-            null
-          ],
-          "2115": [
-            {
-              "offset": 0,
-              "count": 5856
-            }
-          ]
-        }
-      }
+      ]
     },
     "corridor-30": {
       "index": "corridor-30.json",
       "dependencies": [
         "city-bus",
+        "corridor-100",
         "passengers",
-        "starter-geometry-40",
-        "starter-geometry-5f",
-        "starter-geometry-7f",
+        "starter-geometry-100",
+        "starter-geometry-15f",
+        "starter-geometry-1ff",
         "starter-materials",
         "traffic"
       ],
       "files": [
         {
           "url": "corridor-30.bin",
-          "bytes": 6480840,
-          "sha256": "f9fa2d5e0f1260c80cb39673b774f5e63e723607c061115550bbb8a7e8c27d29",
-          "gzipBytes": 1363248
+          "bytes": 5055336,
+          "sha256": "f8bf0aaeb8674019f4b4de22add33fda29fddb684fcebd7fd08b5cf325bad2d9",
+          "gzipBytes": 973298
         },
         {
           "url": "corridor-30.json",
-          "bytes": 38067,
-          "sha256": "de3a8b0d0527d8317b00aa126cada03d5c443eda75f47863465b64649d0e8df7",
-          "gzipBytes": 5141
+          "bytes": 37233,
+          "sha256": "4b6006e86229626060a005d562bc1653b91f33c0dce2c0527b908452e309d4dd",
+          "gzipBytes": 4998
         }
       ]
     },
     "corridor-4": {
       "index": "corridor-4.json",
       "dependencies": [
-        "approach-c",
+        "approach-4c",
         "city-bus",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
         "starter-geometry-18",
-        "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
+        "starter-geometry-40",
+        "starter-geometry-46",
+        "starter-geometry-4c",
+        "starter-geometry-58",
+        "starter-geometry-5c",
         "starter-geometry-5e",
         "starter-geometry-5f",
-        "starter-geometry-6",
-        "starter-geometry-7f",
         "starter-geometry-8",
-        "starter-geometry-c",
         "starter-materials",
         "starter-small-geometry",
         "traffic"
@@ -14749,9 +15954,9 @@
         },
         {
           "url": "corridor-4.json",
-          "bytes": 156939,
-          "sha256": "4bd0f0fb0fd24e909cfcd1048e983125f0ccf586f023cf0fb2c0e496a77aa340",
-          "gzipBytes": 18179
+          "bytes": 157014,
+          "sha256": "5d2040b51dc97936c73f1e6e6bce04c633ac7ef1eab6623df8a9fff774c665ec",
+          "gzipBytes": 18169
         },
         {
           "url": "corridor-4-building-indices.bin",
@@ -14796,319 +16001,143 @@
         }
       }
     },
-    "corridor-40": {
-      "index": "corridor-40.json",
+    "corridor-80": {
+      "index": "corridor-80.json",
       "dependencies": [
-        "approach-10",
-        "approach-20",
-        "approach-6",
-        "approach-8",
+        "approach-40",
         "city-bus",
-        "corridor-20",
-        "corridor-30",
+        "corridor-100",
+        "corridor-140",
         "passengers",
         "starter-geometry-1",
         "starter-geometry-10",
-        "starter-geometry-12",
-        "starter-geometry-17",
+        "starter-geometry-100",
+        "starter-geometry-110",
+        "starter-geometry-14",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-167",
         "starter-geometry-18",
-        "starter-geometry-19",
         "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
-        "starter-geometry-2",
-        "starter-geometry-20",
+        "starter-geometry-1ff",
         "starter-geometry-27",
         "starter-geometry-3",
-        "starter-geometry-37",
-        "starter-geometry-4",
         "starter-geometry-40",
-        "starter-geometry-44",
-        "starter-geometry-50",
+        "starter-geometry-42",
+        "starter-geometry-43",
+        "starter-geometry-47",
+        "starter-geometry-4c",
+        "starter-geometry-4e",
         "starter-geometry-54",
+        "starter-geometry-57",
+        "starter-geometry-58",
+        "starter-geometry-5c",
         "starter-geometry-5e",
         "starter-geometry-5f",
-        "starter-geometry-6",
         "starter-geometry-67",
         "starter-geometry-7",
-        "starter-geometry-7f",
-        "starter-geometry-8",
+        "starter-geometry-77",
         "starter-geometry-b",
         "starter-geometry-c",
-        "starter-geometry-f",
         "starter-materials",
         "starter-small-geometry",
         "traffic"
       ],
       "files": [
         {
-          "url": "corridor-40.bin",
-          "bytes": 3755908,
-          "sha256": "4aaa6f5c33ebd16b607fc33f52d5bd4968c3c03ad1ffa32a0dde916cd1698c67",
-          "gzipBytes": 844528
+          "url": "corridor-80.bin",
+          "bytes": 1876292,
+          "sha256": "f56fd5a41270938b0a4cd3343fb6983a535ddacb5754efa8ffdba78c2f81eefa",
+          "gzipBytes": 516399
         },
         {
-          "url": "corridor-40.json",
-          "bytes": 584193,
-          "sha256": "acc245d82420bdfdc4b9db8f5e789c3753cca8d7f283d0773ee0ad6fbe775e63",
-          "gzipBytes": 77394
+          "url": "corridor-80.json",
+          "bytes": 366639,
+          "sha256": "7dd3556ccaab802d6241d41579483a8f89830824736b4a38be45a783b0b9f008",
+          "gzipBytes": 47669
         },
         {
-          "url": "corridor-40-building-indices.bin",
-          "bytes": 81240,
-          "sha256": "c19bde2d58701663aa259439998e59fc399e416ab8fd101ac37e092641f01b3d",
-          "gzipBytes": 32862
+          "url": "corridor-80-building-indices.bin",
+          "bytes": 25296,
+          "sha256": "c45c704a01ecde1a20cb2f165628a7843aae96dde57b5945398d56eef3adbd1b",
+          "gzipBytes": 10497
         }
       ],
       "buildingLod": {
-        "file": "corridor-40-building-indices.bin",
+        "file": "corridor-80-building-indices.bin",
         "variants": {
-          "2074": [
+          "1765": [
+            {
+              "offset": 23424,
+              "count": 468
+            },
+            null
+          ],
+          "2115": [
             {
               "offset": 0,
-              "count": 9885
-            },
-            null
-          ],
-          "2076": [
-            {
-              "offset": 39540,
-              "count": 78
-            }
-          ],
-          "2077": [
-            {
-              "offset": 39852,
-              "count": 699
-            }
-          ],
-          "2078": [
-            {
-              "offset": 42648,
-              "count": 660
-            }
-          ],
-          "2079": [
-            {
-              "offset": 45288,
-              "count": 114
-            }
-          ],
-          "2080": [
-            {
-              "offset": 45744,
-              "count": 114
-            }
-          ],
-          "2081": [
-            {
-              "offset": 46200,
-              "count": 3714
-            },
-            null
-          ],
-          "2082": [
-            {
-              "offset": 61056,
-              "count": 528
-            }
-          ],
-          "2083": [
-            {
-              "offset": 63168,
-              "count": 114
-            }
-          ],
-          "2084": [
-            {
-              "offset": 63624,
-              "count": 114
-            }
-          ],
-          "2097": [
-            {
-              "offset": 64080,
-              "count": 4290
+              "count": 5856
             }
           ]
         }
       }
-    },
-    "corridor-60": {
-      "index": "corridor-60.json",
-      "dependencies": [
-        "approach-10",
-        "approach-20",
-        "approach-40",
-        "approach-8",
-        "approach-c",
-        "city-bus",
-        "corridor-20",
-        "corridor-40",
-        "starter-geometry-1",
-        "starter-geometry-12",
-        "starter-geometry-17",
-        "starter-geometry-18",
-        "starter-geometry-19",
-        "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
-        "starter-geometry-20",
-        "starter-geometry-27",
-        "starter-geometry-3",
-        "starter-geometry-4",
-        "starter-geometry-40",
-        "starter-geometry-44",
-        "starter-geometry-50",
-        "starter-geometry-54",
-        "starter-geometry-5e",
-        "starter-geometry-5f",
-        "starter-geometry-67",
-        "starter-geometry-7",
-        "starter-geometry-7f",
-        "starter-geometry-b",
-        "starter-geometry-e",
-        "starter-materials",
-        "starter-small-geometry",
-        "traffic"
-      ],
-      "files": [
-        {
-          "url": "corridor-60.bin",
-          "bytes": 2670844,
-          "sha256": "4d27bc4b7f4cbed2d2ef90cb8ca9cb8d50596abf18e6708e5c4b86f6bb933125",
-          "gzipBytes": 795580
-        },
-        {
-          "url": "corridor-60.json",
-          "bytes": 582566,
-          "sha256": "3017415d244b7627945a0307a2b2cabf22caac65d573c1e49772f9898ff24856",
-          "gzipBytes": 120412
-        },
-        {
-          "url": "corridor-60-building-indices.bin",
-          "bytes": 13836,
-          "sha256": "073030ea3b54b5b82af77c7757ee94b9f3a5340d216e291b3aa80eb8c4583642",
-          "gzipBytes": 3399
-        }
-      ],
-      "buildingLod": {
-        "file": "corridor-60-building-indices.bin",
-        "variants": {
-          "1806": [
-            {
-              "offset": 0,
-              "count": 468
-            },
-            null
-          ],
-          "1807": [
-            {
-              "offset": 1872,
-              "count": 468
-            },
-            null
-          ],
-          "1808": [
-            {
-              "offset": 3744,
-              "count": 468
-            },
-            null
-          ],
-          "1809": [
-            {
-              "offset": 5616,
-              "count": 468
-            },
-            null
-          ],
-          "1936": [
-            {
-              "offset": 7488,
-              "count": 1587
-            },
-            null
-          ]
-        }
-      }
-    },
-    "corridor-68": {
-      "index": "corridor-68.json",
-      "dependencies": [
-        "approach-4",
-        "approach-8",
-        "approach-c",
-        "city-bus",
-        "starter-geometry-14",
-        "starter-geometry-1f",
-        "starter-geometry-3",
-        "starter-geometry-5e",
-        "starter-geometry-67",
-        "starter-geometry-7",
-        "starter-materials",
-        "starter-small-geometry"
-      ],
-      "files": [
-        {
-          "url": "corridor-68.bin",
-          "bytes": 20360,
-          "sha256": "e33feeb95263d0d4329bb3df3def511dfb094cb622e2681a056b950b130ecf26",
-          "gzipBytes": 6210
-        },
-        {
-          "url": "corridor-68.json",
-          "bytes": 13737,
-          "sha256": "c9d58319c3fdc71f57a077f15b5b94020f5726c5868e909b3b86ebdffe4ef1da",
-          "gzipBytes": 2945
-        }
-      ]
     },
     "world-view": {
       "index": "world-view.json",
       "dependencies": [
         "approach-10",
+        "approach-100",
         "approach-20",
         "approach-4",
         "approach-40",
+        "approach-4c",
         "approach-6",
         "approach-8",
-        "approach-c",
         "city-bus",
+        "corridor-100",
+        "corridor-120",
         "corridor-20",
         "corridor-30",
-        "corridor-40",
-        "corridor-60",
+        "corridor-80",
         "passengers",
         "starter-geometry-1",
         "starter-geometry-10",
-        "starter-geometry-12",
-        "starter-geometry-13",
-        "starter-geometry-14",
-        "starter-geometry-17",
+        "starter-geometry-100",
+        "starter-geometry-110",
+        "starter-geometry-15e",
+        "starter-geometry-15f",
+        "starter-geometry-167",
         "starter-geometry-18",
-        "starter-geometry-19",
         "starter-geometry-1c",
-        "starter-geometry-1e",
-        "starter-geometry-1f",
+        "starter-geometry-1ff",
         "starter-geometry-2",
         "starter-geometry-20",
         "starter-geometry-27",
         "starter-geometry-3",
-        "starter-geometry-37",
         "starter-geometry-4",
         "starter-geometry-40",
+        "starter-geometry-42",
+        "starter-geometry-43",
+        "starter-geometry-44",
+        "starter-geometry-46",
+        "starter-geometry-47",
+        "starter-geometry-4c",
+        "starter-geometry-4e",
+        "starter-geometry-4f",
         "starter-geometry-50",
+        "starter-geometry-52",
+        "starter-geometry-54",
+        "starter-geometry-57",
+        "starter-geometry-58",
+        "starter-geometry-5c",
         "starter-geometry-5e",
         "starter-geometry-5f",
-        "starter-geometry-6",
         "starter-geometry-67",
         "starter-geometry-7",
-        "starter-geometry-7f",
+        "starter-geometry-77",
         "starter-geometry-8",
         "starter-geometry-b",
         "starter-geometry-c",
-        "starter-geometry-e",
         "starter-geometry-f",
         "starter-materials",
         "starter-small-geometry",
@@ -15123,9 +16152,9 @@
         },
         {
           "url": "world-view.json",
-          "bytes": 2325307,
-          "sha256": "1aad643ac1d03e31ec0f7cf51b9cac838cf6b6b14badf14088871c3f87e0b85d",
-          "gzipBytes": 304630
+          "bytes": 2325754,
+          "sha256": "877dea0db227d0408ddc4feb2ae10fe1b6c0e65ead18ec70de45d22224638a59",
+          "gzipBytes": 304737
         },
         {
           "url": "world-view-textures.bin",
@@ -15383,6 +16412,6 @@
       }
     }
   },
-  "buildId": "80f93b270c1e6a82fc7b",
-  "packageBase": "versions/80f93b270c1e6a82fc7b/"
+  "buildId": "fe103f2535bf55a9619d",
+  "packageBase": "versions/fe103f2535bf55a9619d/"
 }

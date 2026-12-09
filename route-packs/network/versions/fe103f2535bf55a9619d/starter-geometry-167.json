@@ -1,0 +1,1 @@
+{"content":{},"meshRefs":{"232":"starter-geometry-167"},"meshes":{"232":{"kind":"visual","vertices":5698,"ranges":{"positions":{"offset":0,"bytes":68376},"part:0":{"offset":68376,"bytes":35472},"normals":{"offset":103848,"bytes":68376},"uv":{"offset":172224,"bytes":45584}}}},"materialRefs":{},"materials":{},"textureRefs":{},"geometry":"starter-geometry-167.bin"}
